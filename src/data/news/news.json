@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "lastSyncAt": "2026-12-01T20:29:03.071Z",
-  "lastSuccessfulSyncAt": "2026-12-01T20:29:03.071Z",
+  "lastSyncAt": "2026-12-01T20:32:27.931Z",
+  "lastSuccessfulSyncAt": "2026-12-01T20:32:27.931Z",
   "totalCount": 56,
   "sources": {
     "TRF3": {
@@ -10,8 +10,8 @@
       "portalUrl": "https://web.trf3.jus.br/noticias/",
       "feedUrl": "https://web.trf3.jus.br/noticias/GerarRss/ExibirUltimasNoticias?tipo=Noticia",
       "available": true,
-      "lastSuccessAt": "2026-12-01T20:29:03.071Z",
-      "lastAttemptAt": "2026-12-01T20:29:03.071Z",
+      "lastSuccessAt": "2026-12-01T20:32:27.931Z",
+      "lastAttemptAt": "2026-12-01T20:32:27.931Z",
       "itemCount": 25,
       "etag": null,
       "lastModified": null,
@@ -22,13 +22,13 @@
       "name": "Superior Tribunal de Justiça",
       "portalUrl": "https://www.stj.jus.br/sites/portalp/Comunicacao/Noticias",
       "feedUrl": "https://res.stj.jus.br/hrestp-c-portalp/RSS.xml",
-      "available": true,
+      "available": false,
       "lastSuccessAt": "2026-12-01T20:29:03.071Z",
-      "lastAttemptAt": "2026-12-01T20:29:03.071Z",
+      "lastAttemptAt": "2026-12-01T20:32:27.931Z",
       "itemCount": 18,
       "etag": "1796155007106_807488",
       "lastModified": null,
-      "statusMessage": "Fonte oficial sincronizada."
+      "statusMessage": "Fonte temporariamente indisponível; mantendo último cache válido."
     },
     "STF": {
       "source": "STF",
@@ -36,8 +36,8 @@
       "portalUrl": "https://noticias.stf.jus.br/",
       "feedUrl": "https://noticias.stf.jus.br/feed/",
       "available": true,
-      "lastSuccessAt": "2026-12-01T20:29:03.071Z",
-      "lastAttemptAt": "2026-12-01T20:29:03.071Z",
+      "lastSuccessAt": "2026-12-01T20:32:27.931Z",
+      "lastAttemptAt": "2026-12-01T20:32:27.931Z",
       "itemCount": 13,
       "etag": "\"4fe7a1d435dce662693a3ce60c64e41e-gzip\"",
       "lastModified": "Tue, 01 Dec 2026 20:22:53 GMT",
@@ -473,10 +473,10 @@
       "tags": []
     },
     {
-      "id": "/noticias/Noticiar/Exibir/447239",
+      "id": "/noticias/Noticiar/Exibir/447223",
       "source": "TRF3",
-      "title": "Homem é condenado por injúria racial contra servidora do INSS",
-      "originalUrl": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/447239",
+      "title": "Palestra da Funpresp-Jud aborda os desafios da aposentadoria e a importância do planejamento financeiro",
+      "originalUrl": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/447223",
       "publishedAt": "2026-10-09T15:00:00.000Z",
       "category": "Direito Previdenciário",
       "categories": [
@@ -485,10 +485,10 @@
       "tags": []
     },
     {
-      "id": "/noticias/Noticiar/Exibir/447223",
+      "id": "/noticias/Noticiar/Exibir/447239",
       "source": "TRF3",
-      "title": "Palestra da Funpresp-Jud aborda os desafios da aposentadoria e a importância do planejamento financeiro",
-      "originalUrl": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/447223",
+      "title": "Homem é condenado por injúria racial contra servidora do INSS",
+      "originalUrl": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/447239",
       "publishedAt": "2026-10-09T15:00:00.000Z",
       "category": "Direito Previdenciário",
       "categories": [
