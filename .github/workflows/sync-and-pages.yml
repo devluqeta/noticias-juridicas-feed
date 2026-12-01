@@ -1,0 +1,78 @@
+name: Sincronizar e Publicar Feed de Notícias Jurídicas
+
+on:
+  schedule:
+    # 08h00 e 18h00 no horário de Brasília (BRT, UTC-3)
+    - cron: '0 11,21 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: news-pages
+  cancel-in-progress: false
+
+jobs:
+  sync-and-deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Configurar Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: 'npm'
+
+      - name: Instalar dependências
+        run: npm install --omit=dev
+
+      - name: Sincronizar notícias oficiais (TRF3, STJ, STF)
+        run: npm run sync
+
+      - name: Verificar alterações relevantes no feed
+        id: diff
+        run: |
+          node -e "
+            const { execFileSync } = require('node:child_process');
+            const { readFileSync } = require('node:fs');
+            let prevItems = [];
+            try {
+              const prevRaw = execFileSync('git', ['show', 'HEAD:src/data/news/news.json'], { encoding: 'utf8' });
+              prevItems = JSON.parse(prevRaw).items ?? [];
+            } catch {}
+            const nextItems = JSON.parse(readFileSync('src/data/news/news.json', 'utf8')).items ?? [];
+            const changed = JSON.stringify(prevItems) !== JSON.stringify(nextItems);
+            process.stdout.write('changed=' + changed + '\n');
+          " >> "$GITHUB_OUTPUT"
+
+      - name: Registrar atualização no repositório
+        if: steps.diff.outputs.changed == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add src/data/news/news.json
+          git commit -m "chore(feed): atualizar cache de notícias jurídicas"
+          git push
+
+      - name: Preparar artefato público para GitHub Pages
+        run: |
+          mkdir -p _site
+          cp src/data/news/news.json _site/news.json
+
+      - name: Upload do artefato GitHub Pages
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+      - name: Publicar no GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

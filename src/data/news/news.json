@@ -1,0 +1,791 @@
+{
+  "schemaVersion": 1,
+  "lastSyncAt": "2026-12-01T20:29:03.071Z",
+  "lastSuccessfulSyncAt": "2026-12-01T20:29:03.071Z",
+  "totalCount": 56,
+  "sources": {
+    "TRF3": {
+      "source": "TRF3",
+      "name": "Tribunal Regional Federal da 3ª Região",
+      "portalUrl": "https://web.trf3.jus.br/noticias/",
+      "feedUrl": "https://web.trf3.jus.br/noticias/GerarRss/ExibirUltimasNoticias?tipo=Noticia",
+      "available": true,
+      "lastSuccessAt": "2026-12-01T20:29:03.071Z",
+      "lastAttemptAt": "2026-12-01T20:29:03.071Z",
+      "itemCount": 25,
+      "etag": null,
+      "lastModified": null,
+      "statusMessage": "Fonte oficial sincronizada."
+    },
+    "STJ": {
+      "source": "STJ",
+      "name": "Superior Tribunal de Justiça",
+      "portalUrl": "https://www.stj.jus.br/sites/portalp/Comunicacao/Noticias",
+      "feedUrl": "https://res.stj.jus.br/hrestp-c-portalp/RSS.xml",
+      "available": true,
+      "lastSuccessAt": "2026-12-01T20:29:03.071Z",
+      "lastAttemptAt": "2026-12-01T20:29:03.071Z",
+      "itemCount": 18,
+      "etag": "1796155007106_807488",
+      "lastModified": null,
+      "statusMessage": "Fonte oficial sincronizada."
+    },
+    "STF": {
+      "source": "STF",
+      "name": "Supremo Tribunal Federal",
+      "portalUrl": "https://noticias.stf.jus.br/",
+      "feedUrl": "https://noticias.stf.jus.br/feed/",
+      "available": true,
+      "lastSuccessAt": "2026-12-01T20:29:03.071Z",
+      "lastAttemptAt": "2026-12-01T20:29:03.071Z",
+      "itemCount": 13,
+      "etag": "\"4fe7a1d435dce662693a3ce60c64e41e-gzip\"",
+      "lastModified": "Tue, 01 Dec 2026 20:22:53 GMT",
+      "statusMessage": "Fonte oficial sincronizada."
+    }
+  },
+  "items": [
+    {
+      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/01122026-STJ-apresenta-acoes-e-metas-para-2027-no-encerramento-do-20o-Encontro-Nacional-do-Poder-Judiciario.aspx",
+      "source": "STJ",
+      "title": "STJ apresenta ações e metas para 2027 no encerramento do 20º Encontro Nacional do Poder Judiciário",
+      "description": "STJ apresenta ações e metas para 2027 no encerramento do 20º Encontro Nacional do Poder Judiciário",
+      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/01122026-STJ-apresenta-acoes-e-metas-para-2027-no-encerramento-do-20o-Encontro-Nacional-do-Poder-Judiciario.aspx",
+      "publishedAt": "2026-12-01T19:49:00.000Z",
+      "category": "Outros assuntos",
+      "categories": [
+        "Outros assuntos"
+      ],
+      "tags": []
+    },
+    {
+      "id": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448249",
+      "source": "TRF3",
+      "title": "Presidente do TRF3 recebe medalha em comemoração dos 135 anos da Rota",
+      "description": "Solenidade contou com homenagens, condecorações e apresentações militares O presidente do Tribunal Regional Federal da 3ª Região (TRF3), desembargador...",
+      "originalUrl": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448249",
+      "publishedAt": "2026-12-01T19:40:00.000Z",
+      "updatedAt": "2026-12-01T19:40:00.000Z",
+      "category": "Outros assuntos",
+      "categories": [
+        "Outros assuntos"
+      ],
+      "tags": []
+    },
+    {
+      "id": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448247",
+      "source": "TRF3",
+      "title": "TRF3 participa do 20º Encontro Nacional do Poder Judiciário",
+      "description": "Evento, em Fortaleza, reuniu dirigentes e lideranças dos tribunais para avaliar resultados e aprovar metas O Tribunal Regional Federal da 3ª Região (TRF3) participou do...",
+      "originalUrl": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448247",
+      "publishedAt": "2026-12-01T19:04:00.000Z",
+      "updatedAt": "2026-12-01T19:04:00.000Z",
+      "category": "Outros assuntos",
+      "categories": [
+        "Outros assuntos"
+      ],
+      "tags": []
+    },
+    {
+      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/01122026-STJ-promove-seminario-e-cerimonia-de-incorporacao-da-biblioteca-particular-de-Rosa-e-Nelson-Nery.aspx",
+      "source": "STJ",
+      "title": "STJ promove seminário e cerimônia de incorporação da biblioteca particular de Rosa e Nelson Nery",
+      "description": "STJ promove seminário e cerimônia de incorporação da biblioteca particular de Rosa e Nelson Nery",
+      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/01122026-STJ-promove-seminario-e-cerimonia-de-incorporacao-da-biblioteca-particular-de-Rosa-e-Nelson-Nery.aspx",
+      "publishedAt": "2026-12-01T11:30:00.000Z",
+      "category": "Outros assuntos",
+      "categories": [
+        "Outros assuntos"
+      ],
+      "tags": []
+    },
+    {
+      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/01122026-STJ-Noticias-aborda-efeitos-de-decisao-do-STF-sobre-separacao-obrigatoria-de-bens-para-maiores-de-70-anos.aspx",
+      "source": "STJ",
+      "title": "STJ Notícias aborda efeitos de decisão do STF sobre separação obrigatória de bens para maiores de 70 anos",
+      "description": "STJ Notícias aborda efeitos de decisão do STF sobre separação obrigatória de bens para maiores de 70 anos",
+      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/01122026-STJ-Noticias-aborda-efeitos-de-decisao-do-STF-sobre-separacao-obrigatoria-de-bens-para-maiores-de-70-anos.aspx",
+      "publishedAt": "2026-12-01T10:55:00.000Z",
+      "category": "Outros assuntos",
+      "categories": [
+        "Outros assuntos"
+      ],
+      "tags": []
+    },
+    {
+      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/01122026-Segunda-Secao-limita-responsabilidade-de-empregador-por-recomposicao-de-reserva-em-previdencia-complementar.aspx",
+      "source": "STJ",
+      "title": "Segunda Seção limita responsabilidade de empregador por recomposição de reserva em previdência complementar",
+      "description": "Segunda Seção limita responsabilidade de empregador por recomposição de reserva em previdência complementar",
+      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/01122026-Segunda-Secao-limita-responsabilidade-de-empregador-por-recomposicao-de-reserva-em-previdencia-complementar.aspx",
+      "publishedAt": "2026-12-01T10:10:00.000Z",
+      "category": "Outros assuntos",
+      "categories": [
+        "Outros assuntos"
+      ],
+      "tags": []
+    },
+    {
+      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/01122026-STJ-analisa-45-questoes-no-novo-regime-de-relevancia-e-supera-media-mensal-dos-repetitivos.aspx",
+      "source": "STJ",
+      "title": "STJ analisa 45 questões no novo regime de relevância e supera média mensal dos repetitivos",
+      "description": "Do total de propostas incluídas ou analisadas pela nova sistemática, 23 tiveram sua relevância reconhecida. Outros casos estão em votação ou foram considerados como ausência ou rejeição da relevância.",
+      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/01122026-STJ-analisa-45-questoes-no-novo-regime-de-relevancia-e-supera-media-mensal-dos-repetitivos.aspx",
+      "publishedAt": "2026-12-01T10:00:00.000Z",
+      "category": "Outros assuntos",
+      "categories": [
+        "Outros assuntos"
+      ],
+      "tags": []
+    },
+    {
+      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/30112026-Encontro-Nacional-do-Poder-Judiciario-reune-tribunais-em-Fortaleza-para-definir-prioridades-ate-2032.aspx",
+      "source": "STJ",
+      "title": "Encontro Nacional do Poder Judiciário reúne tribunais em Fortaleza para definir prioridades até 2032",
+      "description": "Encontro Nacional do Poder Judiciário reúne tribunais em Fortaleza para definir prioridades até 2032",
+      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/30112026-Encontro-Nacional-do-Poder-Judiciario-reune-tribunais-em-Fortaleza-para-definir-prioridades-ate-2032.aspx",
+      "publishedAt": "2026-12-01T01:26:00.000Z",
+      "category": "Outros assuntos",
+      "categories": [
+        "Outros assuntos"
+      ],
+      "tags": []
+    },
+    {
+      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/30112026-STJ-alerta-para-golpe-com-falso-atendimento-judicial-pelo-WhatsApp.aspx",
+      "source": "STJ",
+      "title": "STJ alerta para golpe com falso atendimento judicial pelo WhatsApp",
+      "description": "STJ alerta para golpe com falso atendimento judicial pelo WhatsApp",
+      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/30112026-STJ-alerta-para-golpe-com-falso-atendimento-judicial-pelo-WhatsApp.aspx",
+      "publishedAt": "2026-11-30T21:03:00.000Z",
+      "category": "Outros assuntos",
+      "categories": [
+        "Outros assuntos"
+      ],
+      "tags": []
+    },
+    {
+      "id": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448218",
+      "source": "TRF3",
+      "title": "TRF3 participa do XV Congresso Nacional das Ouvidorias Judiciais",
+      "description": "Evento reuniu representantes do Judiciário brasileiro de 25 a 28 de novembro O Tribunal Regional Federal da 3ª Região (TRF3) participou do XV Congresso Nacional das...",
+      "originalUrl": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448218",
+      "publishedAt": "2026-11-30T19:49:00.000Z",
+      "updatedAt": "2026-11-30T19:49:00.000Z",
+      "category": "Outros assuntos",
+      "categories": [
+        "Outros assuntos"
+      ],
+      "tags": []
+    },
+    {
+      "id": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448210",
+      "source": "TRF3",
+      "title": "TRF3 confirma indenização por danos morais após incêndio em imóvel que resultou em morte de criança",
+      "description": "Tragédia foi decorrente de um conjunto de falhas estruturais e elétricas do imóvel, adquirido dentro do Programa Minha Casa, Minha Vida A Primeira Turma do Tribunal...",
+      "originalUrl": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448210",
+      "publishedAt": "2026-11-30T15:22:00.000Z",
+      "updatedAt": "2026-11-30T15:22:00.000Z",
+      "category": "Direito Civil",
+      "categories": [
+        "Direito Civil"
+      ],
+      "tags": []
+    },
+    {
+      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/30112026-Enfam-completa-20-anos-de-contribuicao-a-formacao-da-magistratura-brasileira.aspx",
+      "source": "STJ",
+      "title": "Enfam completa 20 anos de contribuição à formação da magistratura brasileira",
+      "description": "Enfam completa 20 anos de contribuição à formação da magistratura brasileira",
+      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/30112026-Enfam-completa-20-anos-de-contribuicao-a-formacao-da-magistratura-brasileira.aspx",
+      "publishedAt": "2026-11-30T14:11:00.000Z",
+      "category": "Outros assuntos",
+      "categories": [
+        "Outros assuntos"
+      ],
+      "tags": []
+    },
+    {
+      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/30112026-Mais-de-19-mil-pessoas-realizaram-a-prova-do-Enam-neste-domingo--29-.aspx",
+      "source": "STJ",
+      "title": "Mais de 19 mil pessoas realizaram a prova do Enam neste domingo (29)",
+      "description": "Mais de 19 mil pessoas realizaram a prova do Enam neste domingo (29)",
+      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/30112026-Mais-de-19-mil-pessoas-realizaram-a-prova-do-Enam-neste-domingo--29-.aspx",
+      "publishedAt": "2026-11-30T13:42:00.000Z",
+      "category": "Outros assuntos",
+      "categories": [
+        "Outros assuntos"
+      ],
+      "tags": []
+    },
+    {
+      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/30112026-Nao-incide-ICMS-no-fornecimento-de-smart-cards-as-instituicoes-financeiras-.aspx",
+      "source": "STJ",
+      "title": "Não incide ICMS no fornecimento de smart cards às instituições financeiras",
+      "description": "Não incide ICMS no fornecimento de smart cards às instituições financeiras",
+      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/30112026-Nao-incide-ICMS-no-fornecimento-de-smart-cards-as-instituicoes-financeiras-.aspx",
+      "publishedAt": "2026-11-30T10:10:00.000Z",
+      "category": "Outros assuntos",
+      "categories": [
+        "Outros assuntos"
+      ],
+      "tags": []
+    },
+    {
+      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/30112026-Regime-da-relevancia-Corte-Especial-decidira-se-impenhorabilidade-de-40-salarios-minimos-abrange-pessoas-juridicas.aspx",
+      "source": "STJ",
+      "title": "Regime da relevância: Corte Especial decidirá se impenhorabilidade de 40 salários mínimos abrange pessoas jurídicas",
+      "description": "Corte Especial determinou a suspensão de todos os processos que tratem da mesma matéria. Questão será submetida a julgamento sob a técnica de formação de precedente qualificado.",
+      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/30112026-Regime-da-relevancia-Corte-Especial-decidira-se-impenhorabilidade-de-40-salarios-minimos-abrange-pessoas-juridicas.aspx",
+      "publishedAt": "2026-11-30T09:55:00.000Z",
+      "category": "Outros assuntos",
+      "categories": [
+        "Outros assuntos"
+      ],
+      "tags": []
+    },
+    {
+      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/27112026-Conheca-as-sugestoe-sobre-funcionamento-do-cartao-de-credito-consignado-apresentadas-em-audiencia-publicas.aspx",
+      "source": "STJ",
+      "title": "Conheça as sugestões sobre funcionamento do cartão de crédito consignado apresentadas em audiência pública",
+      "description": "Conheça as sugestões sobre funcionamento do cartão de crédito consignado apresentadas em audiência pública",
+      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/27112026-Conheca-as-sugestoe-sobre-funcionamento-do-cartao-de-credito-consignado-apresentadas-em-audiencia-publicas.aspx",
+      "publishedAt": "2026-11-28T00:05:00.000Z",
+      "category": "Outros assuntos",
+      "categories": [
+        "Outros assuntos"
+      ],
+      "tags": []
+    },
+    {
+      "id": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448174",
+      "source": "TRF3",
+      "title": "Programa de Equalização reduz acervo do TRF3 em 15%",
+      "description": "Tempo médio de tramitação nos 52 gabinetes caiu 19% desde março de 2026 O Programa de Equalização do Acervo (PEA), estratégia...",
+      "originalUrl": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448174",
+      "publishedAt": "2026-11-27T20:39:00.000Z",
+      "updatedAt": "2026-11-27T20:39:00.000Z",
+      "category": "Outros assuntos",
+      "categories": [
+        "Outros assuntos"
+      ],
+      "tags": []
+    },
+    {
+      "id": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448173",
+      "source": "TRF3",
+      "title": "TRF3 instala a 2ª Vara Federal de Naviraí/MS em 4 de dezembro",
+      "description": "Nova unidade vai reduzir sobrecarga dos setores existentes e aumentar a eficiência e a celeridade processual O Tribunal Regional Federal da 3ª Região (TRF3) e a...",
+      "originalUrl": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448173",
+      "publishedAt": "2026-11-27T19:05:00.000Z",
+      "updatedAt": "2026-11-27T19:05:00.000Z",
+      "category": "Outros assuntos",
+      "categories": [
+        "Outros assuntos"
+      ],
+      "tags": []
+    },
+    {
+      "id": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448172",
+      "source": "TRF3",
+      "title": "Emag realiza seminário “Mandado de Segurança: Aplicações Práticas, Controvérsias Atuais e Tendências Jurisprudenciais”",
+      "description": "Palestras abordaram a aplicação do instrumento jurídico em diferentes áreas A Escola de Magistrados da Justiça Federal da 3ª Região (Emag)...",
+      "originalUrl": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448172",
+      "publishedAt": "2026-11-27T18:39:00.000Z",
+      "updatedAt": "2026-11-27T18:39:00.000Z",
+      "category": "Outros assuntos",
+      "categories": [
+        "Outros assuntos"
+      ],
+      "tags": []
+    },
+    {
+      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/27112026-STJ-No-Seu-Dia-discute-nepotismo-e-exigencia-de-dolo-para-caracterizacao-de-improbidade.aspx",
+      "source": "STJ",
+      "title": "STJ No Seu Dia discute nepotismo e exigência de dolo para caracterização de improbidade",
+      "description": "STJ No Seu Dia discute nepotismo e exigência de dolo para caracterização de improbidade",
+      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/27112026-STJ-No-Seu-Dia-discute-nepotismo-e-exigencia-de-dolo-para-caracterizacao-de-improbidade.aspx",
+      "publishedAt": "2026-11-27T10:45:00.000Z",
+      "category": "Outros assuntos",
+      "categories": [
+        "Outros assuntos"
+      ],
+      "tags": []
+    },
+    {
+      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/27112026-Acompanhe-a-transmissao-da-audiencia-publica-sobre-cartao-de-credito-consignado-promovida-nesta-sexta-feira--27-.aspx",
+      "source": "STJ",
+      "title": "Acompanhe a transmissão da audiência pública sobre cartão de crédito consignado promovida nesta sexta-feira (27)",
+      "description": "Acompanhe a transmissão da audiência pública sobre cartão de crédito consignado promovida nesta sexta-feira (27)",
+      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/27112026-Acompanhe-a-transmissao-da-audiencia-publica-sobre-cartao-de-credito-consignado-promovida-nesta-sexta-feira--27-.aspx",
+      "publishedAt": "2026-11-27T10:00:00.000Z",
+      "category": "Outros assuntos",
+      "categories": [
+        "Outros assuntos"
+      ],
+      "tags": []
+    },
+    {
+      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/27112026-STJ-afasta-prescricao-em-acao-de-R--141-mi-contra-Terracap-e-Caesb-envolvendo-area-da-Fazenda-Sarandy-.aspx",
+      "source": "STJ",
+      "title": "STJ afasta prescrição em ação de R$ 141 mi contra Terracap e Caesb envolvendo área da Fazenda Sarandy",
+      "description": "Relator, ministro Marco Aurélio Bellizze, explicou que o prazo de prescrição em ações de desapropriação indireta começa com a posse efetiva do imóvel pelo poder público e quando o proprietário tem conhecimento da lesão ao seu direito.",
+      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/27112026-STJ-afasta-prescricao-em-acao-de-R--141-mi-contra-Terracap-e-Caesb-envolvendo-area-da-Fazenda-Sarandy-.aspx",
+      "publishedAt": "2026-11-27T09:50:00.000Z",
+      "category": "Outros assuntos",
+      "categories": [
+        "Outros assuntos"
+      ],
+      "tags": []
+    },
+    {
+      "id": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448147",
+      "source": "TRF3",
+      "title": "TRF3 fortalece presença na fronteira sul-mato-grossense com nova Vara Federal em Corumbá",
+      "description": "Unidade amplia o acesso à Justiça Federal para mais de 118 mil moradores de Corumbá e Ladário Em um dos pontos mais estratégicos do território...",
+      "originalUrl": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448147",
+      "publishedAt": "2026-11-26T22:55:00.000Z",
+      "updatedAt": "2026-11-26T22:55:00.000Z",
+      "category": "Outros assuntos",
+      "categories": [
+        "Outros assuntos"
+      ],
+      "tags": []
+    },
+    {
+      "id": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448146",
+      "source": "TRF3",
+      "title": "Programa Lotações Integrativas do TRF3 foca na inclusão e no desenvolvimento profissional",
+      "description": "Iniciativa visa integração, produtividade dos setores e resultados institucionais A Secretaria de Gestão de Pessoas do Tribunal Regional Federal da 3ª Região...",
+      "originalUrl": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448146",
+      "publishedAt": "2026-11-26T20:45:00.000Z",
+      "updatedAt": "2026-11-26T20:45:00.000Z",
+      "category": "Outros assuntos",
+      "categories": [
+        "Outros assuntos"
+      ],
+      "tags": []
+    },
+    {
+      "id": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448145",
+      "source": "TRF3",
+      "title": "Agenda institucional: Presidente do TRF3 recebe embaixadores do Itamaraty",
+      "description": "Visita de cortesia reuniu embaixadores do Escritório de Representação do Ministério das Relações Exteriores em São Paulo e desembargadores da...",
+      "originalUrl": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448145",
+      "publishedAt": "2026-11-26T20:38:00.000Z",
+      "updatedAt": "2026-11-26T20:38:00.000Z",
+      "category": "Outros assuntos",
+      "categories": [
+        "Outros assuntos"
+      ],
+      "tags": []
+    },
+    {
+      "id": "/noticias/Noticiar/Exibir/448116",
+      "source": "TRF3",
+      "title": "TRF3 reconhece atividade de cozinheiro como especial e assegura concessão de aposentadoria",
+      "originalUrl": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448116",
+      "publishedAt": "2026-11-25T15:00:00.000Z",
+      "category": "Direito Previdenciário",
+      "categories": [
+        "Direito Previdenciário"
+      ],
+      "tags": []
+    },
+    {
+      "id": "https://noticias.stf.jus.br/?post_type=postsnoticias&p=168008",
+      "source": "STF",
+      "title": "STF vai julgar validade do divisor mínimo na aposentadoria",
+      "description": "Discussão teve repercussão geral reconhecida; Tribunal determinou a suspensão nacional de todos os processos sobre a regra",
+      "originalUrl": "https://noticias.stf.jus.br/postsnoticias/stf-vai-julgar-validade-do-divisor-minimo-na-aposentadoria/",
+      "publishedAt": "2026-11-19T14:37:00.000Z",
+      "updatedAt": "2026-11-19T21:26:33.000Z",
+      "category": "Direito Previdenciário",
+      "categories": [
+        "Direito Previdenciário",
+        "Direito Constitucional"
+      ],
+      "tags": []
+    },
+    {
+      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/12112026-Radio-Decidendi-debate-precedente-sobre-revisao-de-beneficios-por-incapacidade-concedidos-pela-Justica.aspx",
+      "source": "STJ",
+      "title": "Rádio Decidendi debate precedente sobre revisão de benefícios por incapacidade concedidos pela Justiça",
+      "description": "Rádio Decidendi debate precedente sobre revisão de benefícios por incapacidade concedidos pela Justiça",
+      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/12112026-Radio-Decidendi-debate-precedente-sobre-revisao-de-beneficios-por-incapacidade-concedidos-pela-Justica.aspx",
+      "publishedAt": "2026-11-12T11:10:00.000Z",
+      "category": "Direito Previdenciário",
+      "categories": [
+        "Direito Previdenciário"
+      ],
+      "tags": []
+    },
+    {
+      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/12112026-Primeira-Secao-discute-se-exposicao-a-eletricidade-ainda-garante-direito-a-aposentadoria-especial.aspx",
+      "source": "STJ",
+      "title": "Primeira Seção discute se exposição à eletricidade ainda garante direito à aposentadoria especial",
+      "description": "Primeira Seção discute se exposição à eletricidade ainda garante direito à aposentadoria especial",
+      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/12112026-Primeira-Secao-discute-se-exposicao-a-eletricidade-ainda-garante-direito-a-aposentadoria-especial.aspx",
+      "publishedAt": "2026-11-12T10:05:00.000Z",
+      "category": "Direito Previdenciário",
+      "categories": [
+        "Direito Previdenciário"
+      ],
+      "tags": []
+    },
+    {
+      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/04112026-Operacao-Faroeste-STJ-condena-mais-uma-desembargadora-do-TJBA-e-cassa-aposentadoria.aspx",
+      "source": "STJ",
+      "title": "Operação Faroeste: STJ condena mais uma desembargadora do TJBA e cassa aposentadoria",
+      "description": "Desembargadora aposentada Sandra Inês Azevedo foi condenada pela Corte Especial à pena de 14 anos e 20 dias de prisão. Ela é a segunda integrante do TJBA a receber condenação pelo colegiado.",
+      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/04112026-Operacao-Faroeste-STJ-condena-mais-uma-desembargadora-do-TJBA-e-cassa-aposentadoria.aspx",
+      "publishedAt": "2026-11-04T20:11:00.000Z",
+      "category": "Direito Previdenciário",
+      "categories": [
+        "Direito Previdenciário"
+      ],
+      "tags": []
+    },
+    {
+      "id": "/noticias/Noticiar/Exibir/447670",
+      "source": "TRF3",
+      "title": "Segurado obtém reconhecimento de trabalho rural infantil e atividade especial em metalúrgicas para concessão de aposentadoria",
+      "originalUrl": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/447670",
+      "publishedAt": "2026-11-03T15:00:00.000Z",
+      "category": "Direito Previdenciário",
+      "categories": [
+        "Direito Previdenciário"
+      ],
+      "tags": []
+    },
+    {
+      "id": "https://noticias.stf.jus.br/?post_type=postsnoticias&p=167360",
+      "source": "STF",
+      "title": "STF valida regra que altera isenção de contribuição previdenciária sobre aposentadoria de servidores incapacitados",
+      "description": "Alteração ocorreu na Reforma da Previdência de 2019 e limita isenção ao teto do RGPS",
+      "originalUrl": "https://noticias.stf.jus.br/postsnoticias/stf-valida-regra-que-altera-isencao-de-contribuicao-previdenciaria-sobre-aposentadoria-de-servidores-incapacitados/",
+      "publishedAt": "2026-10-29T22:49:15.000Z",
+      "updatedAt": "2026-11-03T17:18:46.000Z",
+      "category": "Direito Previdenciário",
+      "categories": [
+        "Direito Previdenciário"
+      ],
+      "tags": []
+    },
+    {
+      "id": "/noticias/Noticiar/Exibir/447239",
+      "source": "TRF3",
+      "title": "Homem é condenado por injúria racial contra servidora do INSS",
+      "originalUrl": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/447239",
+      "publishedAt": "2026-10-09T15:00:00.000Z",
+      "category": "Direito Previdenciário",
+      "categories": [
+        "Direito Previdenciário"
+      ],
+      "tags": []
+    },
+    {
+      "id": "/noticias/Noticiar/Exibir/447223",
+      "source": "TRF3",
+      "title": "Palestra da Funpresp-Jud aborda os desafios da aposentadoria e a importância do planejamento financeiro",
+      "originalUrl": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/447223",
+      "publishedAt": "2026-10-09T15:00:00.000Z",
+      "category": "Direito Previdenciário",
+      "categories": [
+        "Direito Previdenciário"
+      ],
+      "tags": []
+    },
+    {
+      "id": "https://noticias.stf.jus.br/?post_type=postsnoticias&p=166858",
+      "source": "STF",
+      "title": "STF vai decidir se aposentadoria especial para agentes de saúde depende de regulamentação",
+      "description": "Controvérsia teve repercussão geral reconhecida; data do julgamento de mérito ainda será definida",
+      "originalUrl": "https://noticias.stf.jus.br/postsnoticias/stf-vai-decidir-se-aposentadoria-especial-para-agentes-de-saude-depende-de-regulamentacao/",
+      "publishedAt": "2026-10-08T19:43:23.000Z",
+      "updatedAt": "2026-10-09T00:30:26.000Z",
+      "category": "Direito Previdenciário",
+      "categories": [
+        "Direito Previdenciário",
+        "Direito Constitucional"
+      ],
+      "tags": []
+    },
+    {
+      "id": "/noticias/Noticiar/Exibir/447197",
+      "source": "TRF3",
+      "title": "TRF3 determina perícia para avaliar penosidade no exercício da atividade especial de motorista de caminhão e ônibus",
+      "originalUrl": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/447197",
+      "publishedAt": "2026-10-08T15:00:00.000Z",
+      "category": "Direito Previdenciário",
+      "categories": [
+        "Direito Previdenciário"
+      ],
+      "tags": []
+    },
+    {
+      "id": "/noticias/Noticiar/Exibir/447178",
+      "source": "TRF3",
+      "title": "Homem com cardiopatia grave obtém isenção do imposto de renda sobre aposentadoria e previdência privada",
+      "originalUrl": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/447178",
+      "publishedAt": "2026-10-07T15:00:00.000Z",
+      "category": "Direito Previdenciário",
+      "categories": [
+        "Direito Previdenciário"
+      ],
+      "tags": []
+    },
+    {
+      "id": "https://noticias.stf.jus.br/?p=166791",
+      "source": "STF",
+      "title": "Série ‘STF Dados”",
+      "description": "Confira as matérias especiais da série ‘STF Dados’",
+      "originalUrl": "https://noticias.stf.jus.br/serie-stf-dados/",
+      "publishedAt": "2026-10-05T22:34:17.000Z",
+      "category": "Outros assuntos",
+      "categories": [
+        "Outros assuntos"
+      ],
+      "tags": []
+    },
+    {
+      "id": "https://noticias.stf.jus.br/?p=166725",
+      "source": "STF",
+      "title": "Confira as matérias especiais da série ‘STF Dados’",
+      "description": "O STF Dados é um projeto de jornalismo de dados que busca ampliar a compreensão sobre a atuação do Supremo Tribunal Federal (STF) a partir da análise de informações, estatísticas e séries históricas. Por meio do levantamento e do cruzamento de dados, as…",
+      "originalUrl": "https://noticias.stf.jus.br/confira-as-materias-especiais-da-serie-stf-dados/",
+      "publishedAt": "2026-10-05T22:32:00.000Z",
+      "category": "Outros assuntos",
+      "categories": [
+        "Outros assuntos"
+      ],
+      "tags": [
+        "Notícias SCO"
+      ]
+    },
+    {
+      "id": "/noticias/Noticiar/Exibir/447094",
+      "source": "TRF3",
+      "title": "TRF3 reconhece atividade de copeiro hospitalar como especial e determina concessão de aposentadoria",
+      "originalUrl": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/447094",
+      "publishedAt": "2026-10-02T15:00:00.000Z",
+      "category": "Direito Previdenciário",
+      "categories": [
+        "Direito Previdenciário"
+      ],
+      "tags": []
+    },
+    {
+      "id": "/noticias/Noticiar/Exibir/446977",
+      "source": "TRF3",
+      "title": "TRF3 reconhece atividade de pintor automotivo como especial e confirma concessão de aposentadoria",
+      "originalUrl": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/446977",
+      "publishedAt": "2026-09-25T15:00:00.000Z",
+      "category": "Direito Previdenciário",
+      "categories": [
+        "Direito Previdenciário"
+      ],
+      "tags": []
+    },
+    {
+      "id": "/noticias/Noticiar/Exibir/446820",
+      "source": "TRF3",
+      "title": "INSS deve indenizar viúva de segurado em R$ 30 mil por interrupção do auxílio-doença",
+      "originalUrl": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/446820",
+      "publishedAt": "2026-09-17T15:00:00.000Z",
+      "category": "Direito Previdenciário",
+      "categories": [
+        "Direito Previdenciário"
+      ],
+      "tags": []
+    },
+    {
+      "id": "https://noticias.stf.jus.br/?post_type=postsnoticias&p=166120",
+      "source": "STF",
+      "title": "Presidente do STF assume relatoria de petição e determina envio de casos Master e INSS à Presidência",
+      "description": "Ministro Edson Fachin será o relator da Pet 16662, que será levada ao Plenário na terça-feira (15)",
+      "originalUrl": "https://noticias.stf.jus.br/postsnoticias/presidente-do-stf-assume-relatoria-de-peticao-e-determina-envio-de-casos-master-e-inss-a-presidencia/",
+      "publishedAt": "2026-09-13T01:04:44.000Z",
+      "updatedAt": "2026-09-15T11:50:50.000Z",
+      "category": "Direito Previdenciário",
+      "categories": [
+        "Direito Previdenciário"
+      ],
+      "tags": []
+    },
+    {
+      "id": "https://noticias.stf.jus.br/?post_type=postsnoticias&p=166052",
+      "source": "STF",
+      "title": "STF rejeita ação contra perícias do INSS por telemedicina e análise documental",
+      "description": "Entendimento foi de que a falta de questionamento de todas as normas sobre o tema inviabiliza a análise da ação",
+      "originalUrl": "https://noticias.stf.jus.br/postsnoticias/stf-rejeita-acao-contra-pericias-do-inss-por-telemedicina-e-analise-documental/",
+      "publishedAt": "2026-09-09T20:52:55.000Z",
+      "updatedAt": "2026-09-09T20:52:56.000Z",
+      "category": "Direito Previdenciário",
+      "categories": [
+        "Direito Previdenciário"
+      ],
+      "tags": []
+    },
+    {
+      "id": "/noticias/Noticiar/Exibir/446642",
+      "source": "TRF3",
+      "title": "TRF3 mantém aposentadoria especial a trabalhador do corte de cana exposto a agentes nocivos",
+      "originalUrl": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/446642",
+      "publishedAt": "2026-09-09T15:00:00.000Z",
+      "category": "Direito Previdenciário",
+      "categories": [
+        "Direito Previdenciário"
+      ],
+      "tags": []
+    },
+    {
+      "id": "https://noticias.stf.jus.br/?post_type=postsnoticias&p=165808",
+      "source": "STF",
+      "title": "STF mantém competência do INSS para fixar teto de juros do crédito consignado",
+      "description": "Para o colegiado, limitação do teto é mecanismo de proteção do consumidor vulnerável",
+      "originalUrl": "https://noticias.stf.jus.br/postsnoticias/stf-mantem-competencia-do-inss-para-fixar-teto-de-juros-do-credito-consignado/",
+      "publishedAt": "2026-09-01T13:00:00.000Z",
+      "updatedAt": "2026-09-02T14:06:45.000Z",
+      "category": "Direito Previdenciário",
+      "categories": [
+        "Direito Previdenciário",
+        "Direito do Consumidor"
+      ],
+      "tags": []
+    },
+    {
+      "id": "/noticias/Noticiar/Exibir/446483",
+      "source": "TRF3",
+      "title": "Usina responsável por acidente que deixou funcionário com 40% do corpo queimado deve ressarcir o INSS",
+      "originalUrl": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/446483",
+      "publishedAt": "2026-08-31T15:00:00.000Z",
+      "category": "Direito Previdenciário",
+      "categories": [
+        "Direito Previdenciário"
+      ],
+      "tags": []
+    },
+    {
+      "id": "https://noticias.stf.jus.br/?p=165661",
+      "source": "STF",
+      "title": "Supremo rejeita ação sobre auxílio-refeição pago a servidores gaúchos no período de férias",
+      "description": "Ministra Cármen Lúcia considerou que há outros meios processuais cabíveis para resolver a controvérsia",
+      "originalUrl": "https://noticias.stf.jus.br/teste/",
+      "publishedAt": "2026-08-26T19:54:27.000Z",
+      "category": "Outros assuntos",
+      "categories": [
+        "Outros assuntos"
+      ],
+      "tags": [
+        "Notícias SCO"
+      ]
+    },
+    {
+      "id": "/noticias/Noticiar/Exibir/446350",
+      "source": "TRF3",
+      "title": "Turma Regional em MS reconhece atividade de peão de comitiva pantaneira como segurado especial",
+      "originalUrl": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/446350",
+      "publishedAt": "2026-08-25T15:00:00.000Z",
+      "category": "Direito Previdenciário",
+      "categories": [
+        "Direito Previdenciário"
+      ],
+      "tags": []
+    },
+    {
+      "id": "/noticias/Noticiar/Exibir/446138",
+      "source": "TRF3",
+      "title": "TRF3 determina concessão de BPC a mulher com fibromialgia e vulnerabilidade social",
+      "originalUrl": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/446138",
+      "publishedAt": "2026-08-14T15:00:00.000Z",
+      "category": "Direito Previdenciário",
+      "categories": [
+        "Direito Previdenciário"
+      ],
+      "tags": []
+    },
+    {
+      "id": "/noticias/Noticiar/Exibir/446113",
+      "source": "TRF3",
+      "title": "Décima Turma garante pensão por morte a viúvo de agricultora que trabalhou em regime de economia familiar",
+      "originalUrl": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/446113",
+      "publishedAt": "2026-08-13T15:00:00.000Z",
+      "category": "Direito Previdenciário",
+      "categories": [
+        "Direito Previdenciário"
+      ],
+      "tags": []
+    },
+    {
+      "id": "/noticias/Noticiar/Exibir/446089",
+      "source": "TRF3",
+      "title": "Viúva e filho devem receber pensão por morte de circense",
+      "originalUrl": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/446089",
+      "publishedAt": "2026-08-12T15:00:00.000Z",
+      "category": "Direito Previdenciário",
+      "categories": [
+        "Direito Previdenciário"
+      ],
+      "tags": []
+    },
+    {
+      "id": "https://noticias.stf.jus.br/?p=165181",
+      "source": "STF",
+      "title": "Do Plenário à Agenda 2030",
+      "description": "Confira as matérias especiais da série ‘Do Plenário à Agenda 2030’",
+      "originalUrl": "https://noticias.stf.jus.br/do-plenario-a-agenda-2030/",
+      "publishedAt": "2026-08-12T13:00:00.000Z",
+      "category": "Outros assuntos",
+      "categories": [
+        "Outros assuntos"
+      ],
+      "tags": []
+    },
+    {
+      "id": "https://noticias.stf.jus.br/?p=165009",
+      "source": "STF",
+      "title": "Confira as matérias especiais da série ‘Do Plenário à Agenda 2030’",
+      "description": "Conteúdo traz reportagens sobre julgamentos do STF que contribuem para a proteção de direitos e o desenvolvimento sustentável",
+      "originalUrl": "https://noticias.stf.jus.br/confira-as-materias-especiais-da-serie-do-plenario-a-agenda-2030/",
+      "publishedAt": "2026-08-10T03:00:00.000Z",
+      "category": "Outros assuntos",
+      "categories": [
+        "Outros assuntos"
+      ],
+      "tags": [
+        "Notícias SCO"
+      ]
+    },
+    {
+      "id": "https://noticias.stf.jus.br/?p=163359",
+      "source": "STF",
+      "title": "Uso do Berçário – Advogadas",
+      "description": "Sustentação Oral | Portal STF",
+      "originalUrl": "https://noticias.stf.jus.br/bercario-advogadas/",
+      "publishedAt": "2026-05-25T20:50:10.000Z",
+      "category": "Outros assuntos",
+      "categories": [
+        "Outros assuntos"
+      ],
+      "tags": []
+    },
+    {
+      "id": "https://noticias.stf.jus.br/?p=160537",
+      "source": "STF",
+      "title": "STF restabelece adicional de periculosidade a guardas municipais de Santo André (SP)",
+      "description": "O presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, suspendeu decisão que determinava a interrupção do pagamento do adicional de periculosidade aos guardas civis municipais de Santo André (SP). A medida foi tomada na Suspensão de Liminar…",
+      "originalUrl": "https://noticias.stf.jus.br/stf-restabelece-adicional-de-periculosidade-a-guardas-municipais-de-santo-andre-sp/",
+      "publishedAt": "2026-03-02T18:49:47.000Z",
+      "category": "Direito Trabalhista",
+      "categories": [
+        "Direito Trabalhista"
+      ],
+      "tags": [
+        "Notícias do STF",
+        "Notícias SCO",
+        "PRINCIPAL"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "noticias-juridicas-feed",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "sync": "node scripts/news/sync.mjs"
+  },
+  "dependencies": {
+    "cheerio": "^1.0.0",
+    "rss-parser": "^3.13.0"
+  }
+}
