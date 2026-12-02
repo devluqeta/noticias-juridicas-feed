@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "lastSyncAt": "2026-12-01T20:32:27.931Z",
-  "lastSuccessfulSyncAt": "2026-12-01T20:32:27.931Z",
+  "lastSyncAt": "2026-12-02T16:41:29.983Z",
+  "lastSuccessfulSyncAt": "2026-12-02T16:41:29.983Z",
   "totalCount": 56,
   "sources": {
     "TRF3": {
@@ -10,8 +10,8 @@
       "portalUrl": "https://web.trf3.jus.br/noticias/",
       "feedUrl": "https://web.trf3.jus.br/noticias/GerarRss/ExibirUltimasNoticias?tipo=Noticia",
       "available": true,
-      "lastSuccessAt": "2026-12-01T20:32:27.931Z",
-      "lastAttemptAt": "2026-12-01T20:32:27.931Z",
+      "lastSuccessAt": "2026-12-02T16:41:29.983Z",
+      "lastAttemptAt": "2026-12-02T16:41:29.983Z",
       "itemCount": 25,
       "etag": null,
       "lastModified": null,
@@ -24,7 +24,7 @@
       "feedUrl": "https://res.stj.jus.br/hrestp-c-portalp/RSS.xml",
       "available": false,
       "lastSuccessAt": "2026-12-01T20:29:03.071Z",
-      "lastAttemptAt": "2026-12-01T20:32:27.931Z",
+      "lastAttemptAt": "2026-12-02T16:41:29.983Z",
       "itemCount": 18,
       "etag": "1796155007106_807488",
       "lastModified": null,
@@ -35,37 +35,24 @@
       "name": "Supremo Tribunal Federal",
       "portalUrl": "https://noticias.stf.jus.br/",
       "feedUrl": "https://noticias.stf.jus.br/feed/",
-      "available": true,
+      "available": false,
       "lastSuccessAt": "2026-12-01T20:32:27.931Z",
-      "lastAttemptAt": "2026-12-01T20:32:27.931Z",
+      "lastAttemptAt": "2026-12-02T16:41:29.983Z",
       "itemCount": 13,
       "etag": "\"4fe7a1d435dce662693a3ce60c64e41e-gzip\"",
       "lastModified": "Tue, 01 Dec 2026 20:22:53 GMT",
-      "statusMessage": "Fonte oficial sincronizada."
+      "statusMessage": "Fonte temporariamente indisponível; mantendo último cache válido."
     }
   },
   "items": [
-    {
-      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/01122026-STJ-apresenta-acoes-e-metas-para-2027-no-encerramento-do-20o-Encontro-Nacional-do-Poder-Judiciario.aspx",
-      "source": "STJ",
-      "title": "STJ apresenta ações e metas para 2027 no encerramento do 20º Encontro Nacional do Poder Judiciário",
-      "description": "STJ apresenta ações e metas para 2027 no encerramento do 20º Encontro Nacional do Poder Judiciário",
-      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/01122026-STJ-apresenta-acoes-e-metas-para-2027-no-encerramento-do-20o-Encontro-Nacional-do-Poder-Judiciario.aspx",
-      "publishedAt": "2026-12-01T19:49:00.000Z",
-      "category": "Outros assuntos",
-      "categories": [
-        "Outros assuntos"
-      ],
-      "tags": []
-    },
     {
       "id": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448249",
       "source": "TRF3",
       "title": "Presidente do TRF3 recebe medalha em comemoração dos 135 anos da Rota",
       "description": "Solenidade contou com homenagens, condecorações e apresentações militares O presidente do Tribunal Regional Federal da 3ª Região (TRF3), desembargador...",
       "originalUrl": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448249",
-      "publishedAt": "2026-12-01T19:40:00.000Z",
-      "updatedAt": "2026-12-01T19:40:00.000Z",
+      "publishedAt": "2026-12-01T21:50:00.000Z",
+      "updatedAt": "2026-12-01T21:50:00.000Z",
       "category": "Outros assuntos",
       "categories": [
         "Outros assuntos"
@@ -78,8 +65,35 @@
       "title": "TRF3 participa do 20º Encontro Nacional do Poder Judiciário",
       "description": "Evento, em Fortaleza, reuniu dirigentes e lideranças dos tribunais para avaliar resultados e aprovar metas O Tribunal Regional Federal da 3ª Região (TRF3) participou do...",
       "originalUrl": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448247",
-      "publishedAt": "2026-12-01T19:04:00.000Z",
-      "updatedAt": "2026-12-01T19:04:00.000Z",
+      "publishedAt": "2026-12-01T21:49:00.000Z",
+      "updatedAt": "2026-12-01T21:49:00.000Z",
+      "category": "Outros assuntos",
+      "categories": [
+        "Outros assuntos"
+      ],
+      "tags": []
+    },
+    {
+      "id": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448250",
+      "source": "TRF3",
+      "title": "TRF3 abre Feira Artesanal de Natal 2026",
+      "description": "Evento reúne artesãos e afroempreendedores até 4 de dezembro no térreo do edifício-sede O Tribunal Regional Federal da 3ª Região...",
+      "originalUrl": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448250",
+      "publishedAt": "2026-12-01T21:43:00.000Z",
+      "updatedAt": "2026-12-01T21:43:00.000Z",
+      "category": "Outros assuntos",
+      "categories": [
+        "Outros assuntos"
+      ],
+      "tags": []
+    },
+    {
+      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/01122026-STJ-apresenta-acoes-e-metas-para-2027-no-encerramento-do-20o-Encontro-Nacional-do-Poder-Judiciario.aspx",
+      "source": "STJ",
+      "title": "STJ apresenta ações e metas para 2027 no encerramento do 20º Encontro Nacional do Poder Judiciário",
+      "description": "STJ apresenta ações e metas para 2027 no encerramento do 20º Encontro Nacional do Poder Judiciário",
+      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/01122026-STJ-apresenta-acoes-e-metas-para-2027-no-encerramento-do-20o-Encontro-Nacional-do-Poder-Judiciario.aspx",
+      "publishedAt": "2026-12-01T19:49:00.000Z",
       "category": "Outros assuntos",
       "categories": [
         "Outros assuntos"
@@ -360,20 +374,6 @@
       "originalUrl": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448146",
       "publishedAt": "2026-11-26T20:45:00.000Z",
       "updatedAt": "2026-11-26T20:45:00.000Z",
-      "category": "Outros assuntos",
-      "categories": [
-        "Outros assuntos"
-      ],
-      "tags": []
-    },
-    {
-      "id": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448145",
-      "source": "TRF3",
-      "title": "Agenda institucional: Presidente do TRF3 recebe embaixadores do Itamaraty",
-      "description": "Visita de cortesia reuniu embaixadores do Escritório de Representação do Ministério das Relações Exteriores em São Paulo e desembargadores da...",
-      "originalUrl": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448145",
-      "publishedAt": "2026-11-26T20:38:00.000Z",
-      "updatedAt": "2026-11-26T20:38:00.000Z",
       "category": "Outros assuntos",
       "categories": [
         "Outros assuntos"
