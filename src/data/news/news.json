@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "lastSyncAt": "2026-12-02T16:41:29.983Z",
-  "lastSuccessfulSyncAt": "2026-12-02T16:41:29.983Z",
-  "totalCount": 56,
+  "lastSyncAt": "2026-12-03T20:57:51.751Z",
+  "lastSuccessfulSyncAt": "2026-12-03T20:57:51.751Z",
+  "totalCount": 57,
   "sources": {
     "TRF3": {
       "source": "TRF3",
@@ -10,8 +10,8 @@
       "portalUrl": "https://web.trf3.jus.br/noticias/",
       "feedUrl": "https://web.trf3.jus.br/noticias/GerarRss/ExibirUltimasNoticias?tipo=Noticia",
       "available": true,
-      "lastSuccessAt": "2026-12-02T16:41:29.983Z",
-      "lastAttemptAt": "2026-12-02T16:41:29.983Z",
+      "lastSuccessAt": "2026-12-03T20:57:51.751Z",
+      "lastAttemptAt": "2026-12-03T20:57:51.751Z",
       "itemCount": 25,
       "etag": null,
       "lastModified": null,
@@ -24,7 +24,7 @@
       "feedUrl": "https://res.stj.jus.br/hrestp-c-portalp/RSS.xml",
       "available": false,
       "lastSuccessAt": "2026-12-01T20:29:03.071Z",
-      "lastAttemptAt": "2026-12-02T16:41:29.983Z",
+      "lastAttemptAt": "2026-12-03T20:57:51.751Z",
       "itemCount": 18,
       "etag": "1796155007106_807488",
       "lastModified": null,
@@ -35,16 +35,72 @@
       "name": "Supremo Tribunal Federal",
       "portalUrl": "https://noticias.stf.jus.br/",
       "feedUrl": "https://noticias.stf.jus.br/feed/",
-      "available": false,
-      "lastSuccessAt": "2026-12-01T20:32:27.931Z",
-      "lastAttemptAt": "2026-12-02T16:41:29.983Z",
-      "itemCount": 13,
-      "etag": "\"4fe7a1d435dce662693a3ce60c64e41e-gzip\"",
-      "lastModified": "Tue, 01 Dec 2026 20:22:53 GMT",
-      "statusMessage": "Fonte temporariamente indisponível; mantendo último cache válido."
+      "available": true,
+      "lastSuccessAt": "2026-12-03T20:57:51.751Z",
+      "lastAttemptAt": "2026-12-03T20:57:51.751Z",
+      "itemCount": 14,
+      "etag": "\"357a7588f00223487a2b12706dd3a8cf-gzip\"",
+      "lastModified": "Thu, 03 Dec 2026 20:51:28 GMT",
+      "statusMessage": "Fonte oficial sincronizada."
     }
   },
   "items": [
+    {
+      "id": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448324",
+      "source": "TRF3",
+      "title": "Nível de suporte não afasta a deficiência: TRF3 aplica entendimento do STF e da TNU e garante BPC a mulher autista",
+      "description": "Para a Oitava Turma, deficiência não se confunde com incapacidade para o trabalho, conforme a Convenção da ONU sobre os Direitos das Pessoas com...",
+      "originalUrl": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448324",
+      "publishedAt": "2026-12-03T19:50:00.000Z",
+      "updatedAt": "2026-12-03T19:50:00.000Z",
+      "category": "Direito Previdenciário",
+      "categories": [
+        "Direito Previdenciário"
+      ],
+      "tags": []
+    },
+    {
+      "id": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448323",
+      "source": "TRF3",
+      "title": "Nível de suporte não afasta a deficiência: TRF3 aplica entendimento do STF e da TNU e garante BPC a mulher autista",
+      "description": "Para a Oitava Turma, deficiência não se confunde com incapacidade para o trabalho, conforme a Convenção da ONU sobre os Direitos das Pessoas com...",
+      "originalUrl": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448323",
+      "publishedAt": "2026-12-03T19:50:00.000Z",
+      "updatedAt": "2026-12-03T19:50:00.000Z",
+      "category": "Direito Previdenciário",
+      "categories": [
+        "Direito Previdenciário"
+      ],
+      "tags": []
+    },
+    {
+      "id": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448322",
+      "source": "TRF3",
+      "title": "TRF3 instala 2ª Vara Federal de Naviraí/MS amanhã, 4 de dezembro",
+      "description": "Nova unidade vai ampliar o acesso à Justiça Federal em região estratégica do país O Tribunal Regional Federal da 3ª Região (TRF3) e a...",
+      "originalUrl": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448322",
+      "publishedAt": "2026-12-03T16:59:00.000Z",
+      "updatedAt": "2026-12-03T16:59:00.000Z",
+      "category": "Outros assuntos",
+      "categories": [
+        "Outros assuntos"
+      ],
+      "tags": []
+    },
+    {
+      "id": "https://noticias.stf.jus.br/?post_type=postsnoticias&p=168348",
+      "source": "STF",
+      "title": "Operação Sem Desconto: relator mantém prisões de dois investigados e concede domiciliar a outros dois",
+      "description": "Decisões foram proferidas pelo ministro André Mendonça, relator dos procedimentos penais que apuram fraudes no INSS",
+      "originalUrl": "https://noticias.stf.jus.br/postsnoticias/operacao-sem-desconto-relator-mantem-prisoes-de-dois-investigados-e-concede-domiciliar-a-outros-dois/",
+      "publishedAt": "2026-12-01T23:55:07.000Z",
+      "updatedAt": "2026-12-02T19:37:02.000Z",
+      "category": "Direito Previdenciário",
+      "categories": [
+        "Direito Previdenciário"
+      ],
+      "tags": []
+    },
     {
       "id": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448249",
       "source": "TRF3",
@@ -300,20 +356,6 @@
       "tags": []
     },
     {
-      "id": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448172",
-      "source": "TRF3",
-      "title": "Emag realiza seminário “Mandado de Segurança: Aplicações Práticas, Controvérsias Atuais e Tendências Jurisprudenciais”",
-      "description": "Palestras abordaram a aplicação do instrumento jurídico em diferentes áreas A Escola de Magistrados da Justiça Federal da 3ª Região (Emag)...",
-      "originalUrl": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448172",
-      "publishedAt": "2026-11-27T18:39:00.000Z",
-      "updatedAt": "2026-11-27T18:39:00.000Z",
-      "category": "Outros assuntos",
-      "categories": [
-        "Outros assuntos"
-      ],
-      "tags": []
-    },
-    {
       "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/27112026-STJ-No-Seu-Dia-discute-nepotismo-e-exigencia-de-dolo-para-caracterizacao-de-improbidade.aspx",
       "source": "STJ",
       "title": "STJ No Seu Dia discute nepotismo e exigência de dolo para caracterização de improbidade",
@@ -346,34 +388,6 @@
       "description": "Relator, ministro Marco Aurélio Bellizze, explicou que o prazo de prescrição em ações de desapropriação indireta começa com a posse efetiva do imóvel pelo poder público e quando o proprietário tem conhecimento da lesão ao seu direito.",
       "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/27112026-STJ-afasta-prescricao-em-acao-de-R--141-mi-contra-Terracap-e-Caesb-envolvendo-area-da-Fazenda-Sarandy-.aspx",
       "publishedAt": "2026-11-27T09:50:00.000Z",
-      "category": "Outros assuntos",
-      "categories": [
-        "Outros assuntos"
-      ],
-      "tags": []
-    },
-    {
-      "id": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448147",
-      "source": "TRF3",
-      "title": "TRF3 fortalece presença na fronteira sul-mato-grossense com nova Vara Federal em Corumbá",
-      "description": "Unidade amplia o acesso à Justiça Federal para mais de 118 mil moradores de Corumbá e Ladário Em um dos pontos mais estratégicos do território...",
-      "originalUrl": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448147",
-      "publishedAt": "2026-11-26T22:55:00.000Z",
-      "updatedAt": "2026-11-26T22:55:00.000Z",
-      "category": "Outros assuntos",
-      "categories": [
-        "Outros assuntos"
-      ],
-      "tags": []
-    },
-    {
-      "id": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448146",
-      "source": "TRF3",
-      "title": "Programa Lotações Integrativas do TRF3 foca na inclusão e no desenvolvimento profissional",
-      "description": "Iniciativa visa integração, produtividade dos setores e resultados institucionais A Secretaria de Gestão de Pessoas do Tribunal Regional Federal da 3ª Região...",
-      "originalUrl": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448146",
-      "publishedAt": "2026-11-26T20:45:00.000Z",
-      "updatedAt": "2026-11-26T20:45:00.000Z",
       "category": "Outros assuntos",
       "categories": [
         "Outros assuntos"
@@ -473,10 +487,10 @@
       "tags": []
     },
     {
-      "id": "/noticias/Noticiar/Exibir/447223",
+      "id": "/noticias/Noticiar/Exibir/447239",
       "source": "TRF3",
-      "title": "Palestra da Funpresp-Jud aborda os desafios da aposentadoria e a importância do planejamento financeiro",
-      "originalUrl": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/447223",
+      "title": "Homem é condenado por injúria racial contra servidora do INSS",
+      "originalUrl": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/447239",
       "publishedAt": "2026-10-09T15:00:00.000Z",
       "category": "Direito Previdenciário",
       "categories": [
@@ -485,10 +499,10 @@
       "tags": []
     },
     {
-      "id": "/noticias/Noticiar/Exibir/447239",
+      "id": "/noticias/Noticiar/Exibir/447223",
       "source": "TRF3",
-      "title": "Homem é condenado por injúria racial contra servidora do INSS",
-      "originalUrl": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/447239",
+      "title": "Palestra da Funpresp-Jud aborda os desafios da aposentadoria e a importância do planejamento financeiro",
+      "originalUrl": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/447223",
       "publishedAt": "2026-10-09T15:00:00.000Z",
       "category": "Direito Previdenciário",
       "categories": [
