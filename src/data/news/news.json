@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "lastSyncAt": "2026-12-04T19:40:30.088Z",
-  "lastSuccessfulSyncAt": "2026-12-04T19:40:30.088Z",
+  "lastSyncAt": "2026-12-05T02:50:35.120Z",
+  "lastSuccessfulSyncAt": "2026-12-05T02:50:35.120Z",
   "totalCount": 58,
   "sources": {
     "TRF3": {
@@ -10,8 +10,8 @@
       "portalUrl": "https://web.trf3.jus.br/noticias/",
       "feedUrl": "https://web.trf3.jus.br/noticias/GerarRss/ExibirUltimasNoticias?tipo=Noticia",
       "available": true,
-      "lastSuccessAt": "2026-12-04T19:40:30.088Z",
-      "lastAttemptAt": "2026-12-04T19:40:30.088Z",
+      "lastSuccessAt": "2026-12-05T02:50:35.120Z",
+      "lastAttemptAt": "2026-12-05T02:50:35.120Z",
       "itemCount": 26,
       "etag": null,
       "lastModified": null,
@@ -24,7 +24,7 @@
       "feedUrl": "https://res.stj.jus.br/hrestp-c-portalp/RSS.xml",
       "available": false,
       "lastSuccessAt": "2026-12-01T20:29:03.071Z",
-      "lastAttemptAt": "2026-12-04T19:40:30.088Z",
+      "lastAttemptAt": "2026-12-05T02:50:35.120Z",
       "itemCount": 18,
       "etag": "1796155007106_807488",
       "lastModified": null,
@@ -36,15 +36,43 @@
       "portalUrl": "https://noticias.stf.jus.br/",
       "feedUrl": "https://noticias.stf.jus.br/feed/",
       "available": true,
-      "lastSuccessAt": "2026-12-04T19:40:30.088Z",
-      "lastAttemptAt": "2026-12-04T19:40:30.088Z",
+      "lastSuccessAt": "2026-12-05T02:50:35.120Z",
+      "lastAttemptAt": "2026-12-05T02:50:35.120Z",
       "itemCount": 14,
-      "etag": "\"d834333c5ea2cb2eef73aa0283a0f4db-gzip\"",
-      "lastModified": "Fri, 04 Dec 2026 18:46:23 GMT",
+      "etag": "\"6f632ffb3bf1aa9965cbbd7e4c94a686-gzip\"",
+      "lastModified": "Fri, 04 Dec 2026 23:59:21 GMT",
       "statusMessage": "Fonte oficial sincronizada."
     }
   },
   "items": [
+    {
+      "id": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448360",
+      "source": "TRF3",
+      "title": "TRF3 concede aposentadoria por idade a trabalhadora rural que localizou a CTPS após o trânsito em julgado",
+      "description": "Na valoração da prova, aplicaram-se os protocolos para julgamento com perspectiva de gênero e perspectiva racial do CNJ A Terceira Seção do...",
+      "originalUrl": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448360",
+      "publishedAt": "2026-12-04T22:25:00.000Z",
+      "updatedAt": "2026-12-04T22:25:00.000Z",
+      "category": "Direito Previdenciário",
+      "categories": [
+        "Direito Previdenciário"
+      ],
+      "tags": []
+    },
+    {
+      "id": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448359",
+      "source": "TRF3",
+      "title": "TRF3 reconhece atividade especial a trabalhador de indústria gráfica que atuou exposto a agentes nocivos",
+      "description": "INSS deve restabelecer aposentadoria por tempo de contribuição e promover revisão da renda mensal A Nona Turma do Tribunal Regional Federal da 3ª Região...",
+      "originalUrl": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448359",
+      "publishedAt": "2026-12-04T20:55:00.000Z",
+      "updatedAt": "2026-12-04T20:55:00.000Z",
+      "category": "Direito Previdenciário",
+      "categories": [
+        "Direito Previdenciário"
+      ],
+      "tags": []
+    },
     {
       "id": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448358",
       "source": "TRF3",
@@ -277,20 +305,6 @@
       "tags": []
     },
     {
-      "id": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448210",
-      "source": "TRF3",
-      "title": "TRF3 confirma indenização por danos morais após incêndio em imóvel que resultou em morte de criança",
-      "description": "Tragédia foi decorrente de um conjunto de falhas estruturais e elétricas do imóvel, adquirido dentro do Programa Minha Casa, Minha Vida A Primeira Turma do Tribunal...",
-      "originalUrl": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448210",
-      "publishedAt": "2026-11-30T15:22:00.000Z",
-      "updatedAt": "2026-11-30T15:22:00.000Z",
-      "category": "Direito Civil",
-      "categories": [
-        "Direito Civil"
-      ],
-      "tags": []
-    },
-    {
       "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/30112026-Enfam-completa-20-anos-de-contribuicao-a-formacao-da-magistratura-brasileira.aspx",
       "source": "STJ",
       "title": "Enfam completa 20 anos de contribuição à formação da magistratura brasileira",
@@ -349,20 +363,6 @@
       "description": "Conheça as sugestões sobre funcionamento do cartão de crédito consignado apresentadas em audiência pública",
       "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/27112026-Conheca-as-sugestoe-sobre-funcionamento-do-cartao-de-credito-consignado-apresentadas-em-audiencia-publicas.aspx",
       "publishedAt": "2026-11-28T00:05:00.000Z",
-      "category": "Outros assuntos",
-      "categories": [
-        "Outros assuntos"
-      ],
-      "tags": []
-    },
-    {
-      "id": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448174",
-      "source": "TRF3",
-      "title": "Programa de Equalização reduz acervo do TRF3 em 15%",
-      "description": "Tempo médio de tramitação nos 52 gabinetes caiu 19% desde março de 2026 O Programa de Equalização do Acervo (PEA), estratégia...",
-      "originalUrl": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448174",
-      "publishedAt": "2026-11-27T20:39:00.000Z",
-      "updatedAt": "2026-11-27T20:39:00.000Z",
       "category": "Outros assuntos",
       "categories": [
         "Outros assuntos"
