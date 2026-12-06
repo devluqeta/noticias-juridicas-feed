@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "lastSyncAt": "2026-12-05T02:50:35.120Z",
-  "lastSuccessfulSyncAt": "2026-12-05T02:50:35.120Z",
+  "lastSyncAt": "2026-12-06T19:09:10.940Z",
+  "lastSuccessfulSyncAt": "2026-12-06T19:09:10.940Z",
   "totalCount": 58,
   "sources": {
     "TRF3": {
@@ -10,8 +10,8 @@
       "portalUrl": "https://web.trf3.jus.br/noticias/",
       "feedUrl": "https://web.trf3.jus.br/noticias/GerarRss/ExibirUltimasNoticias?tipo=Noticia",
       "available": true,
-      "lastSuccessAt": "2026-12-05T02:50:35.120Z",
-      "lastAttemptAt": "2026-12-05T02:50:35.120Z",
+      "lastSuccessAt": "2026-12-06T19:09:10.940Z",
+      "lastAttemptAt": "2026-12-06T19:09:10.940Z",
       "itemCount": 26,
       "etag": null,
       "lastModified": null,
@@ -22,13 +22,13 @@
       "name": "Superior Tribunal de Justiça",
       "portalUrl": "https://www.stj.jus.br/sites/portalp/Comunicacao/Noticias",
       "feedUrl": "https://res.stj.jus.br/hrestp-c-portalp/RSS.xml",
-      "available": false,
-      "lastSuccessAt": "2026-12-01T20:29:03.071Z",
-      "lastAttemptAt": "2026-12-05T02:50:35.120Z",
+      "available": true,
+      "lastSuccessAt": "2026-12-06T19:09:10.940Z",
+      "lastAttemptAt": "2026-12-06T19:09:10.940Z",
       "itemCount": 18,
-      "etag": "1796155007106_807488",
+      "etag": "1796583906040_818660",
       "lastModified": null,
-      "statusMessage": "Fonte temporariamente indisponível; mantendo último cache válido."
+      "statusMessage": "Fonte oficial sincronizada."
     },
     "STF": {
       "source": "STF",
@@ -36,15 +36,28 @@
       "portalUrl": "https://noticias.stf.jus.br/",
       "feedUrl": "https://noticias.stf.jus.br/feed/",
       "available": true,
-      "lastSuccessAt": "2026-12-05T02:50:35.120Z",
-      "lastAttemptAt": "2026-12-05T02:50:35.120Z",
+      "lastSuccessAt": "2026-12-06T19:09:10.940Z",
+      "lastAttemptAt": "2026-12-06T19:09:10.940Z",
       "itemCount": 14,
-      "etag": "\"6f632ffb3bf1aa9965cbbd7e4c94a686-gzip\"",
-      "lastModified": "Fri, 04 Dec 2026 23:59:21 GMT",
+      "etag": "\"3f48702473894e357bce2caa3417095d-gzip\"",
+      "lastModified": "Sun, 06 Dec 2026 15:26:22 GMT",
       "statusMessage": "Fonte oficial sincronizada."
     }
   },
   "items": [
+    {
+      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/06122026-Messod-Azulay-Neto-e-Paulo-Sergio-Domingues-completam-quatro-anos-no-STJ.aspx",
+      "source": "STJ",
+      "title": "Messod Azulay Neto e Paulo Sérgio Domingues completam quatro anos no STJ",
+      "description": "Messod Azulay Neto e Paulo Sérgio Domingues completam quatro anos no STJ",
+      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/06122026-Messod-Azulay-Neto-e-Paulo-Sergio-Domingues-completam-quatro-anos-no-STJ.aspx",
+      "publishedAt": "2026-12-06T11:00:00.000Z",
+      "category": "Outros assuntos",
+      "categories": [
+        "Outros assuntos"
+      ],
+      "tags": []
+    },
     {
       "id": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448360",
       "source": "TRF3",
@@ -74,6 +87,32 @@
       "tags": []
     },
     {
+      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/04122026-Simposio-sobre-relevancia-tera-lancamento-de-livro-e-debates-sobre-desafios-e-perspectivas-do-novo-regime.aspx",
+      "source": "STJ",
+      "title": "Simpósio sobre relevância terá lançamento de livro e debates sobre desafios e perspectivas do novo regime",
+      "description": "Simpósio sobre relevância terá lançamento de livro e debates sobre desafios e perspectivas do novo regime",
+      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/04122026-Simposio-sobre-relevancia-tera-lancamento-de-livro-e-debates-sobre-desafios-e-perspectivas-do-novo-regime.aspx",
+      "publishedAt": "2026-12-04T19:27:00.000Z",
+      "category": "Outros assuntos",
+      "categories": [
+        "Outros assuntos"
+      ],
+      "tags": []
+    },
+    {
+      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/04122026-Documentario-inspirado-em-julgamento-do-STJ-alerta-sobre-os-perigos-do-excesso-de-peso-no-transito.aspx",
+      "source": "STJ",
+      "title": "Documentário inspirado em julgamento do STJ alerta sobre os perigos do excesso de peso no trânsito",
+      "description": "Documentário inspirado em julgamento do STJ alerta sobre os perigos do excesso de peso no trânsito",
+      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/04122026-Documentario-inspirado-em-julgamento-do-STJ-alerta-sobre-os-perigos-do-excesso-de-peso-no-transito.aspx",
+      "publishedAt": "2026-12-04T18:03:00.000Z",
+      "category": "Outros assuntos",
+      "categories": [
+        "Outros assuntos"
+      ],
+      "tags": []
+    },
+    {
       "id": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448358",
       "source": "TRF3",
       "title": "Justiça consolida 10 Metas Nacionais para 2027 focadas em agilidade, efetividade e garantia de direitos",
@@ -81,6 +120,84 @@
       "originalUrl": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448358",
       "publishedAt": "2026-12-04T17:36:00.000Z",
       "updatedAt": "2026-12-04T17:36:00.000Z",
+      "category": "Outros assuntos",
+      "categories": [
+        "Outros assuntos"
+      ],
+      "tags": []
+    },
+    {
+      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/04122026-Novas-playlists-do-STJ-no-YouTube-acompanham-precedentes-sob-o-regime-da-relevancia.aspx",
+      "source": "STJ",
+      "title": "Novas playlists do STJ no YouTube acompanham precedentes sob o regime da relevância",
+      "description": "Novas playlists do STJ no YouTube acompanham precedentes sob o regime da relevância",
+      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/04122026-Novas-playlists-do-STJ-no-YouTube-acompanham-precedentes-sob-o-regime-da-relevancia.aspx",
+      "publishedAt": "2026-12-04T11:10:00.000Z",
+      "category": "Outros assuntos",
+      "categories": [
+        "Outros assuntos"
+      ],
+      "tags": []
+    },
+    {
+      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/04122026-STJ-esta-com-inscricoes-abertas-para-o-seminario-internacional-sobre-credito-publico-e-crise-empresarial.aspx",
+      "source": "STJ",
+      "title": "STJ está com inscrições abertas para o seminário internacional sobre crédito público e crise empresarial",
+      "description": "STJ está com inscrições abertas para o seminário internacional sobre crédito público e crise empresarial",
+      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/04122026-STJ-esta-com-inscricoes-abertas-para-o-seminario-internacional-sobre-credito-publico-e-crise-empresarial.aspx",
+      "publishedAt": "2026-12-04T11:05:00.000Z",
+      "category": "Outros assuntos",
+      "categories": [
+        "Outros assuntos"
+      ],
+      "tags": []
+    },
+    {
+      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/04122026-Reportagem-especial-mostra-como-o-STJ-aplica-a-lei-de-protecao-a-propriedade-industrial.aspx",
+      "source": "STJ",
+      "title": "Reportagem especial mostra como o STJ aplica a lei de proteção à propriedade industrial",
+      "description": "Reportagem especial mostra como o STJ aplica a lei de proteção à propriedade industrial",
+      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/04122026-Reportagem-especial-mostra-como-o-STJ-aplica-a-lei-de-protecao-a-propriedade-industrial.aspx",
+      "publishedAt": "2026-12-04T10:40:00.000Z",
+      "category": "Outros assuntos",
+      "categories": [
+        "Outros assuntos"
+      ],
+      "tags": []
+    },
+    {
+      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/04122026-Primeira-Secao-ajusta-criterios-para-valor-de-indenizacao-em-desapropriacoes--modulacao-de-efeitos-e-mantida.aspx",
+      "source": "STJ",
+      "title": "Primeira Seção ajusta critérios para valor de indenização em desapropriações; modulação de efeitos é mantida",
+      "description": "Sob o rito da relevância e relatoria do ministro Afrânio Vilela, colegiado define teses que podem atingir quase 100 mil ações sobre desapropriações em todo o país.",
+      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/04122026-Primeira-Secao-ajusta-criterios-para-valor-de-indenizacao-em-desapropriacoes--modulacao-de-efeitos-e-mantida.aspx",
+      "publishedAt": "2026-12-04T10:05:00.000Z",
+      "category": "Direito Civil",
+      "categories": [
+        "Direito Civil"
+      ],
+      "tags": []
+    },
+    {
+      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/04122026-Airbnb-volta-a-pauta-do-STJ-entenda-a-discussao-sobre-aluguel-de-curta-temporada-em-condominios.aspx",
+      "source": "STJ",
+      "title": "Airbnb volta à pauta do STJ: entenda a discussão sobre aluguel de curta temporada em condomínios",
+      "description": "Segunda Seção voltará a discutir a questão sob o rito dos recursos repetitivos. Diferentemente do julgamento anterior, a tese que vier a ser firmada pelo colegiado terá efeito vinculante e deverá ser observada por juízes e tribunais de todo o país.",
+      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/04122026-Airbnb-volta-a-pauta-do-STJ-entenda-a-discussao-sobre-aluguel-de-curta-temporada-em-condominios.aspx",
+      "publishedAt": "2026-12-04T09:50:00.000Z",
+      "category": "Direito Imobiliário",
+      "categories": [
+        "Direito Imobiliário"
+      ],
+      "tags": []
+    },
+    {
+      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/03122026-Mauro-Campbell-Marques-entrega-homenagens-do-Premio-Innovare-a-praticas-de-Rondonia-e-Mato-Grosso.aspx",
+      "source": "STJ",
+      "title": "Mauro Campbell Marques entrega homenagens do Prêmio Innovare a práticas de Rondônia e Mato Grosso",
+      "description": "Mauro Campbell Marques entrega homenagens do Prêmio Innovare a práticas de Rondônia e Mato Grosso",
+      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/03122026-Mauro-Campbell-Marques-entrega-homenagens-do-Premio-Innovare-a-praticas-de-Rondonia-e-Mato-Grosso.aspx",
+      "publishedAt": "2026-12-03T20:14:00.000Z",
       "category": "Outros assuntos",
       "categories": [
         "Outros assuntos"
@@ -116,6 +233,19 @@
       "tags": []
     },
     {
+      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/03122026-STJ-celebra-o-Dia-Internacional-da-Pessoa-com-Deficiencia-com-avancos-em-acessibilidade-e-inclusao.aspx",
+      "source": "STJ",
+      "title": "STJ celebra o Dia Internacional da Pessoa com Deficiência com avanços em acessibilidade e inclusão",
+      "description": "STJ celebra o Dia Internacional da Pessoa com Deficiência com avanços em acessibilidade e inclusão",
+      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/03122026-STJ-celebra-o-Dia-Internacional-da-Pessoa-com-Deficiencia-com-avancos-em-acessibilidade-e-inclusao.aspx",
+      "publishedAt": "2026-12-03T17:34:00.000Z",
+      "category": "Outros assuntos",
+      "categories": [
+        "Outros assuntos"
+      ],
+      "tags": []
+    },
+    {
       "id": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448322",
       "source": "TRF3",
       "title": "TRF3 instala 2ª Vara Federal de Naviraí/MS amanhã, 4 de dezembro",
@@ -140,6 +270,71 @@
       "category": "Outros assuntos",
       "categories": [
         "Outros assuntos"
+      ],
+      "tags": []
+    },
+    {
+      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/03122026-Terceira-Secao-transfere-sessao-ordinaria-de-3-de-dezembro-para-o-dia-9--as-13h40.aspx",
+      "source": "STJ",
+      "title": "Terceira Seção transfere sessão ordinária de 3 de dezembro para o dia 9, às 13h40",
+      "description": "Terceira Seção transfere sessão ordinária de 3 de dezembro para o dia 9, às 13h40",
+      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/03122026-Terceira-Secao-transfere-sessao-ordinaria-de-3-de-dezembro-para-o-dia-9--as-13h40.aspx",
+      "publishedAt": "2026-12-03T11:20:00.000Z",
+      "category": "Outros assuntos",
+      "categories": [
+        "Outros assuntos"
+      ],
+      "tags": []
+    },
+    {
+      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/03122026-Ministro-Joao-Otavio-de-Noronha-tem-trajetoria-de-24-anos-no-STJ.aspx",
+      "source": "STJ",
+      "title": "Ministro João Otávio de Noronha tem trajetória de 24 anos no STJ",
+      "description": "Ministro João Otávio de Noronha tem trajetória de 24 anos no STJ",
+      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/03122026-Ministro-Joao-Otavio-de-Noronha-tem-trajetoria-de-24-anos-no-STJ.aspx",
+      "publishedAt": "2026-12-03T11:15:00.000Z",
+      "category": "Outros assuntos",
+      "categories": [
+        "Outros assuntos"
+      ],
+      "tags": []
+    },
+    {
+      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/03122026-Corte-Especial-encerra-ano-forense-com-sessao-administrativa-marcada-para-as-9h-do-dia-18-.aspx",
+      "source": "STJ",
+      "title": "Corte Especial encerra ano forense com sessão administrativa marcada para as 9h do dia 18",
+      "description": "Corte Especial encerra ano forense com sessão administrativa marcada para as 9h do dia 18",
+      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/03122026-Corte-Especial-encerra-ano-forense-com-sessao-administrativa-marcada-para-as-9h-do-dia-18-.aspx",
+      "publishedAt": "2026-12-03T10:25:00.000Z",
+      "category": "Outros assuntos",
+      "categories": [
+        "Outros assuntos"
+      ],
+      "tags": []
+    },
+    {
+      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/03122026-Secao-reconhece-relevancia-em-discussao-sobre-dano-moral-em-acao-de-improbidade-e-admite-participacao-de-amici.aspx",
+      "source": "STJ",
+      "title": "Seção reconhece relevância em discussão sobre dano moral em ação de improbidade e admite participação de amici curiae",
+      "description": "Seção reconhece relevância em discussão sobre dano moral em ação de improbidade e admite participação de amici curiae",
+      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/03122026-Secao-reconhece-relevancia-em-discussao-sobre-dano-moral-em-acao-de-improbidade-e-admite-participacao-de-amici.aspx",
+      "publishedAt": "2026-12-03T10:00:00.000Z",
+      "category": "Outros assuntos",
+      "categories": [
+        "Outros assuntos"
+      ],
+      "tags": []
+    },
+    {
+      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/03122026-Tribunal-mantem-indenizacao-por-falha-em-airbag--mas-reduz-valores-por-culpa-concorrente-do-motorista.aspx",
+      "source": "STJ",
+      "title": "Tribunal mantém indenização por falha em airbag, mas reduz valores por culpa concorrente do motorista",
+      "description": "Para a Quarta Turma, falta de acionamento no airbag no acidente resultou em defeito indenizável do produto, mas culpa concorrente do motorista deve ser considerada no cálculo das indenizações.",
+      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/03122026-Tribunal-mantem-indenizacao-por-falha-em-airbag--mas-reduz-valores-por-culpa-concorrente-do-motorista.aspx",
+      "publishedAt": "2026-12-03T09:50:00.000Z",
+      "category": "Direito Civil",
+      "categories": [
+        "Direito Civil"
       ],
       "tags": []
     },
@@ -200,97 +395,6 @@
       "tags": []
     },
     {
-      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/01122026-STJ-apresenta-acoes-e-metas-para-2027-no-encerramento-do-20o-Encontro-Nacional-do-Poder-Judiciario.aspx",
-      "source": "STJ",
-      "title": "STJ apresenta ações e metas para 2027 no encerramento do 20º Encontro Nacional do Poder Judiciário",
-      "description": "STJ apresenta ações e metas para 2027 no encerramento do 20º Encontro Nacional do Poder Judiciário",
-      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/01122026-STJ-apresenta-acoes-e-metas-para-2027-no-encerramento-do-20o-Encontro-Nacional-do-Poder-Judiciario.aspx",
-      "publishedAt": "2026-12-01T19:49:00.000Z",
-      "category": "Outros assuntos",
-      "categories": [
-        "Outros assuntos"
-      ],
-      "tags": []
-    },
-    {
-      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/01122026-STJ-promove-seminario-e-cerimonia-de-incorporacao-da-biblioteca-particular-de-Rosa-e-Nelson-Nery.aspx",
-      "source": "STJ",
-      "title": "STJ promove seminário e cerimônia de incorporação da biblioteca particular de Rosa e Nelson Nery",
-      "description": "STJ promove seminário e cerimônia de incorporação da biblioteca particular de Rosa e Nelson Nery",
-      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/01122026-STJ-promove-seminario-e-cerimonia-de-incorporacao-da-biblioteca-particular-de-Rosa-e-Nelson-Nery.aspx",
-      "publishedAt": "2026-12-01T11:30:00.000Z",
-      "category": "Outros assuntos",
-      "categories": [
-        "Outros assuntos"
-      ],
-      "tags": []
-    },
-    {
-      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/01122026-STJ-Noticias-aborda-efeitos-de-decisao-do-STF-sobre-separacao-obrigatoria-de-bens-para-maiores-de-70-anos.aspx",
-      "source": "STJ",
-      "title": "STJ Notícias aborda efeitos de decisão do STF sobre separação obrigatória de bens para maiores de 70 anos",
-      "description": "STJ Notícias aborda efeitos de decisão do STF sobre separação obrigatória de bens para maiores de 70 anos",
-      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/01122026-STJ-Noticias-aborda-efeitos-de-decisao-do-STF-sobre-separacao-obrigatoria-de-bens-para-maiores-de-70-anos.aspx",
-      "publishedAt": "2026-12-01T10:55:00.000Z",
-      "category": "Outros assuntos",
-      "categories": [
-        "Outros assuntos"
-      ],
-      "tags": []
-    },
-    {
-      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/01122026-Segunda-Secao-limita-responsabilidade-de-empregador-por-recomposicao-de-reserva-em-previdencia-complementar.aspx",
-      "source": "STJ",
-      "title": "Segunda Seção limita responsabilidade de empregador por recomposição de reserva em previdência complementar",
-      "description": "Segunda Seção limita responsabilidade de empregador por recomposição de reserva em previdência complementar",
-      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/01122026-Segunda-Secao-limita-responsabilidade-de-empregador-por-recomposicao-de-reserva-em-previdencia-complementar.aspx",
-      "publishedAt": "2026-12-01T10:10:00.000Z",
-      "category": "Outros assuntos",
-      "categories": [
-        "Outros assuntos"
-      ],
-      "tags": []
-    },
-    {
-      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/01122026-STJ-analisa-45-questoes-no-novo-regime-de-relevancia-e-supera-media-mensal-dos-repetitivos.aspx",
-      "source": "STJ",
-      "title": "STJ analisa 45 questões no novo regime de relevância e supera média mensal dos repetitivos",
-      "description": "Do total de propostas incluídas ou analisadas pela nova sistemática, 23 tiveram sua relevância reconhecida. Outros casos estão em votação ou foram considerados como ausência ou rejeição da relevância.",
-      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/01122026-STJ-analisa-45-questoes-no-novo-regime-de-relevancia-e-supera-media-mensal-dos-repetitivos.aspx",
-      "publishedAt": "2026-12-01T10:00:00.000Z",
-      "category": "Outros assuntos",
-      "categories": [
-        "Outros assuntos"
-      ],
-      "tags": []
-    },
-    {
-      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/30112026-Encontro-Nacional-do-Poder-Judiciario-reune-tribunais-em-Fortaleza-para-definir-prioridades-ate-2032.aspx",
-      "source": "STJ",
-      "title": "Encontro Nacional do Poder Judiciário reúne tribunais em Fortaleza para definir prioridades até 2032",
-      "description": "Encontro Nacional do Poder Judiciário reúne tribunais em Fortaleza para definir prioridades até 2032",
-      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/30112026-Encontro-Nacional-do-Poder-Judiciario-reune-tribunais-em-Fortaleza-para-definir-prioridades-ate-2032.aspx",
-      "publishedAt": "2026-12-01T01:26:00.000Z",
-      "category": "Outros assuntos",
-      "categories": [
-        "Outros assuntos"
-      ],
-      "tags": []
-    },
-    {
-      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/30112026-STJ-alerta-para-golpe-com-falso-atendimento-judicial-pelo-WhatsApp.aspx",
-      "source": "STJ",
-      "title": "STJ alerta para golpe com falso atendimento judicial pelo WhatsApp",
-      "description": "STJ alerta para golpe com falso atendimento judicial pelo WhatsApp",
-      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/30112026-STJ-alerta-para-golpe-com-falso-atendimento-judicial-pelo-WhatsApp.aspx",
-      "publishedAt": "2026-11-30T21:03:00.000Z",
-      "category": "Outros assuntos",
-      "categories": [
-        "Outros assuntos"
-      ],
-      "tags": []
-    },
-    {
       "id": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448218",
       "source": "TRF3",
       "title": "TRF3 participa do XV Congresso Nacional das Ouvidorias Judiciais",
@@ -298,110 +402,6 @@
       "originalUrl": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448218",
       "publishedAt": "2026-11-30T19:49:00.000Z",
       "updatedAt": "2026-11-30T19:49:00.000Z",
-      "category": "Outros assuntos",
-      "categories": [
-        "Outros assuntos"
-      ],
-      "tags": []
-    },
-    {
-      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/30112026-Enfam-completa-20-anos-de-contribuicao-a-formacao-da-magistratura-brasileira.aspx",
-      "source": "STJ",
-      "title": "Enfam completa 20 anos de contribuição à formação da magistratura brasileira",
-      "description": "Enfam completa 20 anos de contribuição à formação da magistratura brasileira",
-      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/30112026-Enfam-completa-20-anos-de-contribuicao-a-formacao-da-magistratura-brasileira.aspx",
-      "publishedAt": "2026-11-30T14:11:00.000Z",
-      "category": "Outros assuntos",
-      "categories": [
-        "Outros assuntos"
-      ],
-      "tags": []
-    },
-    {
-      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/30112026-Mais-de-19-mil-pessoas-realizaram-a-prova-do-Enam-neste-domingo--29-.aspx",
-      "source": "STJ",
-      "title": "Mais de 19 mil pessoas realizaram a prova do Enam neste domingo (29)",
-      "description": "Mais de 19 mil pessoas realizaram a prova do Enam neste domingo (29)",
-      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/30112026-Mais-de-19-mil-pessoas-realizaram-a-prova-do-Enam-neste-domingo--29-.aspx",
-      "publishedAt": "2026-11-30T13:42:00.000Z",
-      "category": "Outros assuntos",
-      "categories": [
-        "Outros assuntos"
-      ],
-      "tags": []
-    },
-    {
-      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/30112026-Nao-incide-ICMS-no-fornecimento-de-smart-cards-as-instituicoes-financeiras-.aspx",
-      "source": "STJ",
-      "title": "Não incide ICMS no fornecimento de smart cards às instituições financeiras",
-      "description": "Não incide ICMS no fornecimento de smart cards às instituições financeiras",
-      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/30112026-Nao-incide-ICMS-no-fornecimento-de-smart-cards-as-instituicoes-financeiras-.aspx",
-      "publishedAt": "2026-11-30T10:10:00.000Z",
-      "category": "Outros assuntos",
-      "categories": [
-        "Outros assuntos"
-      ],
-      "tags": []
-    },
-    {
-      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/30112026-Regime-da-relevancia-Corte-Especial-decidira-se-impenhorabilidade-de-40-salarios-minimos-abrange-pessoas-juridicas.aspx",
-      "source": "STJ",
-      "title": "Regime da relevância: Corte Especial decidirá se impenhorabilidade de 40 salários mínimos abrange pessoas jurídicas",
-      "description": "Corte Especial determinou a suspensão de todos os processos que tratem da mesma matéria. Questão será submetida a julgamento sob a técnica de formação de precedente qualificado.",
-      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/30112026-Regime-da-relevancia-Corte-Especial-decidira-se-impenhorabilidade-de-40-salarios-minimos-abrange-pessoas-juridicas.aspx",
-      "publishedAt": "2026-11-30T09:55:00.000Z",
-      "category": "Outros assuntos",
-      "categories": [
-        "Outros assuntos"
-      ],
-      "tags": []
-    },
-    {
-      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/27112026-Conheca-as-sugestoe-sobre-funcionamento-do-cartao-de-credito-consignado-apresentadas-em-audiencia-publicas.aspx",
-      "source": "STJ",
-      "title": "Conheça as sugestões sobre funcionamento do cartão de crédito consignado apresentadas em audiência pública",
-      "description": "Conheça as sugestões sobre funcionamento do cartão de crédito consignado apresentadas em audiência pública",
-      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/27112026-Conheca-as-sugestoe-sobre-funcionamento-do-cartao-de-credito-consignado-apresentadas-em-audiencia-publicas.aspx",
-      "publishedAt": "2026-11-28T00:05:00.000Z",
-      "category": "Outros assuntos",
-      "categories": [
-        "Outros assuntos"
-      ],
-      "tags": []
-    },
-    {
-      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/27112026-STJ-No-Seu-Dia-discute-nepotismo-e-exigencia-de-dolo-para-caracterizacao-de-improbidade.aspx",
-      "source": "STJ",
-      "title": "STJ No Seu Dia discute nepotismo e exigência de dolo para caracterização de improbidade",
-      "description": "STJ No Seu Dia discute nepotismo e exigência de dolo para caracterização de improbidade",
-      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/27112026-STJ-No-Seu-Dia-discute-nepotismo-e-exigencia-de-dolo-para-caracterizacao-de-improbidade.aspx",
-      "publishedAt": "2026-11-27T10:45:00.000Z",
-      "category": "Outros assuntos",
-      "categories": [
-        "Outros assuntos"
-      ],
-      "tags": []
-    },
-    {
-      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/27112026-Acompanhe-a-transmissao-da-audiencia-publica-sobre-cartao-de-credito-consignado-promovida-nesta-sexta-feira--27-.aspx",
-      "source": "STJ",
-      "title": "Acompanhe a transmissão da audiência pública sobre cartão de crédito consignado promovida nesta sexta-feira (27)",
-      "description": "Acompanhe a transmissão da audiência pública sobre cartão de crédito consignado promovida nesta sexta-feira (27)",
-      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/27112026-Acompanhe-a-transmissao-da-audiencia-publica-sobre-cartao-de-credito-consignado-promovida-nesta-sexta-feira--27-.aspx",
-      "publishedAt": "2026-11-27T10:00:00.000Z",
-      "category": "Outros assuntos",
-      "categories": [
-        "Outros assuntos"
-      ],
-      "tags": []
-    },
-    {
-      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/27112026-STJ-afasta-prescricao-em-acao-de-R--141-mi-contra-Terracap-e-Caesb-envolvendo-area-da-Fazenda-Sarandy-.aspx",
-      "source": "STJ",
-      "title": "STJ afasta prescrição em ação de R$ 141 mi contra Terracap e Caesb envolvendo área da Fazenda Sarandy",
-      "description": "Relator, ministro Marco Aurélio Bellizze, explicou que o prazo de prescrição em ações de desapropriação indireta começa com a posse efetiva do imóvel pelo poder público e quando o proprietário tem conhecimento da lesão ao seu direito.",
-      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/27112026-STJ-afasta-prescricao-em-acao-de-R--141-mi-contra-Terracap-e-Caesb-envolvendo-area-da-Fazenda-Sarandy-.aspx",
-      "publishedAt": "2026-11-27T09:50:00.000Z",
       "category": "Outros assuntos",
       "categories": [
         "Outros assuntos"
