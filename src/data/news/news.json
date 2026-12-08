@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "lastSyncAt": "2026-12-08T00:25:30.763Z",
-  "lastSuccessfulSyncAt": "2026-12-08T00:25:30.763Z",
+  "lastSyncAt": "2026-12-08T22:17:48.468Z",
+  "lastSuccessfulSyncAt": "2026-12-08T22:17:48.468Z",
   "totalCount": 58,
   "sources": {
     "TRF3": {
@@ -10,8 +10,8 @@
       "portalUrl": "https://web.trf3.jus.br/noticias/",
       "feedUrl": "https://web.trf3.jus.br/noticias/GerarRss/ExibirUltimasNoticias?tipo=Noticia",
       "available": true,
-      "lastSuccessAt": "2026-12-08T00:25:30.763Z",
-      "lastAttemptAt": "2026-12-08T00:25:30.763Z",
+      "lastSuccessAt": "2026-12-08T22:17:48.468Z",
+      "lastAttemptAt": "2026-12-08T22:17:48.468Z",
       "itemCount": 26,
       "etag": null,
       "lastModified": null,
@@ -23,10 +23,10 @@
       "portalUrl": "https://www.stj.jus.br/sites/portalp/Comunicacao/Noticias",
       "feedUrl": "https://res.stj.jus.br/hrestp-c-portalp/RSS.xml",
       "available": true,
-      "lastSuccessAt": "2026-12-08T00:25:30.763Z",
-      "lastAttemptAt": "2026-12-08T00:25:30.763Z",
+      "lastSuccessAt": "2026-12-08T22:17:48.468Z",
+      "lastAttemptAt": "2026-12-08T22:17:48.468Z",
       "itemCount": 18,
-      "etag": "1796658902339_822526",
+      "etag": "1796746483435_802653",
       "lastModified": null,
       "statusMessage": "Fonte oficial sincronizada."
     },
@@ -37,7 +37,7 @@
       "feedUrl": "https://noticias.stf.jus.br/feed/",
       "available": false,
       "lastSuccessAt": "2026-12-06T19:09:10.940Z",
-      "lastAttemptAt": "2026-12-08T00:25:30.763Z",
+      "lastAttemptAt": "2026-12-08T22:17:48.468Z",
       "itemCount": 14,
       "etag": "\"3f48702473894e357bce2caa3417095d-gzip\"",
       "lastModified": "Sun, 06 Dec 2026 15:26:22 GMT",
@@ -45,6 +45,19 @@
     }
   },
   "items": [
+    {
+      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/08122026-STJ-Noticias-destaca-denuncia-recebida-contra-magistrados-por-venda-de-decisoes-no-TJMA.aspx",
+      "source": "STJ",
+      "title": "STJ Notícias destaca denúncia recebida contra magistrados por venda de decisões no TJMA",
+      "description": "STJ Notícias destaca denúncia recebida contra magistrados por venda de decisões no TJMA",
+      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/08122026-STJ-Noticias-destaca-denuncia-recebida-contra-magistrados-por-venda-de-decisoes-no-TJMA.aspx",
+      "publishedAt": "2026-12-08T16:00:00.000Z",
+      "category": "Outros assuntos",
+      "categories": [
+        "Outros assuntos"
+      ],
+      "tags": []
+    },
     {
       "id": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448390",
       "source": "TRF3",
@@ -333,19 +346,6 @@
       "description": "Corte Especial encerra ano forense com sessão administrativa marcada para as 9h do dia 18",
       "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/03122026-Corte-Especial-encerra-ano-forense-com-sessao-administrativa-marcada-para-as-9h-do-dia-18-.aspx",
       "publishedAt": "2026-12-03T10:25:00.000Z",
-      "category": "Outros assuntos",
-      "categories": [
-        "Outros assuntos"
-      ],
-      "tags": []
-    },
-    {
-      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/03122026-Secao-reconhece-relevancia-em-discussao-sobre-dano-moral-em-acao-de-improbidade-e-admite-participacao-de-amici.aspx",
-      "source": "STJ",
-      "title": "Seção reconhece relevância em discussão sobre dano moral em ação de improbidade e admite participação de amici curiae",
-      "description": "Seção reconhece relevância em discussão sobre dano moral em ação de improbidade e admite participação de amici curiae",
-      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/03122026-Secao-reconhece-relevancia-em-discussao-sobre-dano-moral-em-acao-de-improbidade-e-admite-participacao-de-amici.aspx",
-      "publishedAt": "2026-12-03T10:00:00.000Z",
       "category": "Outros assuntos",
       "categories": [
         "Outros assuntos"
