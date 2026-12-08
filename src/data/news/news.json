@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "lastSyncAt": "2026-12-06T19:09:10.940Z",
-  "lastSuccessfulSyncAt": "2026-12-06T19:09:10.940Z",
+  "lastSyncAt": "2026-12-08T00:25:30.763Z",
+  "lastSuccessfulSyncAt": "2026-12-08T00:25:30.763Z",
   "totalCount": 58,
   "sources": {
     "TRF3": {
@@ -10,8 +10,8 @@
       "portalUrl": "https://web.trf3.jus.br/noticias/",
       "feedUrl": "https://web.trf3.jus.br/noticias/GerarRss/ExibirUltimasNoticias?tipo=Noticia",
       "available": true,
-      "lastSuccessAt": "2026-12-06T19:09:10.940Z",
-      "lastAttemptAt": "2026-12-06T19:09:10.940Z",
+      "lastSuccessAt": "2026-12-08T00:25:30.763Z",
+      "lastAttemptAt": "2026-12-08T00:25:30.763Z",
       "itemCount": 26,
       "etag": null,
       "lastModified": null,
@@ -23,10 +23,10 @@
       "portalUrl": "https://www.stj.jus.br/sites/portalp/Comunicacao/Noticias",
       "feedUrl": "https://res.stj.jus.br/hrestp-c-portalp/RSS.xml",
       "available": true,
-      "lastSuccessAt": "2026-12-06T19:09:10.940Z",
-      "lastAttemptAt": "2026-12-06T19:09:10.940Z",
+      "lastSuccessAt": "2026-12-08T00:25:30.763Z",
+      "lastAttemptAt": "2026-12-08T00:25:30.763Z",
       "itemCount": 18,
-      "etag": "1796583906040_818660",
+      "etag": "1796658902339_822526",
       "lastModified": null,
       "statusMessage": "Fonte oficial sincronizada."
     },
@@ -35,16 +35,43 @@
       "name": "Supremo Tribunal Federal",
       "portalUrl": "https://noticias.stf.jus.br/",
       "feedUrl": "https://noticias.stf.jus.br/feed/",
-      "available": true,
+      "available": false,
       "lastSuccessAt": "2026-12-06T19:09:10.940Z",
-      "lastAttemptAt": "2026-12-06T19:09:10.940Z",
+      "lastAttemptAt": "2026-12-08T00:25:30.763Z",
       "itemCount": 14,
       "etag": "\"3f48702473894e357bce2caa3417095d-gzip\"",
       "lastModified": "Sun, 06 Dec 2026 15:26:22 GMT",
-      "statusMessage": "Fonte oficial sincronizada."
+      "statusMessage": "Fonte temporariamente indisponível; mantendo último cache válido."
     }
   },
   "items": [
+    {
+      "id": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448390",
+      "source": "TRF3",
+      "title": "Justiça Federal amplia a presença em Mato Grosso do Sul com a instalação da 2ª Vara Federal em Naviraí",
+      "description": "Nova unidade amplia o acesso ao Judiciário e beneficia 154 mil moradores da região Naviraí, cidade localizada no sul do estado de Mato Grosso do Sul, a 355...",
+      "originalUrl": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448390",
+      "publishedAt": "2026-12-07T16:27:00.000Z",
+      "updatedAt": "2026-12-07T16:27:00.000Z",
+      "category": "Outros assuntos",
+      "categories": [
+        "Outros assuntos"
+      ],
+      "tags": []
+    },
+    {
+      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/07122026-STJ-sedia-encontro-internacional-sobre-protecao-de-criancas-e-adolescentes-no-ambiente-digital-promovido-por-PF.aspx",
+      "source": "STJ",
+      "title": "STJ sedia encontro internacional sobre proteção de crianças e adolescentes no ambiente digital promovido por PF e UNODC",
+      "description": "STJ sedia encontro internacional sobre proteção de crianças e adolescentes no ambiente digital promovido por PF e UNODC",
+      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/07122026-STJ-sedia-encontro-internacional-sobre-protecao-de-criancas-e-adolescentes-no-ambiente-digital-promovido-por-PF.aspx",
+      "publishedAt": "2026-12-07T13:04:00.000Z",
+      "category": "Outros assuntos",
+      "categories": [
+        "Outros assuntos"
+      ],
+      "tags": []
+    },
     {
       "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/06122026-Messod-Azulay-Neto-e-Paulo-Sergio-Domingues-completam-quatro-anos-no-STJ.aspx",
       "source": "STJ",
@@ -326,19 +353,6 @@
       "tags": []
     },
     {
-      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/03122026-Tribunal-mantem-indenizacao-por-falha-em-airbag--mas-reduz-valores-por-culpa-concorrente-do-motorista.aspx",
-      "source": "STJ",
-      "title": "Tribunal mantém indenização por falha em airbag, mas reduz valores por culpa concorrente do motorista",
-      "description": "Para a Quarta Turma, falta de acionamento no airbag no acidente resultou em defeito indenizável do produto, mas culpa concorrente do motorista deve ser considerada no cálculo das indenizações.",
-      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/03122026-Tribunal-mantem-indenizacao-por-falha-em-airbag--mas-reduz-valores-por-culpa-concorrente-do-motorista.aspx",
-      "publishedAt": "2026-12-03T09:50:00.000Z",
-      "category": "Direito Civil",
-      "categories": [
-        "Direito Civil"
-      ],
-      "tags": []
-    },
-    {
       "id": "https://noticias.stf.jus.br/?post_type=postsnoticias&p=168348",
       "source": "STF",
       "title": "Operação Sem Desconto: relator mantém prisões de dois investigados e concede domiciliar a outros dois",
@@ -388,20 +402,6 @@
       "originalUrl": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448250",
       "publishedAt": "2026-12-01T21:43:00.000Z",
       "updatedAt": "2026-12-01T21:43:00.000Z",
-      "category": "Outros assuntos",
-      "categories": [
-        "Outros assuntos"
-      ],
-      "tags": []
-    },
-    {
-      "id": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448218",
-      "source": "TRF3",
-      "title": "TRF3 participa do XV Congresso Nacional das Ouvidorias Judiciais",
-      "description": "Evento reuniu representantes do Judiciário brasileiro de 25 a 28 de novembro O Tribunal Regional Federal da 3ª Região (TRF3) participou do XV Congresso Nacional das...",
-      "originalUrl": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448218",
-      "publishedAt": "2026-11-30T19:49:00.000Z",
-      "updatedAt": "2026-11-30T19:49:00.000Z",
       "category": "Outros assuntos",
       "categories": [
         "Outros assuntos"
