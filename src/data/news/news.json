@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "lastSyncAt": "2026-12-08T22:17:48.468Z",
-  "lastSuccessfulSyncAt": "2026-12-08T22:17:48.468Z",
+  "lastSyncAt": "2026-12-10T01:21:54.376Z",
+  "lastSuccessfulSyncAt": "2026-12-10T01:21:54.376Z",
   "totalCount": 58,
   "sources": {
     "TRF3": {
@@ -10,8 +10,8 @@
       "portalUrl": "https://web.trf3.jus.br/noticias/",
       "feedUrl": "https://web.trf3.jus.br/noticias/GerarRss/ExibirUltimasNoticias?tipo=Noticia",
       "available": true,
-      "lastSuccessAt": "2026-12-08T22:17:48.468Z",
-      "lastAttemptAt": "2026-12-08T22:17:48.468Z",
+      "lastSuccessAt": "2026-12-10T01:21:54.376Z",
+      "lastAttemptAt": "2026-12-10T01:21:54.376Z",
       "itemCount": 26,
       "etag": null,
       "lastModified": null,
@@ -23,10 +23,10 @@
       "portalUrl": "https://www.stj.jus.br/sites/portalp/Comunicacao/Noticias",
       "feedUrl": "https://res.stj.jus.br/hrestp-c-portalp/RSS.xml",
       "available": true,
-      "lastSuccessAt": "2026-12-08T22:17:48.468Z",
-      "lastAttemptAt": "2026-12-08T22:17:48.468Z",
+      "lastSuccessAt": "2026-12-10T01:21:54.376Z",
+      "lastAttemptAt": "2026-12-10T01:21:54.376Z",
       "itemCount": 18,
-      "etag": "1796746483435_802653",
+      "etag": "1796858320804_803955",
       "lastModified": null,
       "statusMessage": "Fonte oficial sincronizada."
     },
@@ -37,7 +37,7 @@
       "feedUrl": "https://noticias.stf.jus.br/feed/",
       "available": false,
       "lastSuccessAt": "2026-12-06T19:09:10.940Z",
-      "lastAttemptAt": "2026-12-08T22:17:48.468Z",
+      "lastAttemptAt": "2026-12-10T01:21:54.376Z",
       "itemCount": 14,
       "etag": "\"3f48702473894e357bce2caa3417095d-gzip\"",
       "lastModified": "Sun, 06 Dec 2026 15:26:22 GMT",
@@ -45,6 +45,127 @@
     }
   },
   "items": [
+    {
+      "id": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448428",
+      "source": "TRF3",
+      "title": "Estudantes de Sorocaba/SP e de Itaquaquecetuba/SP recebem certificado de conciliadores mirins no TRF3",
+      "description": "Solenidade contou com a presença de magistrados, servidores, professores e estudantes O Tribunal Regional Federal da 3ª Região (TRF3) promoveu, no dia 7 de...",
+      "originalUrl": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448428",
+      "publishedAt": "2026-12-09T22:03:00.000Z",
+      "updatedAt": "2026-12-09T22:03:00.000Z",
+      "category": "Outros assuntos",
+      "categories": [
+        "Outros assuntos"
+      ],
+      "tags": []
+    },
+    {
+      "id": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448429",
+      "source": "TRF3",
+      "title": "CNJ promove seminário internacional sobre integridade e transparência no Judiciário",
+      "description": "Evento ocorre na Faculdade de Direito da USP na próxima sexta-feira (11/12) A ética na magistratura, a transparência de dados e a independência judicial estarão...",
+      "originalUrl": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448429",
+      "publishedAt": "2026-12-09T20:15:00.000Z",
+      "updatedAt": "2026-12-09T20:15:00.000Z",
+      "category": "Outros assuntos",
+      "categories": [
+        "Outros assuntos"
+      ],
+      "tags": []
+    },
+    {
+      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/09122026-STJ-sedia-encontro-internacional-pela-protecao-de-criancas-e-adolescentes-no-ambiente-digital.aspx",
+      "source": "STJ",
+      "title": "STJ sedia encontro internacional pela proteção de crianças e adolescentes no ambiente digital",
+      "description": "STJ sedia encontro internacional pela proteção de crianças e adolescentes no ambiente digital",
+      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/09122026-STJ-sedia-encontro-internacional-pela-protecao-de-criancas-e-adolescentes-no-ambiente-digital.aspx",
+      "publishedAt": "2026-12-09T19:50:00.000Z",
+      "category": "Outros assuntos",
+      "categories": [
+        "Outros assuntos"
+      ],
+      "tags": []
+    },
+    {
+      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/9122026-Entender-Direito-debate-litigancia-abusiva-e-repetitivo-sobre-interesse-de-agir-em-acoes-de-consumo.aspx",
+      "source": "STJ",
+      "title": "Entender Direito debate litigância abusiva e repetitivo sobre interesse de agir em ações de consumo",
+      "description": "Entender Direito debate litigância abusiva e repetitivo sobre interesse de agir em ações de consumo",
+      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/9122026-Entender-Direito-debate-litigancia-abusiva-e-repetitivo-sobre-interesse-de-agir-em-acoes-de-consumo.aspx",
+      "publishedAt": "2026-12-09T18:19:00.000Z",
+      "category": "Outros assuntos",
+      "categories": [
+        "Outros assuntos"
+      ],
+      "tags": []
+    },
+    {
+      "id": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448422",
+      "source": "TRF3",
+      "title": "TRF3 suspende até o dia 11 prazos em ações da Caixa que tramitam no 2º Grau",
+      "description": "Instabilidade em sistemas do banco ocasionou a medida O Tribunal Regional Federal da 3ª Região (TRF3) determinou a suspensão dos prazos processuais, de 7 a 11 de...",
+      "originalUrl": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448422",
+      "publishedAt": "2026-12-09T16:34:00.000Z",
+      "updatedAt": "2026-12-09T16:34:00.000Z",
+      "category": "Outros assuntos",
+      "categories": [
+        "Outros assuntos"
+      ],
+      "tags": []
+    },
+    {
+      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/09122026-Ministro-Sergio-Kukina-trata-dos-avancos-e-desafios-da-inclusao-das-pessoas-com-deficiencia-no-Poder-Judiciario.aspx",
+      "source": "STJ",
+      "title": "Ministro Sérgio Kukina trata dos avanços e desafios da inclusão das pessoas com deficiência no Poder Judiciário",
+      "description": "Ministro Sérgio Kukina trata dos avanços e desafios da inclusão das pessoas com deficiência no Poder Judiciário",
+      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/09122026-Ministro-Sergio-Kukina-trata-dos-avancos-e-desafios-da-inclusao-das-pessoas-com-deficiencia-no-Poder-Judiciario.aspx",
+      "publishedAt": "2026-12-09T15:21:00.000Z",
+      "category": "Outros assuntos",
+      "categories": [
+        "Outros assuntos"
+      ],
+      "tags": []
+    },
+    {
+      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/09122026-Sessao-ordinaria-da-Quinta-Turma-no-dia-15-de-dezembro-tera-inicio-as-10h.aspx",
+      "source": "STJ",
+      "title": "Sessão ordinária da Quinta Turma no dia 15 de dezembro terá início às 10h",
+      "description": "Sessão ordinária da Quinta Turma no dia 15 de dezembro terá início às 10h",
+      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/09122026-Sessao-ordinaria-da-Quinta-Turma-no-dia-15-de-dezembro-tera-inicio-as-10h.aspx",
+      "publishedAt": "2026-12-09T10:45:00.000Z",
+      "category": "Outros assuntos",
+      "categories": [
+        "Outros assuntos"
+      ],
+      "tags": []
+    },
+    {
+      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/09122026-Mantida-condenacao-do-humorista-Danilo-Gentili-por-ofensas-contra-deputada-federal-Samia-Bomfim.aspx",
+      "source": "STJ",
+      "title": "Mantida condenação do humorista Danilo Gentili por ofensas contra deputada federal Sâmia Bomfim",
+      "description": "Mantida condenação do humorista Danilo Gentili por ofensas contra deputada federal Sâmia Bomfim",
+      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/09122026-Mantida-condenacao-do-humorista-Danilo-Gentili-por-ofensas-contra-deputada-federal-Samia-Bomfim.aspx",
+      "publishedAt": "2026-12-09T10:00:00.000Z",
+      "category": "Outros assuntos",
+      "categories": [
+        "Outros assuntos"
+      ],
+      "tags": []
+    },
+    {
+      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/09122026-Milhas-aereas-integram-patrimonio-do-titular-e-podem-ser-transmitidas-por-heranca.aspx",
+      "source": "STJ",
+      "title": "Milhas aéreas integram patrimônio do titular e podem ser transmitidas por herança",
+      "description": "Terceira Turma considerou abusivas, por violação ao CDC, as cláusulas de programas de fidelidade que determinam o cancelamento dos pontos após a morte do titular da conta.",
+      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/09122026-Milhas-aereas-integram-patrimonio-do-titular-e-podem-ser-transmitidas-por-heranca.aspx",
+      "publishedAt": "2026-12-09T09:50:00.000Z",
+      "category": "Direito do Consumidor",
+      "categories": [
+        "Direito do Consumidor",
+        "Direito de Família e Sucessões"
+      ],
+      "tags": []
+    },
     {
       "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/08122026-STJ-Noticias-destaca-denuncia-recebida-contra-magistrados-por-venda-de-decisoes-no-TJMA.aspx",
       "source": "STJ",
@@ -219,32 +340,6 @@
       "tags": []
     },
     {
-      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/04122026-Airbnb-volta-a-pauta-do-STJ-entenda-a-discussao-sobre-aluguel-de-curta-temporada-em-condominios.aspx",
-      "source": "STJ",
-      "title": "Airbnb volta à pauta do STJ: entenda a discussão sobre aluguel de curta temporada em condomínios",
-      "description": "Segunda Seção voltará a discutir a questão sob o rito dos recursos repetitivos. Diferentemente do julgamento anterior, a tese que vier a ser firmada pelo colegiado terá efeito vinculante e deverá ser observada por juízes e tribunais de todo o país.",
-      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/04122026-Airbnb-volta-a-pauta-do-STJ-entenda-a-discussao-sobre-aluguel-de-curta-temporada-em-condominios.aspx",
-      "publishedAt": "2026-12-04T09:50:00.000Z",
-      "category": "Direito Imobiliário",
-      "categories": [
-        "Direito Imobiliário"
-      ],
-      "tags": []
-    },
-    {
-      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/03122026-Mauro-Campbell-Marques-entrega-homenagens-do-Premio-Innovare-a-praticas-de-Rondonia-e-Mato-Grosso.aspx",
-      "source": "STJ",
-      "title": "Mauro Campbell Marques entrega homenagens do Prêmio Innovare a práticas de Rondônia e Mato Grosso",
-      "description": "Mauro Campbell Marques entrega homenagens do Prêmio Innovare a práticas de Rondônia e Mato Grosso",
-      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/03122026-Mauro-Campbell-Marques-entrega-homenagens-do-Premio-Innovare-a-praticas-de-Rondonia-e-Mato-Grosso.aspx",
-      "publishedAt": "2026-12-03T20:14:00.000Z",
-      "category": "Outros assuntos",
-      "categories": [
-        "Outros assuntos"
-      ],
-      "tags": []
-    },
-    {
       "id": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448323",
       "source": "TRF3",
       "title": "Nível de suporte não afasta a deficiência: TRF3 aplica entendimento do STF e da TNU e garante BPC a mulher autista",
@@ -269,19 +364,6 @@
       "category": "Direito Previdenciário",
       "categories": [
         "Direito Previdenciário"
-      ],
-      "tags": []
-    },
-    {
-      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/03122026-STJ-celebra-o-Dia-Internacional-da-Pessoa-com-Deficiencia-com-avancos-em-acessibilidade-e-inclusao.aspx",
-      "source": "STJ",
-      "title": "STJ celebra o Dia Internacional da Pessoa com Deficiência com avanços em acessibilidade e inclusão",
-      "description": "STJ celebra o Dia Internacional da Pessoa com Deficiência com avanços em acessibilidade e inclusão",
-      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/03122026-STJ-celebra-o-Dia-Internacional-da-Pessoa-com-Deficiencia-com-avancos-em-acessibilidade-e-inclusao.aspx",
-      "publishedAt": "2026-12-03T17:34:00.000Z",
-      "category": "Outros assuntos",
-      "categories": [
-        "Outros assuntos"
       ],
       "tags": []
     },
@@ -314,45 +396,6 @@
       "tags": []
     },
     {
-      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/03122026-Terceira-Secao-transfere-sessao-ordinaria-de-3-de-dezembro-para-o-dia-9--as-13h40.aspx",
-      "source": "STJ",
-      "title": "Terceira Seção transfere sessão ordinária de 3 de dezembro para o dia 9, às 13h40",
-      "description": "Terceira Seção transfere sessão ordinária de 3 de dezembro para o dia 9, às 13h40",
-      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/03122026-Terceira-Secao-transfere-sessao-ordinaria-de-3-de-dezembro-para-o-dia-9--as-13h40.aspx",
-      "publishedAt": "2026-12-03T11:20:00.000Z",
-      "category": "Outros assuntos",
-      "categories": [
-        "Outros assuntos"
-      ],
-      "tags": []
-    },
-    {
-      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/03122026-Ministro-Joao-Otavio-de-Noronha-tem-trajetoria-de-24-anos-no-STJ.aspx",
-      "source": "STJ",
-      "title": "Ministro João Otávio de Noronha tem trajetória de 24 anos no STJ",
-      "description": "Ministro João Otávio de Noronha tem trajetória de 24 anos no STJ",
-      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/03122026-Ministro-Joao-Otavio-de-Noronha-tem-trajetoria-de-24-anos-no-STJ.aspx",
-      "publishedAt": "2026-12-03T11:15:00.000Z",
-      "category": "Outros assuntos",
-      "categories": [
-        "Outros assuntos"
-      ],
-      "tags": []
-    },
-    {
-      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/03122026-Corte-Especial-encerra-ano-forense-com-sessao-administrativa-marcada-para-as-9h-do-dia-18-.aspx",
-      "source": "STJ",
-      "title": "Corte Especial encerra ano forense com sessão administrativa marcada para as 9h do dia 18",
-      "description": "Corte Especial encerra ano forense com sessão administrativa marcada para as 9h do dia 18",
-      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/03122026-Corte-Especial-encerra-ano-forense-com-sessao-administrativa-marcada-para-as-9h-do-dia-18-.aspx",
-      "publishedAt": "2026-12-03T10:25:00.000Z",
-      "category": "Outros assuntos",
-      "categories": [
-        "Outros assuntos"
-      ],
-      "tags": []
-    },
-    {
       "id": "https://noticias.stf.jus.br/?post_type=postsnoticias&p=168348",
       "source": "STF",
       "title": "Operação Sem Desconto: relator mantém prisões de dois investigados e concede domiciliar a outros dois",
@@ -363,48 +406,6 @@
       "category": "Direito Previdenciário",
       "categories": [
         "Direito Previdenciário"
-      ],
-      "tags": []
-    },
-    {
-      "id": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448249",
-      "source": "TRF3",
-      "title": "Presidente do TRF3 recebe medalha em comemoração dos 135 anos da Rota",
-      "description": "Solenidade contou com homenagens, condecorações e apresentações militares O presidente do Tribunal Regional Federal da 3ª Região (TRF3), desembargador...",
-      "originalUrl": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448249",
-      "publishedAt": "2026-12-01T21:50:00.000Z",
-      "updatedAt": "2026-12-01T21:50:00.000Z",
-      "category": "Outros assuntos",
-      "categories": [
-        "Outros assuntos"
-      ],
-      "tags": []
-    },
-    {
-      "id": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448247",
-      "source": "TRF3",
-      "title": "TRF3 participa do 20º Encontro Nacional do Poder Judiciário",
-      "description": "Evento, em Fortaleza, reuniu dirigentes e lideranças dos tribunais para avaliar resultados e aprovar metas O Tribunal Regional Federal da 3ª Região (TRF3) participou do...",
-      "originalUrl": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448247",
-      "publishedAt": "2026-12-01T21:49:00.000Z",
-      "updatedAt": "2026-12-01T21:49:00.000Z",
-      "category": "Outros assuntos",
-      "categories": [
-        "Outros assuntos"
-      ],
-      "tags": []
-    },
-    {
-      "id": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448250",
-      "source": "TRF3",
-      "title": "TRF3 abre Feira Artesanal de Natal 2026",
-      "description": "Evento reúne artesãos e afroempreendedores até 4 de dezembro no térreo do edifício-sede O Tribunal Regional Federal da 3ª Região...",
-      "originalUrl": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448250",
-      "publishedAt": "2026-12-01T21:43:00.000Z",
-      "updatedAt": "2026-12-01T21:43:00.000Z",
-      "category": "Outros assuntos",
-      "categories": [
-        "Outros assuntos"
       ],
       "tags": []
     },
