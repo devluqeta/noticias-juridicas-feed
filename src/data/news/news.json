@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "lastSyncAt": "2026-12-10T01:21:54.376Z",
-  "lastSuccessfulSyncAt": "2026-12-10T01:21:54.376Z",
+  "lastSyncAt": "2026-12-11T04:18:20.827Z",
+  "lastSuccessfulSyncAt": "2026-12-11T04:18:20.827Z",
   "totalCount": 58,
   "sources": {
     "TRF3": {
@@ -10,8 +10,8 @@
       "portalUrl": "https://web.trf3.jus.br/noticias/",
       "feedUrl": "https://web.trf3.jus.br/noticias/GerarRss/ExibirUltimasNoticias?tipo=Noticia",
       "available": true,
-      "lastSuccessAt": "2026-12-10T01:21:54.376Z",
-      "lastAttemptAt": "2026-12-10T01:21:54.376Z",
+      "lastSuccessAt": "2026-12-11T04:18:20.827Z",
+      "lastAttemptAt": "2026-12-11T04:18:20.827Z",
       "itemCount": 26,
       "etag": null,
       "lastModified": null,
@@ -23,10 +23,10 @@
       "portalUrl": "https://www.stj.jus.br/sites/portalp/Comunicacao/Noticias",
       "feedUrl": "https://res.stj.jus.br/hrestp-c-portalp/RSS.xml",
       "available": true,
-      "lastSuccessAt": "2026-12-10T01:21:54.376Z",
-      "lastAttemptAt": "2026-12-10T01:21:54.376Z",
+      "lastSuccessAt": "2026-12-11T04:18:20.827Z",
+      "lastAttemptAt": "2026-12-11T04:18:20.827Z",
       "itemCount": 18,
-      "etag": "1796858320804_803955",
+      "etag": "1796945558964_802820",
       "lastModified": null,
       "statusMessage": "Fonte oficial sincronizada."
     },
@@ -37,7 +37,7 @@
       "feedUrl": "https://noticias.stf.jus.br/feed/",
       "available": false,
       "lastSuccessAt": "2026-12-06T19:09:10.940Z",
-      "lastAttemptAt": "2026-12-10T01:21:54.376Z",
+      "lastAttemptAt": "2026-12-11T04:18:20.827Z",
       "itemCount": 14,
       "etag": "\"3f48702473894e357bce2caa3417095d-gzip\"",
       "lastModified": "Sun, 06 Dec 2026 15:26:22 GMT",
@@ -45,6 +45,98 @@
     }
   },
   "items": [
+    {
+      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/10122026-Novos-servidores-do-STJ-sao-recebidos-em-cerimonia-de-boas-vindas.aspx",
+      "source": "STJ",
+      "title": "Novos servidores do STJ são recebidos em cerimônia de boas-vindas",
+      "description": "Novos servidores do STJ são recebidos em cerimônia de boas-vindas",
+      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/10122026-Novos-servidores-do-STJ-sao-recebidos-em-cerimonia-de-boas-vindas.aspx",
+      "publishedAt": "2026-12-10T22:59:00.000Z",
+      "category": "Outros assuntos",
+      "categories": [
+        "Outros assuntos"
+      ],
+      "tags": []
+    },
+    {
+      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/10122026-STJ-promove-debate-internacional-sobre-credito-publico-e-crise-empresarial.aspx",
+      "source": "STJ",
+      "title": "STJ promove debate internacional sobre crédito público e crise empresarial",
+      "description": "STJ promove debate internacional sobre crédito público e crise empresarial",
+      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/10122026-STJ-promove-debate-internacional-sobre-credito-publico-e-crise-empresarial.aspx",
+      "publishedAt": "2026-12-10T22:16:00.000Z",
+      "category": "Outros assuntos",
+      "categories": [
+        "Outros assuntos"
+      ],
+      "tags": []
+    },
+    {
+      "id": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448462",
+      "source": "TRF3",
+      "title": "TRF3 confirma especialidade do trabalho de coletor de lixo e assegura concessão de aposentadoria a segurado",
+      "description": "Homem desempenhou as atividades com exposição habitual a agentes biológicos nocivos A Sétima Turma do Tribunal Regional Federal da 3ª Região (TRF3)...",
+      "originalUrl": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448462",
+      "publishedAt": "2026-12-10T22:03:00.000Z",
+      "updatedAt": "2026-12-10T22:03:00.000Z",
+      "category": "Direito Previdenciário",
+      "categories": [
+        "Direito Previdenciário"
+      ],
+      "tags": []
+    },
+    {
+      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/10122026-Seminario-discute-litigancia--seguranca-juridica-e-solucoes-para-minimizar-a-judicializacao.aspx",
+      "source": "STJ",
+      "title": "Seminário discute litigância, segurança jurídica e soluções para minimizar a judicialização",
+      "description": "Seminário discute litigância, segurança jurídica e soluções para minimizar a judicialização",
+      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/10122026-Seminario-discute-litigancia--seguranca-juridica-e-solucoes-para-minimizar-a-judicializacao.aspx",
+      "publishedAt": "2026-12-10T18:14:00.000Z",
+      "category": "Outros assuntos",
+      "categories": [
+        "Outros assuntos"
+      ],
+      "tags": []
+    },
+    {
+      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/10122026-Homenagens-e-anuncio-de-novos-projetos-marcam-comemoracao-dos-20-anos-da-Enfam.aspx",
+      "source": "STJ",
+      "title": "Homenagens e anúncio de novos projetos marcam comemoração dos 20 anos da Enfam",
+      "description": "Homenagens e anúncio de novos projetos marcam comemoração dos 20 anos da Enfam",
+      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/10122026-Homenagens-e-anuncio-de-novos-projetos-marcam-comemoracao-dos-20-anos-da-Enfam.aspx",
+      "publishedAt": "2026-12-10T14:24:00.000Z",
+      "category": "Outros assuntos",
+      "categories": [
+        "Outros assuntos"
+      ],
+      "tags": []
+    },
+    {
+      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/10122026-Local-de-agencia-em-contrato-bancario-define-foro-para-acoes-contra-instituicoes-financeiras--decide-Segunda-Secao.aspx",
+      "source": "STJ",
+      "title": "Local de agência em contrato bancário define foro para ações contra instituições financeiras, decide Segunda Seção",
+      "description": "Ao analisar conflito de competência, a Segunda Seção entendeu que a mudança do local de julgamento realizada de ofício pelo juiz não pode acontecer simplesmente porque o magistrado entende que outro foro é mais conveniente ou adequado para julgar a ação.",
+      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/10122026-Local-de-agencia-em-contrato-bancario-define-foro-para-acoes-contra-instituicoes-financeiras--decide-Segunda-Secao.aspx",
+      "publishedAt": "2026-12-10T10:00:00.000Z",
+      "category": "Direito Civil",
+      "categories": [
+        "Direito Civil"
+      ],
+      "tags": []
+    },
+    {
+      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/10122026-STJ-realiza-seminario-internacional-sobre-credito-publico-e-crise-empresarial.aspx",
+      "source": "STJ",
+      "title": "STJ realiza seminário internacional sobre crédito público e crise empresarial",
+      "description": "STJ realiza seminário internacional sobre crédito público e crise empresarial",
+      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/10122026-STJ-realiza-seminario-internacional-sobre-credito-publico-e-crise-empresarial.aspx",
+      "publishedAt": "2026-12-10T10:00:00.000Z",
+      "category": "Outros assuntos",
+      "categories": [
+        "Outros assuntos"
+      ],
+      "tags": []
+    },
     {
       "id": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448428",
       "source": "TRF3",
@@ -248,32 +340,6 @@
       "tags": []
     },
     {
-      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/04122026-Simposio-sobre-relevancia-tera-lancamento-de-livro-e-debates-sobre-desafios-e-perspectivas-do-novo-regime.aspx",
-      "source": "STJ",
-      "title": "Simpósio sobre relevância terá lançamento de livro e debates sobre desafios e perspectivas do novo regime",
-      "description": "Simpósio sobre relevância terá lançamento de livro e debates sobre desafios e perspectivas do novo regime",
-      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/04122026-Simposio-sobre-relevancia-tera-lancamento-de-livro-e-debates-sobre-desafios-e-perspectivas-do-novo-regime.aspx",
-      "publishedAt": "2026-12-04T19:27:00.000Z",
-      "category": "Outros assuntos",
-      "categories": [
-        "Outros assuntos"
-      ],
-      "tags": []
-    },
-    {
-      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/04122026-Documentario-inspirado-em-julgamento-do-STJ-alerta-sobre-os-perigos-do-excesso-de-peso-no-transito.aspx",
-      "source": "STJ",
-      "title": "Documentário inspirado em julgamento do STJ alerta sobre os perigos do excesso de peso no trânsito",
-      "description": "Documentário inspirado em julgamento do STJ alerta sobre os perigos do excesso de peso no trânsito",
-      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/04122026-Documentario-inspirado-em-julgamento-do-STJ-alerta-sobre-os-perigos-do-excesso-de-peso-no-transito.aspx",
-      "publishedAt": "2026-12-04T18:03:00.000Z",
-      "category": "Outros assuntos",
-      "categories": [
-        "Outros assuntos"
-      ],
-      "tags": []
-    },
-    {
       "id": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448358",
       "source": "TRF3",
       "title": "Justiça consolida 10 Metas Nacionais para 2027 focadas em agilidade, efetividade e garantia de direitos",
@@ -284,58 +350,6 @@
       "category": "Outros assuntos",
       "categories": [
         "Outros assuntos"
-      ],
-      "tags": []
-    },
-    {
-      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/04122026-Novas-playlists-do-STJ-no-YouTube-acompanham-precedentes-sob-o-regime-da-relevancia.aspx",
-      "source": "STJ",
-      "title": "Novas playlists do STJ no YouTube acompanham precedentes sob o regime da relevância",
-      "description": "Novas playlists do STJ no YouTube acompanham precedentes sob o regime da relevância",
-      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/04122026-Novas-playlists-do-STJ-no-YouTube-acompanham-precedentes-sob-o-regime-da-relevancia.aspx",
-      "publishedAt": "2026-12-04T11:10:00.000Z",
-      "category": "Outros assuntos",
-      "categories": [
-        "Outros assuntos"
-      ],
-      "tags": []
-    },
-    {
-      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/04122026-STJ-esta-com-inscricoes-abertas-para-o-seminario-internacional-sobre-credito-publico-e-crise-empresarial.aspx",
-      "source": "STJ",
-      "title": "STJ está com inscrições abertas para o seminário internacional sobre crédito público e crise empresarial",
-      "description": "STJ está com inscrições abertas para o seminário internacional sobre crédito público e crise empresarial",
-      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/04122026-STJ-esta-com-inscricoes-abertas-para-o-seminario-internacional-sobre-credito-publico-e-crise-empresarial.aspx",
-      "publishedAt": "2026-12-04T11:05:00.000Z",
-      "category": "Outros assuntos",
-      "categories": [
-        "Outros assuntos"
-      ],
-      "tags": []
-    },
-    {
-      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/04122026-Reportagem-especial-mostra-como-o-STJ-aplica-a-lei-de-protecao-a-propriedade-industrial.aspx",
-      "source": "STJ",
-      "title": "Reportagem especial mostra como o STJ aplica a lei de proteção à propriedade industrial",
-      "description": "Reportagem especial mostra como o STJ aplica a lei de proteção à propriedade industrial",
-      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/04122026-Reportagem-especial-mostra-como-o-STJ-aplica-a-lei-de-protecao-a-propriedade-industrial.aspx",
-      "publishedAt": "2026-12-04T10:40:00.000Z",
-      "category": "Outros assuntos",
-      "categories": [
-        "Outros assuntos"
-      ],
-      "tags": []
-    },
-    {
-      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/04122026-Primeira-Secao-ajusta-criterios-para-valor-de-indenizacao-em-desapropriacoes--modulacao-de-efeitos-e-mantida.aspx",
-      "source": "STJ",
-      "title": "Primeira Seção ajusta critérios para valor de indenização em desapropriações; modulação de efeitos é mantida",
-      "description": "Sob o rito da relevância e relatoria do ministro Afrânio Vilela, colegiado define teses que podem atingir quase 100 mil ações sobre desapropriações em todo o país.",
-      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/04122026-Primeira-Secao-ajusta-criterios-para-valor-de-indenizacao-em-desapropriacoes--modulacao-de-efeitos-e-mantida.aspx",
-      "publishedAt": "2026-12-04T10:05:00.000Z",
-      "category": "Direito Civil",
-      "categories": [
-        "Direito Civil"
       ],
       "tags": []
     },
@@ -375,20 +389,6 @@
       "originalUrl": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448322",
       "publishedAt": "2026-12-03T16:59:00.000Z",
       "updatedAt": "2026-12-03T16:59:00.000Z",
-      "category": "Outros assuntos",
-      "categories": [
-        "Outros assuntos"
-      ],
-      "tags": []
-    },
-    {
-      "id": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448325",
-      "source": "TRF3",
-      "title": "TRF3 participa de congresso latino-americano de auditoria interna",
-      "description": "Evento no Rio de Janeiro reuniu especialistas dos setores público e privado de diversos países para debater inovação, tecnologia e boas práticas em auditoria ...",
-      "originalUrl": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448325",
-      "publishedAt": "2026-12-03T14:48:00.000Z",
-      "updatedAt": "2026-12-03T14:48:00.000Z",
       "category": "Outros assuntos",
       "categories": [
         "Outros assuntos"
