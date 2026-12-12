@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "lastSyncAt": "2026-12-11T04:18:20.827Z",
-  "lastSuccessfulSyncAt": "2026-12-11T04:18:20.827Z",
-  "totalCount": 58,
+  "lastSyncAt": "2026-12-12T04:04:08.118Z",
+  "lastSuccessfulSyncAt": "2026-12-12T04:04:08.118Z",
+  "totalCount": 59,
   "sources": {
     "TRF3": {
       "source": "TRF3",
@@ -10,8 +10,8 @@
       "portalUrl": "https://web.trf3.jus.br/noticias/",
       "feedUrl": "https://web.trf3.jus.br/noticias/GerarRss/ExibirUltimasNoticias?tipo=Noticia",
       "available": true,
-      "lastSuccessAt": "2026-12-11T04:18:20.827Z",
-      "lastAttemptAt": "2026-12-11T04:18:20.827Z",
+      "lastSuccessAt": "2026-12-12T04:04:08.118Z",
+      "lastAttemptAt": "2026-12-12T04:04:08.118Z",
       "itemCount": 26,
       "etag": null,
       "lastModified": null,
@@ -23,10 +23,10 @@
       "portalUrl": "https://www.stj.jus.br/sites/portalp/Comunicacao/Noticias",
       "feedUrl": "https://res.stj.jus.br/hrestp-c-portalp/RSS.xml",
       "available": true,
-      "lastSuccessAt": "2026-12-11T04:18:20.827Z",
-      "lastAttemptAt": "2026-12-11T04:18:20.827Z",
-      "itemCount": 18,
-      "etag": "1796945558964_802820",
+      "lastSuccessAt": "2026-12-12T04:04:08.118Z",
+      "lastAttemptAt": "2026-12-12T04:04:08.118Z",
+      "itemCount": 19,
+      "etag": "1797035326296_786162",
       "lastModified": null,
       "statusMessage": "Fonte oficial sincronizada."
     },
@@ -37,7 +37,7 @@
       "feedUrl": "https://noticias.stf.jus.br/feed/",
       "available": false,
       "lastSuccessAt": "2026-12-06T19:09:10.940Z",
-      "lastAttemptAt": "2026-12-11T04:18:20.827Z",
+      "lastAttemptAt": "2026-12-12T04:04:08.118Z",
       "itemCount": 14,
       "etag": "\"3f48702473894e357bce2caa3417095d-gzip\"",
       "lastModified": "Sun, 06 Dec 2026 15:26:22 GMT",
@@ -45,6 +45,98 @@
     }
   },
   "items": [
+    {
+      "id": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448486",
+      "source": "TRF3",
+      "title": "TRF3 inaugura 3ª Exposição de Artes Visuais e mostra \"Vozes que Cuidam\"",
+      "description": "Visitação fica aberta ao público até 18 de dezembro no térreo da Corte Para celebrar o encerramento do ano, o Tribunal Regional Federal da 3ª...",
+      "originalUrl": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448486",
+      "publishedAt": "2026-12-11T21:45:00.000Z",
+      "updatedAt": "2026-12-11T21:45:00.000Z",
+      "category": "Outros assuntos",
+      "categories": [
+        "Outros assuntos"
+      ],
+      "tags": []
+    },
+    {
+      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/11122026-Anuario-da-Justica-Federal-2026-destaca-impactos-do-filtro-de-relevancia-nos-tribunais.aspx",
+      "source": "STJ",
+      "title": "Anuário da Justiça Federal 2026 destaca impactos do filtro de relevância nos tribunais",
+      "description": "Anuário da Justiça Federal 2026 destaca impactos do filtro de relevância nos tribunais",
+      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/11122026-Anuario-da-Justica-Federal-2026-destaca-impactos-do-filtro-de-relevancia-nos-tribunais.aspx",
+      "publishedAt": "2026-12-11T21:11:00.000Z",
+      "category": "Outros assuntos",
+      "categories": [
+        "Outros assuntos"
+      ],
+      "tags": []
+    },
+    {
+      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/11122026-STJ-participa-do-Encontro-Nacional-de-Heteroidentificacao.aspx",
+      "source": "STJ",
+      "title": "STJ participa do Encontro Nacional de Heteroidentificação",
+      "description": "STJ participa do Encontro Nacional de Heteroidentificação",
+      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/11122026-STJ-participa-do-Encontro-Nacional-de-Heteroidentificacao.aspx",
+      "publishedAt": "2026-12-11T19:00:00.000Z",
+      "category": "Outros assuntos",
+      "categories": [
+        "Outros assuntos"
+      ],
+      "tags": []
+    },
+    {
+      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/11122026-Ministros-Afranio-Vilela-e-Teodoro-Silva-Santos-recebem-Titulo-de-Cidadao-Espirito-Santense.aspx",
+      "source": "STJ",
+      "title": "Ministros Afrânio Vilela e Teodoro Silva Santos recebem Título de Cidadão Espírito-Santense",
+      "description": "Ministros Afrânio Vilela e Teodoro Silva Santos recebem Título de Cidadão Espírito-Santense",
+      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/11122026-Ministros-Afranio-Vilela-e-Teodoro-Silva-Santos-recebem-Titulo-de-Cidadao-Espirito-Santense.aspx",
+      "publishedAt": "2026-12-11T18:05:00.000Z",
+      "category": "Outros assuntos",
+      "categories": [
+        "Outros assuntos"
+      ],
+      "tags": []
+    },
+    {
+      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/11122026-STJ-suspende-prazos-processuais-a-partir-de-20-de-dezembro.aspx",
+      "source": "STJ",
+      "title": "STJ suspende prazos processuais a partir de 20 de dezembro",
+      "description": "STJ suspende prazos processuais a partir de 20 de dezembro",
+      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/11122026-STJ-suspende-prazos-processuais-a-partir-de-20-de-dezembro.aspx",
+      "publishedAt": "2026-12-11T10:50:00.000Z",
+      "category": "Outros assuntos",
+      "categories": [
+        "Outros assuntos"
+      ],
+      "tags": []
+    },
+    {
+      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/11122026-Primeira-Secao-vai-definir-se-incide-contribuicao-previdenciaria-patronal-no-rateio-do-Fundeb-e-do-Fundef.aspx",
+      "source": "STJ",
+      "title": "Primeira Seção vai definir se incide contribuição previdenciária patronal no rateio do Fundeb e do Fundef",
+      "description": "Primeira Seção vai definir se incide contribuição previdenciária patronal no rateio do Fundeb e do Fundef",
+      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/11122026-Primeira-Secao-vai-definir-se-incide-contribuicao-previdenciaria-patronal-no-rateio-do-Fundeb-e-do-Fundef.aspx",
+      "publishedAt": "2026-12-11T10:05:00.000Z",
+      "category": "Direito Previdenciário",
+      "categories": [
+        "Direito Previdenciário"
+      ],
+      "tags": []
+    },
+    {
+      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/11122026-STJ-determina-novo-juri-de-mandante-da-morte-de-psicologa-por-crime-de-organizacao-criminosa.aspx",
+      "source": "STJ",
+      "title": "STJ determina novo júri de mandante da morte de psicóloga por crime de organização criminosa",
+      "description": "Júri condenou homem pelo homicídio, mas o absolveu do crime de organização criminosa. Quinta Turma considerou que absolvição pelo quesito genérico contrariou as provas dos autos.",
+      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/11122026-STJ-determina-novo-juri-de-mandante-da-morte-de-psicologa-por-crime-de-organizacao-criminosa.aspx",
+      "publishedAt": "2026-12-11T09:55:00.000Z",
+      "category": "Outros assuntos",
+      "categories": [
+        "Outros assuntos"
+      ],
+      "tags": []
+    },
     {
       "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/10122026-Novos-servidores-do-STJ-sao-recebidos-em-cerimonia-de-boas-vindas.aspx",
       "source": "STJ",
@@ -232,46 +324,6 @@
       "tags": []
     },
     {
-      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/09122026-Mantida-condenacao-do-humorista-Danilo-Gentili-por-ofensas-contra-deputada-federal-Samia-Bomfim.aspx",
-      "source": "STJ",
-      "title": "Mantida condenação do humorista Danilo Gentili por ofensas contra deputada federal Sâmia Bomfim",
-      "description": "Mantida condenação do humorista Danilo Gentili por ofensas contra deputada federal Sâmia Bomfim",
-      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/09122026-Mantida-condenacao-do-humorista-Danilo-Gentili-por-ofensas-contra-deputada-federal-Samia-Bomfim.aspx",
-      "publishedAt": "2026-12-09T10:00:00.000Z",
-      "category": "Outros assuntos",
-      "categories": [
-        "Outros assuntos"
-      ],
-      "tags": []
-    },
-    {
-      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/09122026-Milhas-aereas-integram-patrimonio-do-titular-e-podem-ser-transmitidas-por-heranca.aspx",
-      "source": "STJ",
-      "title": "Milhas aéreas integram patrimônio do titular e podem ser transmitidas por herança",
-      "description": "Terceira Turma considerou abusivas, por violação ao CDC, as cláusulas de programas de fidelidade que determinam o cancelamento dos pontos após a morte do titular da conta.",
-      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/09122026-Milhas-aereas-integram-patrimonio-do-titular-e-podem-ser-transmitidas-por-heranca.aspx",
-      "publishedAt": "2026-12-09T09:50:00.000Z",
-      "category": "Direito do Consumidor",
-      "categories": [
-        "Direito do Consumidor",
-        "Direito de Família e Sucessões"
-      ],
-      "tags": []
-    },
-    {
-      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/08122026-STJ-Noticias-destaca-denuncia-recebida-contra-magistrados-por-venda-de-decisoes-no-TJMA.aspx",
-      "source": "STJ",
-      "title": "STJ Notícias destaca denúncia recebida contra magistrados por venda de decisões no TJMA",
-      "description": "STJ Notícias destaca denúncia recebida contra magistrados por venda de decisões no TJMA",
-      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/08122026-STJ-Noticias-destaca-denuncia-recebida-contra-magistrados-por-venda-de-decisoes-no-TJMA.aspx",
-      "publishedAt": "2026-12-08T16:00:00.000Z",
-      "category": "Outros assuntos",
-      "categories": [
-        "Outros assuntos"
-      ],
-      "tags": []
-    },
-    {
       "id": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448390",
       "source": "TRF3",
       "title": "Justiça Federal amplia a presença em Mato Grosso do Sul com a instalação da 2ª Vara Federal em Naviraí",
@@ -279,32 +331,6 @@
       "originalUrl": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448390",
       "publishedAt": "2026-12-07T16:27:00.000Z",
       "updatedAt": "2026-12-07T16:27:00.000Z",
-      "category": "Outros assuntos",
-      "categories": [
-        "Outros assuntos"
-      ],
-      "tags": []
-    },
-    {
-      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/07122026-STJ-sedia-encontro-internacional-sobre-protecao-de-criancas-e-adolescentes-no-ambiente-digital-promovido-por-PF.aspx",
-      "source": "STJ",
-      "title": "STJ sedia encontro internacional sobre proteção de crianças e adolescentes no ambiente digital promovido por PF e UNODC",
-      "description": "STJ sedia encontro internacional sobre proteção de crianças e adolescentes no ambiente digital promovido por PF e UNODC",
-      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/07122026-STJ-sedia-encontro-internacional-sobre-protecao-de-criancas-e-adolescentes-no-ambiente-digital-promovido-por-PF.aspx",
-      "publishedAt": "2026-12-07T13:04:00.000Z",
-      "category": "Outros assuntos",
-      "categories": [
-        "Outros assuntos"
-      ],
-      "tags": []
-    },
-    {
-      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/06122026-Messod-Azulay-Neto-e-Paulo-Sergio-Domingues-completam-quatro-anos-no-STJ.aspx",
-      "source": "STJ",
-      "title": "Messod Azulay Neto e Paulo Sérgio Domingues completam quatro anos no STJ",
-      "description": "Messod Azulay Neto e Paulo Sérgio Domingues completam quatro anos no STJ",
-      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/06122026-Messod-Azulay-Neto-e-Paulo-Sergio-Domingues-completam-quatro-anos-no-STJ.aspx",
-      "publishedAt": "2026-12-06T11:00:00.000Z",
       "category": "Outros assuntos",
       "categories": [
         "Outros assuntos"
@@ -378,20 +404,6 @@
       "category": "Direito Previdenciário",
       "categories": [
         "Direito Previdenciário"
-      ],
-      "tags": []
-    },
-    {
-      "id": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448322",
-      "source": "TRF3",
-      "title": "TRF3 instala 2ª Vara Federal de Naviraí/MS amanhã, 4 de dezembro",
-      "description": "Nova unidade vai ampliar o acesso à Justiça Federal em região estratégica do país O Tribunal Regional Federal da 3ª Região (TRF3) e a...",
-      "originalUrl": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448322",
-      "publishedAt": "2026-12-03T16:59:00.000Z",
-      "updatedAt": "2026-12-03T16:59:00.000Z",
-      "category": "Outros assuntos",
-      "categories": [
-        "Outros assuntos"
       ],
       "tags": []
     },
