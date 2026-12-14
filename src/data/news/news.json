@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "lastSyncAt": "2026-12-12T04:04:08.118Z",
-  "lastSuccessfulSyncAt": "2026-12-12T04:04:08.118Z",
-  "totalCount": 59,
+  "lastSyncAt": "2026-12-14T02:25:22.664Z",
+  "lastSuccessfulSyncAt": "2026-12-14T02:25:22.664Z",
+  "totalCount": 60,
   "sources": {
     "TRF3": {
       "source": "TRF3",
@@ -10,8 +10,8 @@
       "portalUrl": "https://web.trf3.jus.br/noticias/",
       "feedUrl": "https://web.trf3.jus.br/noticias/GerarRss/ExibirUltimasNoticias?tipo=Noticia",
       "available": true,
-      "lastSuccessAt": "2026-12-12T04:04:08.118Z",
-      "lastAttemptAt": "2026-12-12T04:04:08.118Z",
+      "lastSuccessAt": "2026-12-14T02:25:22.664Z",
+      "lastAttemptAt": "2026-12-14T02:25:22.664Z",
       "itemCount": 26,
       "etag": null,
       "lastModified": null,
@@ -23,10 +23,10 @@
       "portalUrl": "https://www.stj.jus.br/sites/portalp/Comunicacao/Noticias",
       "feedUrl": "https://res.stj.jus.br/hrestp-c-portalp/RSS.xml",
       "available": true,
-      "lastSuccessAt": "2026-12-12T04:04:08.118Z",
-      "lastAttemptAt": "2026-12-12T04:04:08.118Z",
-      "itemCount": 19,
-      "etag": "1797035326296_786162",
+      "lastSuccessAt": "2026-12-14T02:25:22.664Z",
+      "lastAttemptAt": "2026-12-14T02:25:22.664Z",
+      "itemCount": 20,
+      "etag": "1797201846877_799296",
       "lastModified": null,
       "statusMessage": "Fonte oficial sincronizada."
     },
@@ -37,7 +37,7 @@
       "feedUrl": "https://noticias.stf.jus.br/feed/",
       "available": false,
       "lastSuccessAt": "2026-12-06T19:09:10.940Z",
-      "lastAttemptAt": "2026-12-12T04:04:08.118Z",
+      "lastAttemptAt": "2026-12-14T02:25:22.664Z",
       "itemCount": 14,
       "etag": "\"3f48702473894e357bce2caa3417095d-gzip\"",
       "lastModified": "Sun, 06 Dec 2026 15:26:22 GMT",
@@ -45,6 +45,58 @@
     }
   },
   "items": [
+    {
+      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/13122026-Retrospectiva-2026-no-ano-da-relevancia--STJ-fortalece-precedentes-e-julga-casos-de-impacto-nacional.aspx",
+      "source": "STJ",
+      "title": "Retrospectiva 2026: no ano da relevância, STJ fortalece precedentes e julga casos de impacto nacional",
+      "description": "Ano marca início do novo regime de tramitação de recursos especiais no tribunal. Colegiados julgadores avançam na definição de temas de repercussão social.",
+      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/13122026-Retrospectiva-2026-no-ano-da-relevancia--STJ-fortalece-precedentes-e-julga-casos-de-impacto-nacional.aspx",
+      "publishedAt": "2026-12-13T10:05:00.000Z",
+      "category": "Outros assuntos",
+      "categories": [
+        "Outros assuntos"
+      ],
+      "tags": []
+    },
+    {
+      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/13122026-Caso-Boate-Kiss-e-teses-sobre-calculo-de-pena-por-trafico-marcaram-julgamentos-de-direito-penal-em-2026.aspx",
+      "source": "STJ",
+      "title": "Caso Boate Kiss e teses sobre cálculo de pena por tráfico marcaram julgamentos de direito penal em 2026",
+      "description": "Caso Boate Kiss e teses sobre cálculo de pena por tráfico marcaram julgamentos de direito penal em 2026",
+      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/13122026-Caso-Boate-Kiss-e-teses-sobre-calculo-de-pena-por-trafico-marcaram-julgamentos-de-direito-penal-em-2026.aspx",
+      "publishedAt": "2026-12-13T10:00:00.000Z",
+      "category": "Outros assuntos",
+      "categories": [
+        "Outros assuntos"
+      ],
+      "tags": []
+    },
+    {
+      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/13122026-Relacoes-familiares-e-mundo-digital-decisoes-que-marcaram-o-direito-privado-no-STJ-em-2026.aspx",
+      "source": "STJ",
+      "title": "Relações familiares e mundo digital: decisões que marcaram o direito privado no STJ em 2026",
+      "description": "Relações familiares e mundo digital: decisões que marcaram o direito privado no STJ em 2026",
+      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/13122026-Relacoes-familiares-e-mundo-digital-decisoes-que-marcaram-o-direito-privado-no-STJ-em-2026.aspx",
+      "publishedAt": "2026-12-13T09:50:00.000Z",
+      "category": "Outros assuntos",
+      "categories": [
+        "Outros assuntos"
+      ],
+      "tags": []
+    },
+    {
+      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/13122026-Questoes-tributarias--beneficios-previdenciarios-e-prompt-injection-estao-entre-os-destaques-no-direito-publico.aspx",
+      "source": "STJ",
+      "title": "Questões tributárias, benefícios previdenciários e prompt injection estão entre os destaques no direito público",
+      "description": "Questões tributárias, benefícios previdenciários e prompt injection estão entre os destaques no direito público",
+      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/13122026-Questoes-tributarias--beneficios-previdenciarios-e-prompt-injection-estao-entre-os-destaques-no-direito-publico.aspx",
+      "publishedAt": "2026-12-13T09:45:00.000Z",
+      "category": "Direito Previdenciário",
+      "categories": [
+        "Direito Previdenciário"
+      ],
+      "tags": []
+    },
     {
       "id": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448486",
       "source": "TRF3",
@@ -271,19 +323,6 @@
       "tags": []
     },
     {
-      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/9122026-Entender-Direito-debate-litigancia-abusiva-e-repetitivo-sobre-interesse-de-agir-em-acoes-de-consumo.aspx",
-      "source": "STJ",
-      "title": "Entender Direito debate litigância abusiva e repetitivo sobre interesse de agir em ações de consumo",
-      "description": "Entender Direito debate litigância abusiva e repetitivo sobre interesse de agir em ações de consumo",
-      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/9122026-Entender-Direito-debate-litigancia-abusiva-e-repetitivo-sobre-interesse-de-agir-em-acoes-de-consumo.aspx",
-      "publishedAt": "2026-12-09T18:19:00.000Z",
-      "category": "Outros assuntos",
-      "categories": [
-        "Outros assuntos"
-      ],
-      "tags": []
-    },
-    {
       "id": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448422",
       "source": "TRF3",
       "title": "TRF3 suspende até o dia 11 prazos em ações da Caixa que tramitam no 2º Grau",
@@ -291,32 +330,6 @@
       "originalUrl": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448422",
       "publishedAt": "2026-12-09T16:34:00.000Z",
       "updatedAt": "2026-12-09T16:34:00.000Z",
-      "category": "Outros assuntos",
-      "categories": [
-        "Outros assuntos"
-      ],
-      "tags": []
-    },
-    {
-      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/09122026-Ministro-Sergio-Kukina-trata-dos-avancos-e-desafios-da-inclusao-das-pessoas-com-deficiencia-no-Poder-Judiciario.aspx",
-      "source": "STJ",
-      "title": "Ministro Sérgio Kukina trata dos avanços e desafios da inclusão das pessoas com deficiência no Poder Judiciário",
-      "description": "Ministro Sérgio Kukina trata dos avanços e desafios da inclusão das pessoas com deficiência no Poder Judiciário",
-      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/09122026-Ministro-Sergio-Kukina-trata-dos-avancos-e-desafios-da-inclusao-das-pessoas-com-deficiencia-no-Poder-Judiciario.aspx",
-      "publishedAt": "2026-12-09T15:21:00.000Z",
-      "category": "Outros assuntos",
-      "categories": [
-        "Outros assuntos"
-      ],
-      "tags": []
-    },
-    {
-      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/09122026-Sessao-ordinaria-da-Quinta-Turma-no-dia-15-de-dezembro-tera-inicio-as-10h.aspx",
-      "source": "STJ",
-      "title": "Sessão ordinária da Quinta Turma no dia 15 de dezembro terá início às 10h",
-      "description": "Sessão ordinária da Quinta Turma no dia 15 de dezembro terá início às 10h",
-      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/09122026-Sessao-ordinaria-da-Quinta-Turma-no-dia-15-de-dezembro-tera-inicio-as-10h.aspx",
-      "publishedAt": "2026-12-09T10:45:00.000Z",
       "category": "Outros assuntos",
       "categories": [
         "Outros assuntos"
