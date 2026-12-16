@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "lastSyncAt": "2026-12-16T04:59:06.787Z",
-  "lastSuccessfulSyncAt": "2026-12-16T04:59:06.787Z",
+  "lastSyncAt": "2026-12-16T20:13:18.753Z",
+  "lastSuccessfulSyncAt": "2026-12-16T20:13:18.753Z",
   "totalCount": 63,
   "sources": {
     "TRF3": {
@@ -10,8 +10,8 @@
       "portalUrl": "https://web.trf3.jus.br/noticias/",
       "feedUrl": "https://web.trf3.jus.br/noticias/GerarRss/ExibirUltimasNoticias?tipo=Noticia",
       "available": true,
-      "lastSuccessAt": "2026-12-16T04:59:06.787Z",
-      "lastAttemptAt": "2026-12-16T04:59:06.787Z",
+      "lastSuccessAt": "2026-12-16T20:13:18.753Z",
+      "lastAttemptAt": "2026-12-16T20:13:18.753Z",
       "itemCount": 29,
       "etag": null,
       "lastModified": null,
@@ -23,10 +23,10 @@
       "portalUrl": "https://www.stj.jus.br/sites/portalp/Comunicacao/Noticias",
       "feedUrl": "https://res.stj.jus.br/hrestp-c-portalp/RSS.xml",
       "available": true,
-      "lastSuccessAt": "2026-12-16T04:59:06.787Z",
-      "lastAttemptAt": "2026-12-16T04:59:06.787Z",
+      "lastSuccessAt": "2026-12-16T20:13:18.753Z",
+      "lastAttemptAt": "2026-12-16T20:13:18.753Z",
       "itemCount": 20,
-      "etag": "1797377189151_878027",
+      "etag": "1797448141745_879868",
       "lastModified": null,
       "statusMessage": "Fonte oficial sincronizada."
     },
@@ -37,7 +37,7 @@
       "feedUrl": "https://noticias.stf.jus.br/feed/",
       "available": false,
       "lastSuccessAt": "2026-12-06T19:09:10.940Z",
-      "lastAttemptAt": "2026-12-16T04:59:06.787Z",
+      "lastAttemptAt": "2026-12-16T20:13:18.753Z",
       "itemCount": 14,
       "etag": "\"3f48702473894e357bce2caa3417095d-gzip\"",
       "lastModified": "Sun, 06 Dec 2026 15:26:22 GMT",
@@ -45,6 +45,85 @@
     }
   },
   "items": [
+    {
+      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/161220STJ-incorpora-80-mil-volumes-da-biblioteca-de-Rosa-e-Nelson-Nery-e-consolida-maior-acervo-juridico-da-America-Latina-.aspx",
+      "source": "STJ",
+      "title": "STJ incorpora 80 mil volumes da biblioteca de Rosa e Nelson Nery e consolida maior acervo jurídico da América Latina",
+      "description": "STJ incorpora 80 mil volumes da biblioteca de Rosa e Nelson Nery e consolida maior acervo jurídico da América Latina",
+      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/161220STJ-incorpora-80-mil-volumes-da-biblioteca-de-Rosa-e-Nelson-Nery-e-consolida-maior-acervo-juridico-da-America-Latina-.aspx",
+      "publishedAt": "2026-12-16T18:49:00.000Z",
+      "category": "Outros assuntos",
+      "categories": [
+        "Outros assuntos"
+      ],
+      "tags": []
+    },
+    {
+      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/16122026-STJ-vai-colaborar-com-futuro-Ministerio-da-Seguranca-Publica-e-enviara-sugestoes.aspx",
+      "source": "STJ",
+      "title": "STJ vai colaborar com futuro Ministério da Segurança Pública e enviará sugestões",
+      "description": "STJ vai colaborar com futuro Ministério da Segurança Pública e enviará sugestões",
+      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/16122026-STJ-vai-colaborar-com-futuro-Ministerio-da-Seguranca-Publica-e-enviara-sugestoes.aspx",
+      "publishedAt": "2026-12-16T18:13:00.000Z",
+      "category": "Outros assuntos",
+      "categories": [
+        "Outros assuntos"
+      ],
+      "tags": []
+    },
+    {
+      "id": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448556",
+      "source": "TRF3",
+      "title": "Incra deve concluir titulação de terras da comunidade quilombola Famílias Araújo e Ribeiro, em Nioaque/MS",
+      "description": "Decisão reconheceu demora injustificada de quase 20 anos no procedimento e condenou União e Incra ao pagamento de R$ 100 mil por danos morais coletivos A Turma Regional de Mato...",
+      "originalUrl": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448556",
+      "publishedAt": "2026-12-16T18:06:00.000Z",
+      "updatedAt": "2026-12-16T18:06:00.000Z",
+      "category": "Direito Civil",
+      "categories": [
+        "Direito Civil"
+      ],
+      "tags": []
+    },
+    {
+      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/16122026-Podcast-STJ-No-Seu-Dia-aborda-efeitos-de-aditamento-em-plano-de-recuperacao-judicial.aspx",
+      "source": "STJ",
+      "title": "Podcast STJ No Seu Dia aborda efeitos de aditamento em plano de recuperação judicial",
+      "description": "Podcast STJ No Seu Dia aborda efeitos de aditamento em plano de recuperação judicial",
+      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/16122026-Podcast-STJ-No-Seu-Dia-aborda-efeitos-de-aditamento-em-plano-de-recuperacao-judicial.aspx",
+      "publishedAt": "2026-12-16T10:50:00.000Z",
+      "category": "Outros assuntos",
+      "categories": [
+        "Outros assuntos"
+      ],
+      "tags": []
+    },
+    {
+      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/16122026-Primeira-Secao-vai-definir-se-medicos-federais-tem-direito-a-gratificacao-calculada-sobre-duas-jornadas-de-20.aspx",
+      "source": "STJ",
+      "title": "Primeira Seção vai definir se médicos federais têm direito a gratificação calculada sobre duas jornadas de 20 horas",
+      "description": "Primeira Seção vai definir se médicos federais têm direito a gratificação calculada sobre duas jornadas de 20 horas",
+      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/16122026-Primeira-Secao-vai-definir-se-medicos-federais-tem-direito-a-gratificacao-calculada-sobre-duas-jornadas-de-20.aspx",
+      "publishedAt": "2026-12-16T10:10:00.000Z",
+      "category": "Outros assuntos",
+      "categories": [
+        "Outros assuntos"
+      ],
+      "tags": []
+    },
+    {
+      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/16122026-Professores-do-magisterio-superior-podem-ser-removidos-entre-instituicoes-federais--confirma-Primeira-Secao.aspx",
+      "source": "STJ",
+      "title": "Professores do magistério superior podem ser removidos entre instituições federais, confirma Primeira Seção em repetitivo",
+      "description": "Colegiado considerou que, com a edição de legislação específica para as Instituições federais de Ensino Superior, os integrantes da carreira do magistério superior formam um quadro único em todo o país.",
+      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/16122026-Professores-do-magisterio-superior-podem-ser-removidos-entre-instituicoes-federais--confirma-Primeira-Secao.aspx",
+      "publishedAt": "2026-12-16T09:55:00.000Z",
+      "category": "Outros assuntos",
+      "categories": [
+        "Outros assuntos"
+      ],
+      "tags": []
+    },
     {
       "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/15122026-Prisao-domiciliar-para-maes-e-medida-de-protecao-a-crianca--nao-beneficio-a-presa--afirma-Quinta-Turma.aspx",
       "source": "STJ",
@@ -204,19 +283,6 @@
       "tags": []
     },
     {
-      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/14122026-STJ-realiza-seminario-e-incorpora-biblioteca-dos-professores-Rosa-Maria-e-Nelson-Nery-na-terca-feira--15-.aspx",
-      "source": "STJ",
-      "title": "STJ realiza seminário e incorpora biblioteca dos professores Rosa Maria e Nelson Nery na terça-feira (15)",
-      "description": "STJ realiza seminário e incorpora biblioteca dos professores Rosa Maria e Nelson Nery na terça-feira (15)",
-      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/14122026-STJ-realiza-seminario-e-incorpora-biblioteca-dos-professores-Rosa-Maria-e-Nelson-Nery-na-terca-feira--15-.aspx",
-      "publishedAt": "2026-12-14T20:54:00.000Z",
-      "category": "Outros assuntos",
-      "categories": [
-        "Outros assuntos"
-      ],
-      "tags": []
-    },
-    {
       "id": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448511",
       "source": "TRF3",
       "title": "TRF3 confirma condenação de nove pessoas pelo envio de cocaína à Alemanha em bagagens com etiquetas trocadas",
@@ -231,32 +297,6 @@
       "tags": []
     },
     {
-      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/14122026-Importancia-do-dialogo-com-o-Sistema-de-Justica-marca-abertura-de-simposio-sobre-o-regime-da-relevancia-no-STJ.aspx",
-      "source": "STJ",
-      "title": "Importância do diálogo com o Sistema de Justiça marca abertura de simpósio sobre o regime da relevância no STJ",
-      "description": "Importância do diálogo com o Sistema de Justiça marca abertura de simpósio sobre o regime da relevância no STJ",
-      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/14122026-Importancia-do-dialogo-com-o-Sistema-de-Justica-marca-abertura-de-simposio-sobre-o-regime-da-relevancia-no-STJ.aspx",
-      "publishedAt": "2026-12-14T20:19:00.000Z",
-      "category": "Outros assuntos",
-      "categories": [
-        "Outros assuntos"
-      ],
-      "tags": []
-    },
-    {
-      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/14122026-STJ-lamenta-falecimento-do-cacique-Raoni-nesta-segunda--14-.aspx",
-      "source": "STJ",
-      "title": "STJ lamenta falecimento do cacique Raoni nesta segunda (14)",
-      "description": "STJ lamenta falecimento do cacique Raoni nesta segunda (14)",
-      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/14122026-STJ-lamenta-falecimento-do-cacique-Raoni-nesta-segunda--14-.aspx",
-      "publishedAt": "2026-12-14T20:09:00.000Z",
-      "category": "Outros assuntos",
-      "categories": [
-        "Outros assuntos"
-      ],
-      "tags": []
-    },
-    {
       "id": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448512",
       "source": "TRF3",
       "title": "Presidente do TRF3 prestigia posse dos novos dirigentes do TRT-15",
@@ -264,32 +304,6 @@
       "originalUrl": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448512",
       "publishedAt": "2026-12-14T18:00:00.000Z",
       "updatedAt": "2026-12-14T18:00:00.000Z",
-      "category": "Outros assuntos",
-      "categories": [
-        "Outros assuntos"
-      ],
-      "tags": []
-    },
-    {
-      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/14122026-Quinta-Turma-mantem-condenacao-do-empresario-Thiago-Brennand-por-lesao-corporal-contra-mulher.aspx",
-      "source": "STJ",
-      "title": "Quinta Turma mantém condenação do empresário Thiago Brennand por lesão corporal contra mulher",
-      "description": "Quinta Turma mantém condenação do empresário Thiago Brennand por lesão corporal contra mulher",
-      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/14122026-Quinta-Turma-mantem-condenacao-do-empresario-Thiago-Brennand-por-lesao-corporal-contra-mulher.aspx",
-      "publishedAt": "2026-12-14T15:29:00.000Z",
-      "category": "Outros assuntos",
-      "categories": [
-        "Outros assuntos"
-      ],
-      "tags": []
-    },
-    {
-      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/14122026-Intimacao-do-devedor-de-alimentos-apenas-por-WhatsApp-nao-autoriza-prisao-civil.aspx",
-      "source": "STJ",
-      "title": "Intimação do devedor de alimentos apenas por WhatsApp não autoriza prisão civil",
-      "description": "Intimação do devedor de alimentos apenas por WhatsApp não autoriza prisão civil",
-      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/14122026-Intimacao-do-devedor-de-alimentos-apenas-por-WhatsApp-nao-autoriza-prisao-civil.aspx",
-      "publishedAt": "2026-12-14T10:05:00.000Z",
       "category": "Outros assuntos",
       "categories": [
         "Outros assuntos"
@@ -386,20 +400,6 @@
       "originalUrl": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448422",
       "publishedAt": "2026-12-09T16:34:00.000Z",
       "updatedAt": "2026-12-09T16:34:00.000Z",
-      "category": "Outros assuntos",
-      "categories": [
-        "Outros assuntos"
-      ],
-      "tags": []
-    },
-    {
-      "id": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448390",
-      "source": "TRF3",
-      "title": "Justiça Federal amplia a presença em Mato Grosso do Sul com a instalação da 2ª Vara Federal em Naviraí",
-      "description": "Nova unidade amplia o acesso ao Judiciário e beneficia 154 mil moradores da região Naviraí, cidade localizada no sul do estado de Mato Grosso do Sul, a 355...",
-      "originalUrl": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448390",
-      "publishedAt": "2026-12-07T16:27:00.000Z",
-      "updatedAt": "2026-12-07T16:27:00.000Z",
       "category": "Outros assuntos",
       "categories": [
         "Outros assuntos"
