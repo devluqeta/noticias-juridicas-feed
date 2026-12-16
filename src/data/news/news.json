@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "lastSyncAt": "2026-12-15T08:28:48.639Z",
-  "lastSuccessfulSyncAt": "2026-12-15T08:28:48.639Z",
-  "totalCount": 46,
+  "lastSyncAt": "2026-12-16T04:59:06.787Z",
+  "lastSuccessfulSyncAt": "2026-12-16T04:59:06.787Z",
+  "totalCount": 63,
   "sources": {
     "TRF3": {
       "source": "TRF3",
@@ -10,9 +10,9 @@
       "portalUrl": "https://web.trf3.jus.br/noticias/",
       "feedUrl": "https://web.trf3.jus.br/noticias/GerarRss/ExibirUltimasNoticias?tipo=Noticia",
       "available": true,
-      "lastSuccessAt": "2026-12-15T08:28:48.639Z",
-      "lastAttemptAt": "2026-12-15T08:28:48.639Z",
-      "itemCount": 27,
+      "lastSuccessAt": "2026-12-16T04:59:06.787Z",
+      "lastAttemptAt": "2026-12-16T04:59:06.787Z",
+      "itemCount": 29,
       "etag": null,
       "lastModified": null,
       "statusMessage": "Fonte oficial sincronizada."
@@ -23,10 +23,10 @@
       "portalUrl": "https://www.stj.jus.br/sites/portalp/Comunicacao/Noticias",
       "feedUrl": "https://res.stj.jus.br/hrestp-c-portalp/RSS.xml",
       "available": true,
-      "lastSuccessAt": "2026-12-15T08:28:48.639Z",
-      "lastAttemptAt": "2026-12-15T08:28:48.639Z",
-      "itemCount": 5,
-      "etag": "1797323070046_445",
+      "lastSuccessAt": "2026-12-16T04:59:06.787Z",
+      "lastAttemptAt": "2026-12-16T04:59:06.787Z",
+      "itemCount": 20,
+      "etag": "1797377189151_878027",
       "lastModified": null,
       "statusMessage": "Fonte oficial sincronizada."
     },
@@ -37,7 +37,7 @@
       "feedUrl": "https://noticias.stf.jus.br/feed/",
       "available": false,
       "lastSuccessAt": "2026-12-06T19:09:10.940Z",
-      "lastAttemptAt": "2026-12-15T08:28:48.639Z",
+      "lastAttemptAt": "2026-12-16T04:59:06.787Z",
       "itemCount": 14,
       "etag": "\"3f48702473894e357bce2caa3417095d-gzip\"",
       "lastModified": "Sun, 06 Dec 2026 15:26:22 GMT",
@@ -45,6 +45,177 @@
     }
   },
   "items": [
+    {
+      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/15122026-Prisao-domiciliar-para-maes-e-medida-de-protecao-a-crianca--nao-beneficio-a-presa--afirma-Quinta-Turma.aspx",
+      "source": "STJ",
+      "title": "Prisão domiciliar para mães é medida de proteção à criança, não benefício à presa, afirma Quinta Turma",
+      "description": "Prisão domiciliar para mães é medida de proteção à criança, não benefício à presa, afirma Quinta Turma",
+      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/15122026-Prisao-domiciliar-para-maes-e-medida-de-protecao-a-crianca--nao-beneficio-a-presa--afirma-Quinta-Turma.aspx",
+      "publishedAt": "2026-12-15T23:12:00.000Z",
+      "category": "Outros assuntos",
+      "categories": [
+        "Outros assuntos"
+      ],
+      "tags": []
+    },
+    {
+      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/15122026-STJ-sedia-lancamento-do-livro-Codigo-Tributario-Nacional-Comentado-em-sua-Moldura-Constitucional-em-marco.aspx",
+      "source": "STJ",
+      "title": "STJ sedia lançamento do livro Código Tributário Nacional Comentado em sua Moldura Constitucional em março",
+      "description": "STJ sedia lançamento do livro Código Tributário Nacional Comentado em sua Moldura Constitucional em março",
+      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/15122026-STJ-sedia-lancamento-do-livro-Codigo-Tributario-Nacional-Comentado-em-sua-Moldura-Constitucional-em-marco.aspx",
+      "publishedAt": "2026-12-15T22:08:00.000Z",
+      "category": "Outros assuntos",
+      "categories": [
+        "Outros assuntos"
+      ],
+      "tags": []
+    },
+    {
+      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/15122026-Presidente-do-STJ-recebe-Medalha-Merito-Legislativo-e-Colar-do-Merito-.aspx",
+      "source": "STJ",
+      "title": "Presidente do STJ recebe Medalha Mérito Legislativo e Colar do Mérito",
+      "description": "Presidente do STJ recebe Medalha Mérito Legislativo e Colar do Mérito",
+      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/15122026-Presidente-do-STJ-recebe-Medalha-Merito-Legislativo-e-Colar-do-Merito-.aspx",
+      "publishedAt": "2026-12-15T21:30:00.000Z",
+      "category": "Outros assuntos",
+      "categories": [
+        "Outros assuntos"
+      ],
+      "tags": []
+    },
+    {
+      "id": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448535",
+      "source": "TRF3",
+      "title": "TRF3 garante pensão por morte a filha de trabalhador que deixou de contribuir ao INSS por doença incapacitante",
+      "description": "Décima Turma reconheceu que enfermidades impediram segurado de trabalhar e determinou pagamento do benefício A Décima Turma do Tribunal Regional Federal da 3ª...",
+      "originalUrl": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448535",
+      "publishedAt": "2026-12-15T19:48:00.000Z",
+      "updatedAt": "2026-12-15T19:48:00.000Z",
+      "category": "Direito Previdenciário",
+      "categories": [
+        "Direito Previdenciário"
+      ],
+      "tags": []
+    },
+    {
+      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/15122026-STJ-lanca-obra-sobre-os-desafios-e-as-perspectivas-da-relevancia-da-questao-de-direito-federal.aspx",
+      "source": "STJ",
+      "title": "STJ lança obra sobre os desafios e as perspectivas da relevância da questão de direito federal",
+      "description": "STJ lança obra sobre os desafios e as perspectivas da relevância da questão de direito federal",
+      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/15122026-STJ-lanca-obra-sobre-os-desafios-e-as-perspectivas-da-relevancia-da-questao-de-direito-federal.aspx",
+      "publishedAt": "2026-12-15T19:09:00.000Z",
+      "category": "Outros assuntos",
+      "categories": [
+        "Outros assuntos"
+      ],
+      "tags": []
+    },
+    {
+      "id": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448536",
+      "source": "TRF3",
+      "title": "Presidente do TRF3 recebe Medalha Brigadeiro Tobias da PM paulista",
+      "description": "Desembargador federal Johonsom di Salvo foi agraciado com a condecoração destinada a personalidades que prestaram contribuições relevantes à...",
+      "originalUrl": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448536",
+      "publishedAt": "2026-12-15T17:27:00.000Z",
+      "updatedAt": "2026-12-15T17:27:00.000Z",
+      "category": "Outros assuntos",
+      "categories": [
+        "Outros assuntos"
+      ],
+      "tags": []
+    },
+    {
+      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/15122026-STJ-reforca-protecao-contra-ameacas-ciberneticas-com-nova-politica-de-seguranca-da-informacao.aspx",
+      "source": "STJ",
+      "title": "STJ reforça proteção contra ameaças cibernéticas com nova política de segurança da informação",
+      "description": "STJ reforça proteção contra ameaças cibernéticas com nova política de segurança da informação",
+      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/15122026-STJ-reforca-protecao-contra-ameacas-ciberneticas-com-nova-politica-de-seguranca-da-informacao.aspx",
+      "publishedAt": "2026-12-15T11:24:00.000Z",
+      "category": "Outros assuntos",
+      "categories": [
+        "Outros assuntos"
+      ],
+      "tags": []
+    },
+    {
+      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/15122026-STJ-Noticias-aborda-indenizacao-por-falha-no-airbag--apesar-de-culpa-do-motorista.aspx",
+      "source": "STJ",
+      "title": "STJ Notícias aborda indenização por falha no airbag, apesar de culpa do motorista",
+      "description": "STJ Notícias aborda indenização por falha no airbag, apesar de culpa do motorista",
+      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/15122026-STJ-Noticias-aborda-indenizacao-por-falha-no-airbag--apesar-de-culpa-do-motorista.aspx",
+      "publishedAt": "2026-12-15T10:45:00.000Z",
+      "category": "Direito Civil",
+      "categories": [
+        "Direito Civil"
+      ],
+      "tags": []
+    },
+    {
+      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/15122026-Prazo-de-prescricao-para-cobrar-honorarios-advocaticios-comeca-no-vencimento-do-contrato--e-nao-no-de-cada-parcela.aspx",
+      "source": "STJ",
+      "title": "Prazo de prescrição para cobrar honorários advocatícios começa no vencimento do contrato, e não no de cada parcela",
+      "description": "Prazo de prescrição para cobrar honorários advocatícios começa no vencimento do contrato, e não no de cada parcela",
+      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/15122026-Prazo-de-prescricao-para-cobrar-honorarios-advocaticios-comeca-no-vencimento-do-contrato--e-nao-no-de-cada-parcela.aspx",
+      "publishedAt": "2026-12-15T10:00:00.000Z",
+      "category": "Direito Civil",
+      "categories": [
+        "Direito Civil"
+      ],
+      "tags": []
+    },
+    {
+      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/15122026-Incorporacao-da-biblioteca-particular-de-Rosa-e-Nelson-Nery-acontece-hoje--15-.aspx",
+      "source": "STJ",
+      "title": "Incorporação da biblioteca particular de Rosa e Nelson Nery acontece hoje (15)",
+      "description": "Incorporação da biblioteca particular de Rosa e Nelson Nery acontece hoje (15)",
+      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/15122026-Incorporacao-da-biblioteca-particular-de-Rosa-e-Nelson-Nery-acontece-hoje--15-.aspx",
+      "publishedAt": "2026-12-15T10:00:00.000Z",
+      "category": "Outros assuntos",
+      "categories": [
+        "Outros assuntos"
+      ],
+      "tags": []
+    },
+    {
+      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/15122026-Relevancia-STJ-definira-se-cliente-pode-cancelar-debito-automatico-de-emprestimo-em-conta-corrente-de-forma.aspx",
+      "source": "STJ",
+      "title": "Relevância: STJ definirá se cliente pode cancelar débito automático de empréstimo em conta-corrente de forma unilateral",
+      "description": "Julgamento pela técnica de formação de precedente qualificado busca pacificar o entendimento entre as turmas de direito privado do tribunal sobre o tema.",
+      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/15122026-Relevancia-STJ-definira-se-cliente-pode-cancelar-debito-automatico-de-emprestimo-em-conta-corrente-de-forma.aspx",
+      "publishedAt": "2026-12-15T09:50:00.000Z",
+      "category": "Outros assuntos",
+      "categories": [
+        "Outros assuntos"
+      ],
+      "tags": []
+    },
+    {
+      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/14122026-Desafios-e-perspectivas-da-relevancia-encerram-simposio-no-STJ-sobre-o-novo-sistema.aspx",
+      "source": "STJ",
+      "title": "Desafios e perspectivas da relevância encerram simpósio no STJ sobre o novo sistema",
+      "description": "Desafios e perspectivas da relevância encerram simpósio no STJ sobre o novo sistema",
+      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/14122026-Desafios-e-perspectivas-da-relevancia-encerram-simposio-no-STJ-sobre-o-novo-sistema.aspx",
+      "publishedAt": "2026-12-15T00:16:00.000Z",
+      "category": "Outros assuntos",
+      "categories": [
+        "Outros assuntos"
+      ],
+      "tags": []
+    },
+    {
+      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/14122026-STJ-realiza-seminario-e-incorpora-biblioteca-dos-professores-Rosa-Maria-e-Nelson-Nery-na-terca-feira--15-.aspx",
+      "source": "STJ",
+      "title": "STJ realiza seminário e incorpora biblioteca dos professores Rosa Maria e Nelson Nery na terça-feira (15)",
+      "description": "STJ realiza seminário e incorpora biblioteca dos professores Rosa Maria e Nelson Nery na terça-feira (15)",
+      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/14122026-STJ-realiza-seminario-e-incorpora-biblioteca-dos-professores-Rosa-Maria-e-Nelson-Nery-na-terca-feira--15-.aspx",
+      "publishedAt": "2026-12-14T20:54:00.000Z",
+      "category": "Outros assuntos",
+      "categories": [
+        "Outros assuntos"
+      ],
+      "tags": []
+    },
     {
       "id": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448511",
       "source": "TRF3",
@@ -60,6 +231,32 @@
       "tags": []
     },
     {
+      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/14122026-Importancia-do-dialogo-com-o-Sistema-de-Justica-marca-abertura-de-simposio-sobre-o-regime-da-relevancia-no-STJ.aspx",
+      "source": "STJ",
+      "title": "Importância do diálogo com o Sistema de Justiça marca abertura de simpósio sobre o regime da relevância no STJ",
+      "description": "Importância do diálogo com o Sistema de Justiça marca abertura de simpósio sobre o regime da relevância no STJ",
+      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/14122026-Importancia-do-dialogo-com-o-Sistema-de-Justica-marca-abertura-de-simposio-sobre-o-regime-da-relevancia-no-STJ.aspx",
+      "publishedAt": "2026-12-14T20:19:00.000Z",
+      "category": "Outros assuntos",
+      "categories": [
+        "Outros assuntos"
+      ],
+      "tags": []
+    },
+    {
+      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/14122026-STJ-lamenta-falecimento-do-cacique-Raoni-nesta-segunda--14-.aspx",
+      "source": "STJ",
+      "title": "STJ lamenta falecimento do cacique Raoni nesta segunda (14)",
+      "description": "STJ lamenta falecimento do cacique Raoni nesta segunda (14)",
+      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/14122026-STJ-lamenta-falecimento-do-cacique-Raoni-nesta-segunda--14-.aspx",
+      "publishedAt": "2026-12-14T20:09:00.000Z",
+      "category": "Outros assuntos",
+      "categories": [
+        "Outros assuntos"
+      ],
+      "tags": []
+    },
+    {
       "id": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448512",
       "source": "TRF3",
       "title": "Presidente do TRF3 prestigia posse dos novos dirigentes do TRT-15",
@@ -67,6 +264,32 @@
       "originalUrl": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448512",
       "publishedAt": "2026-12-14T18:00:00.000Z",
       "updatedAt": "2026-12-14T18:00:00.000Z",
+      "category": "Outros assuntos",
+      "categories": [
+        "Outros assuntos"
+      ],
+      "tags": []
+    },
+    {
+      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/14122026-Quinta-Turma-mantem-condenacao-do-empresario-Thiago-Brennand-por-lesao-corporal-contra-mulher.aspx",
+      "source": "STJ",
+      "title": "Quinta Turma mantém condenação do empresário Thiago Brennand por lesão corporal contra mulher",
+      "description": "Quinta Turma mantém condenação do empresário Thiago Brennand por lesão corporal contra mulher",
+      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/14122026-Quinta-Turma-mantem-condenacao-do-empresario-Thiago-Brennand-por-lesao-corporal-contra-mulher.aspx",
+      "publishedAt": "2026-12-14T15:29:00.000Z",
+      "category": "Outros assuntos",
+      "categories": [
+        "Outros assuntos"
+      ],
+      "tags": []
+    },
+    {
+      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/14122026-Intimacao-do-devedor-de-alimentos-apenas-por-WhatsApp-nao-autoriza-prisao-civil.aspx",
+      "source": "STJ",
+      "title": "Intimação do devedor de alimentos apenas por WhatsApp não autoriza prisão civil",
+      "description": "Intimação do devedor de alimentos apenas por WhatsApp não autoriza prisão civil",
+      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/14122026-Intimacao-do-devedor-de-alimentos-apenas-por-WhatsApp-nao-autoriza-prisao-civil.aspx",
+      "publishedAt": "2026-12-14T10:05:00.000Z",
       "category": "Outros assuntos",
       "categories": [
         "Outros assuntos"
