@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "lastSyncAt": "2026-12-17T01:44:33.130Z",
-  "lastSuccessfulSyncAt": "2026-12-17T01:44:33.130Z",
+  "lastSyncAt": "2026-12-17T17:10:01.655Z",
+  "lastSuccessfulSyncAt": "2026-12-17T17:10:01.655Z",
   "totalCount": 63,
   "sources": {
     "TRF3": {
@@ -10,8 +10,8 @@
       "portalUrl": "https://web.trf3.jus.br/noticias/",
       "feedUrl": "https://web.trf3.jus.br/noticias/GerarRss/ExibirUltimasNoticias?tipo=Noticia",
       "available": true,
-      "lastSuccessAt": "2026-12-17T01:44:33.130Z",
-      "lastAttemptAt": "2026-12-17T01:44:33.130Z",
+      "lastSuccessAt": "2026-12-17T17:10:01.655Z",
+      "lastAttemptAt": "2026-12-17T17:10:01.655Z",
       "itemCount": 29,
       "etag": null,
       "lastModified": null,
@@ -23,10 +23,10 @@
       "portalUrl": "https://www.stj.jus.br/sites/portalp/Comunicacao/Noticias",
       "feedUrl": "https://res.stj.jus.br/hrestp-c-portalp/RSS.xml",
       "available": true,
-      "lastSuccessAt": "2026-12-17T01:44:33.130Z",
-      "lastAttemptAt": "2026-12-17T01:44:33.130Z",
+      "lastSuccessAt": "2026-12-17T17:10:01.655Z",
+      "lastAttemptAt": "2026-12-17T17:10:01.655Z",
       "itemCount": 20,
-      "etag": "1797461079651_883994",
+      "etag": "1797518130479_882295",
       "lastModified": null,
       "statusMessage": "Fonte oficial sincronizada."
     },
@@ -37,7 +37,7 @@
       "feedUrl": "https://noticias.stf.jus.br/feed/",
       "available": false,
       "lastSuccessAt": "2026-12-06T19:09:10.940Z",
-      "lastAttemptAt": "2026-12-17T01:44:33.130Z",
+      "lastAttemptAt": "2026-12-17T17:10:01.655Z",
       "itemCount": 14,
       "etag": "\"3f48702473894e357bce2caa3417095d-gzip\"",
       "lastModified": "Sun, 06 Dec 2026 15:26:22 GMT",
@@ -45,6 +45,59 @@
     }
   },
   "items": [
+    {
+      "id": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448574",
+      "source": "TRF3",
+      "title": "Coral do TRF3 canta no vão livre do MASP",
+      "description": "Apresentação, ao lado do Coral Trato no Tom, integrou o Natal Iluminado 2026, programação cultural da Prefeitura de São Paulo O Coral do...",
+      "originalUrl": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448574",
+      "publishedAt": "2026-12-17T16:11:00.000Z",
+      "updatedAt": "2026-12-17T16:11:00.000Z",
+      "category": "Outros assuntos",
+      "categories": [
+        "Outros assuntos"
+      ],
+      "tags": []
+    },
+    {
+      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/17122026-Radio-Decidendi-aborda-uso-da-“teimosinha”-em-bloqueios-de-valores-pelo-Sisbajud.aspx",
+      "source": "STJ",
+      "title": "Rádio Decidendi aborda uso da “teimosinha” em bloqueios de valores pelo Sisbajud",
+      "description": "Rádio Decidendi aborda uso da “teimosinha” em bloqueios de valores pelo Sisbajud",
+      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/17122026-Radio-Decidendi-aborda-uso-da-%E2%80%9Cteimosinha%E2%80%9D-em-bloqueios-de-valores-pelo-Sisbajud.aspx",
+      "publishedAt": "2026-12-17T11:10:00.000Z",
+      "category": "Outros assuntos",
+      "categories": [
+        "Outros assuntos"
+      ],
+      "tags": []
+    },
+    {
+      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/17122026-Documentario-do-STJ-explica-mudancas-trazidas-pelo-novo-regime-da-relevancia.aspx",
+      "source": "STJ",
+      "title": "Documentário do STJ explica mudanças trazidas pelo novo regime da relevância",
+      "description": "Documentário do STJ explica mudanças trazidas pelo novo regime da relevância",
+      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/17122026-Documentario-do-STJ-explica-mudancas-trazidas-pelo-novo-regime-da-relevancia.aspx",
+      "publishedAt": "2026-12-17T10:35:00.000Z",
+      "category": "Outros assuntos",
+      "categories": [
+        "Outros assuntos"
+      ],
+      "tags": []
+    },
+    {
+      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/17122026-Relevancia-notificacao-eletronica-e-valida-para-comprovar-mora-de-devedor-fiduciante--fixa-Segunda-Secao.aspx",
+      "source": "STJ",
+      "title": "Relevância: notificação eletrônica é válida para comprovar mora de devedor fiduciante, fixa Segunda Seção",
+      "description": "Relevância: notificação eletrônica é válida para comprovar mora de devedor fiduciante, fixa Segunda Seção",
+      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/17122026-Relevancia-notificacao-eletronica-e-valida-para-comprovar-mora-de-devedor-fiduciante--fixa-Segunda-Secao.aspx",
+      "publishedAt": "2026-12-17T10:00:00.000Z",
+      "category": "Outros assuntos",
+      "categories": [
+        "Outros assuntos"
+      ],
+      "tags": []
+    },
     {
       "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/16122026-Relator-vota-para-exigir-que-consumidor-comprove-tentativa-de-solucao-com-fornecedor-antes-de-acionar-a-Justica.aspx",
       "source": "STJ",
@@ -244,45 +297,6 @@
       "tags": []
     },
     {
-      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/15122026-Prazo-de-prescricao-para-cobrar-honorarios-advocaticios-comeca-no-vencimento-do-contrato--e-nao-no-de-cada-parcela.aspx",
-      "source": "STJ",
-      "title": "Prazo de prescrição para cobrar honorários advocatícios começa no vencimento do contrato, e não no de cada parcela",
-      "description": "Prazo de prescrição para cobrar honorários advocatícios começa no vencimento do contrato, e não no de cada parcela",
-      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/15122026-Prazo-de-prescricao-para-cobrar-honorarios-advocaticios-comeca-no-vencimento-do-contrato--e-nao-no-de-cada-parcela.aspx",
-      "publishedAt": "2026-12-15T10:00:00.000Z",
-      "category": "Direito Civil",
-      "categories": [
-        "Direito Civil"
-      ],
-      "tags": []
-    },
-    {
-      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/15122026-Incorporacao-da-biblioteca-particular-de-Rosa-e-Nelson-Nery-acontece-hoje--15-.aspx",
-      "source": "STJ",
-      "title": "Incorporação da biblioteca particular de Rosa e Nelson Nery acontece hoje (15)",
-      "description": "Incorporação da biblioteca particular de Rosa e Nelson Nery acontece hoje (15)",
-      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/15122026-Incorporacao-da-biblioteca-particular-de-Rosa-e-Nelson-Nery-acontece-hoje--15-.aspx",
-      "publishedAt": "2026-12-15T10:00:00.000Z",
-      "category": "Outros assuntos",
-      "categories": [
-        "Outros assuntos"
-      ],
-      "tags": []
-    },
-    {
-      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/15122026-Relevancia-STJ-definira-se-cliente-pode-cancelar-debito-automatico-de-emprestimo-em-conta-corrente-de-forma.aspx",
-      "source": "STJ",
-      "title": "Relevância: STJ definirá se cliente pode cancelar débito automático de empréstimo em conta-corrente de forma unilateral",
-      "description": "Julgamento pela técnica de formação de precedente qualificado busca pacificar o entendimento entre as turmas de direito privado do tribunal sobre o tema.",
-      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/15122026-Relevancia-STJ-definira-se-cliente-pode-cancelar-debito-automatico-de-emprestimo-em-conta-corrente-de-forma.aspx",
-      "publishedAt": "2026-12-15T09:50:00.000Z",
-      "category": "Outros assuntos",
-      "categories": [
-        "Outros assuntos"
-      ],
-      "tags": []
-    },
-    {
       "id": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448511",
       "source": "TRF3",
       "title": "TRF3 confirma condenação de nove pessoas pelo envio de cocaína à Alemanha em bagagens com etiquetas trocadas",
@@ -386,20 +400,6 @@
       "originalUrl": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448429",
       "publishedAt": "2026-12-09T20:15:00.000Z",
       "updatedAt": "2026-12-09T20:15:00.000Z",
-      "category": "Outros assuntos",
-      "categories": [
-        "Outros assuntos"
-      ],
-      "tags": []
-    },
-    {
-      "id": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448422",
-      "source": "TRF3",
-      "title": "TRF3 suspende até o dia 11 prazos em ações da Caixa que tramitam no 2º Grau",
-      "description": "Instabilidade em sistemas do banco ocasionou a medida O Tribunal Regional Federal da 3ª Região (TRF3) determinou a suspensão dos prazos processuais, de 7 a 11 de...",
-      "originalUrl": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448422",
-      "publishedAt": "2026-12-09T16:34:00.000Z",
-      "updatedAt": "2026-12-09T16:34:00.000Z",
       "category": "Outros assuntos",
       "categories": [
         "Outros assuntos"
