@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "lastSyncAt": "2026-12-18T00:22:20.658Z",
-  "lastSuccessfulSyncAt": "2026-12-18T00:22:20.658Z",
+  "lastSyncAt": "2026-12-18T16:40:51.972Z",
+  "lastSuccessfulSyncAt": "2026-12-18T16:40:51.972Z",
   "totalCount": 64,
   "sources": {
     "TRF3": {
@@ -10,8 +10,8 @@
       "portalUrl": "https://web.trf3.jus.br/noticias/",
       "feedUrl": "https://web.trf3.jus.br/noticias/GerarRss/ExibirUltimasNoticias?tipo=Noticia",
       "available": true,
-      "lastSuccessAt": "2026-12-18T00:22:20.658Z",
-      "lastAttemptAt": "2026-12-18T00:22:20.658Z",
+      "lastSuccessAt": "2026-12-18T16:40:51.972Z",
+      "lastAttemptAt": "2026-12-18T16:40:51.972Z",
       "itemCount": 30,
       "etag": null,
       "lastModified": null,
@@ -23,10 +23,10 @@
       "portalUrl": "https://www.stj.jus.br/sites/portalp/Comunicacao/Noticias",
       "feedUrl": "https://res.stj.jus.br/hrestp-c-portalp/RSS.xml",
       "available": true,
-      "lastSuccessAt": "2026-12-18T00:22:20.658Z",
-      "lastAttemptAt": "2026-12-18T00:22:20.658Z",
+      "lastSuccessAt": "2026-12-18T16:40:51.972Z",
+      "lastAttemptAt": "2026-12-18T16:40:51.972Z",
       "itemCount": 20,
-      "etag": "1797550109437_870785",
+      "etag": "1797601626679_853388",
       "lastModified": null,
       "statusMessage": "Fonte oficial sincronizada."
     },
@@ -37,7 +37,7 @@
       "feedUrl": "https://noticias.stf.jus.br/feed/",
       "available": false,
       "lastSuccessAt": "2026-12-06T19:09:10.940Z",
-      "lastAttemptAt": "2026-12-18T00:22:20.658Z",
+      "lastAttemptAt": "2026-12-18T16:40:51.972Z",
       "itemCount": 14,
       "etag": "\"3f48702473894e357bce2caa3417095d-gzip\"",
       "lastModified": "Sun, 06 Dec 2026 15:26:22 GMT",
@@ -45,6 +45,72 @@
     }
   },
   "items": [
+    {
+      "id": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448603",
+      "source": "TRF3",
+      "title": "TRF3 lança cartilha sobre julgamento com perspectiva de gênero e de raça no PJe",
+      "description": "Material da Comissão Permanente de Equidade de Gênero, Raça e Etnia explica os novos campos das minutas e traz orientações práticas para magistrados e...",
+      "originalUrl": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448603",
+      "publishedAt": "2026-12-18T15:27:00.000Z",
+      "updatedAt": "2026-12-18T15:27:00.000Z",
+      "category": "Outros assuntos",
+      "categories": [
+        "Outros assuntos"
+      ],
+      "tags": []
+    },
+    {
+      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/18122026-STJ-vai-trabalhar-com-Ministerio-da-Fazenda-em-pautas-importantes-para-o-pais.aspx",
+      "source": "STJ",
+      "title": "STJ vai trabalhar com Ministério da Fazenda em pautas importantes para o país",
+      "description": "STJ vai trabalhar com Ministério da Fazenda em pautas importantes para o país",
+      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/18122026-STJ-vai-trabalhar-com-Ministerio-da-Fazenda-em-pautas-importantes-para-o-pais.aspx",
+      "publishedAt": "2026-12-18T12:40:00.000Z",
+      "category": "Outros assuntos",
+      "categories": [
+        "Outros assuntos"
+      ],
+      "tags": []
+    },
+    {
+      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/18122026-Novo-sistema-de-custas-do-STJ-evita-distorcoes-e-estabelece-valores-mais-proporcionais.aspx",
+      "source": "STJ",
+      "title": "Novo sistema de custas do STJ evita distorções e estabelece valores mais proporcionais",
+      "description": "Novo sistema de custas do STJ evita distorções e estabelece valores mais proporcionais",
+      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/18122026-Novo-sistema-de-custas-do-STJ-evita-distorcoes-e-estabelece-valores-mais-proporcionais.aspx",
+      "publishedAt": "2026-12-18T10:05:00.000Z",
+      "category": "Outros assuntos",
+      "categories": [
+        "Outros assuntos"
+      ],
+      "tags": []
+    },
+    {
+      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/18122026-Credito-de-adiantamento-a-contrato-de-cambio-pode-ser-cobrado-em-execucao-contra-empresa-em-recuperacao-judicial.aspx",
+      "source": "STJ",
+      "title": "Crédito de adiantamento a contrato de câmbio pode ser cobrado em execução contra empresa em recuperação judicial",
+      "description": "Crédito de adiantamento a contrato de câmbio pode ser cobrado em execução contra empresa em recuperação judicial",
+      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/18122026-Credito-de-adiantamento-a-contrato-de-cambio-pode-ser-cobrado-em-execucao-contra-empresa-em-recuperacao-judicial.aspx",
+      "publishedAt": "2026-12-18T10:00:00.000Z",
+      "category": "Direito Civil",
+      "categories": [
+        "Direito Civil"
+      ],
+      "tags": []
+    },
+    {
+      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/18122026-Segunda-Turma-proibe-que-Buser-venda-passagens-individuais-para-transporte-por-fretamento.aspx",
+      "source": "STJ",
+      "title": "Segunda Turma proíbe que Buser venda passagens individuais para transporte por fretamento",
+      "description": "Ao reformar acórdão do TJSP que considerou regular a atividade da Buser, o relator, ministro Marco Aurélio Bellizze, entendeu que a atuação da empresa viola as regras do transporte em circuito aberto.",
+      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/18122026-Segunda-Turma-proibe-que-Buser-venda-passagens-individuais-para-transporte-por-fretamento.aspx",
+      "publishedAt": "2026-12-18T09:50:00.000Z",
+      "category": "Outros assuntos",
+      "categories": [
+        "Outros assuntos"
+      ],
+      "tags": []
+    },
     {
       "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/17122026-Biblioteca-STJ-Enfam-recebe-comitiva-de-magistrados-e-apresenta-avancos--colecoes-especiais-e-servicos-de-info.aspx",
       "source": "STJ",
@@ -259,32 +325,6 @@
       "tags": []
     },
     {
-      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/15122026-STJ-sedia-lancamento-do-livro-Codigo-Tributario-Nacional-Comentado-em-sua-Moldura-Constitucional-em-marco.aspx",
-      "source": "STJ",
-      "title": "STJ sedia lançamento do livro Código Tributário Nacional Comentado em sua Moldura Constitucional em março",
-      "description": "STJ sedia lançamento do livro Código Tributário Nacional Comentado em sua Moldura Constitucional em março",
-      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/15122026-STJ-sedia-lancamento-do-livro-Codigo-Tributario-Nacional-Comentado-em-sua-Moldura-Constitucional-em-marco.aspx",
-      "publishedAt": "2026-12-15T22:08:00.000Z",
-      "category": "Outros assuntos",
-      "categories": [
-        "Outros assuntos"
-      ],
-      "tags": []
-    },
-    {
-      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/15122026-Presidente-do-STJ-recebe-Medalha-Merito-Legislativo-e-Colar-do-Merito-.aspx",
-      "source": "STJ",
-      "title": "Presidente do STJ recebe Medalha Mérito Legislativo e Colar do Mérito",
-      "description": "Presidente do STJ recebe Medalha Mérito Legislativo e Colar do Mérito",
-      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/15122026-Presidente-do-STJ-recebe-Medalha-Merito-Legislativo-e-Colar-do-Merito-.aspx",
-      "publishedAt": "2026-12-15T21:30:00.000Z",
-      "category": "Outros assuntos",
-      "categories": [
-        "Outros assuntos"
-      ],
-      "tags": []
-    },
-    {
       "id": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448535",
       "source": "TRF3",
       "title": "TRF3 garante pensão por morte a filha de trabalhador que deixou de contribuir ao INSS por doença incapacitante",
@@ -299,19 +339,6 @@
       "tags": []
     },
     {
-      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/15122026-STJ-lanca-obra-sobre-os-desafios-e-as-perspectivas-da-relevancia-da-questao-de-direito-federal.aspx",
-      "source": "STJ",
-      "title": "STJ lança obra sobre os desafios e as perspectivas da relevância da questão de direito federal",
-      "description": "STJ lança obra sobre os desafios e as perspectivas da relevância da questão de direito federal",
-      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/15122026-STJ-lanca-obra-sobre-os-desafios-e-as-perspectivas-da-relevancia-da-questao-de-direito-federal.aspx",
-      "publishedAt": "2026-12-15T19:09:00.000Z",
-      "category": "Outros assuntos",
-      "categories": [
-        "Outros assuntos"
-      ],
-      "tags": []
-    },
-    {
       "id": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448536",
       "source": "TRF3",
       "title": "Presidente do TRF3 recebe Medalha Brigadeiro Tobias da PM paulista",
@@ -319,19 +346,6 @@
       "originalUrl": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448536",
       "publishedAt": "2026-12-15T17:27:00.000Z",
       "updatedAt": "2026-12-15T17:27:00.000Z",
-      "category": "Outros assuntos",
-      "categories": [
-        "Outros assuntos"
-      ],
-      "tags": []
-    },
-    {
-      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/15122026-STJ-reforca-protecao-contra-ameacas-ciberneticas-com-nova-politica-de-seguranca-da-informacao.aspx",
-      "source": "STJ",
-      "title": "STJ reforça proteção contra ameaças cibernéticas com nova política de segurança da informação",
-      "description": "STJ reforça proteção contra ameaças cibernéticas com nova política de segurança da informação",
-      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/15122026-STJ-reforca-protecao-contra-ameacas-ciberneticas-com-nova-politica-de-seguranca-da-informacao.aspx",
-      "publishedAt": "2026-12-15T11:24:00.000Z",
       "category": "Outros assuntos",
       "categories": [
         "Outros assuntos"
@@ -376,20 +390,6 @@
       "category": "Direito Previdenciário",
       "categories": [
         "Direito Previdenciário"
-      ],
-      "tags": []
-    },
-    {
-      "id": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448486",
-      "source": "TRF3",
-      "title": "TRF3 inaugura 3ª Exposição de Artes Visuais e mostra \"Vozes que Cuidam\"",
-      "description": "Visitação fica aberta ao público até 18 de dezembro no térreo da Corte Para celebrar o encerramento do ano, o Tribunal Regional Federal da 3ª...",
-      "originalUrl": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448486",
-      "publishedAt": "2026-12-11T21:45:00.000Z",
-      "updatedAt": "2026-12-11T21:45:00.000Z",
-      "category": "Outros assuntos",
-      "categories": [
-        "Outros assuntos"
       ],
       "tags": []
     },
