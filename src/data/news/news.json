@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "lastSyncAt": "2026-12-18T16:40:51.972Z",
-  "lastSuccessfulSyncAt": "2026-12-18T16:40:51.972Z",
+  "lastSyncAt": "2026-12-19T00:14:49.368Z",
+  "lastSuccessfulSyncAt": "2026-12-19T00:14:49.368Z",
   "totalCount": 64,
   "sources": {
     "TRF3": {
@@ -10,8 +10,8 @@
       "portalUrl": "https://web.trf3.jus.br/noticias/",
       "feedUrl": "https://web.trf3.jus.br/noticias/GerarRss/ExibirUltimasNoticias?tipo=Noticia",
       "available": true,
-      "lastSuccessAt": "2026-12-18T16:40:51.972Z",
-      "lastAttemptAt": "2026-12-18T16:40:51.972Z",
+      "lastSuccessAt": "2026-12-19T00:14:49.368Z",
+      "lastAttemptAt": "2026-12-19T00:14:49.368Z",
       "itemCount": 30,
       "etag": null,
       "lastModified": null,
@@ -23,10 +23,10 @@
       "portalUrl": "https://www.stj.jus.br/sites/portalp/Comunicacao/Noticias",
       "feedUrl": "https://res.stj.jus.br/hrestp-c-portalp/RSS.xml",
       "available": true,
-      "lastSuccessAt": "2026-12-18T16:40:51.972Z",
-      "lastAttemptAt": "2026-12-18T16:40:51.972Z",
+      "lastSuccessAt": "2026-12-19T00:14:49.368Z",
+      "lastAttemptAt": "2026-12-19T00:14:49.368Z",
       "itemCount": 20,
-      "etag": "1797601626679_853388",
+      "etag": "1797633127407_870948",
       "lastModified": null,
       "statusMessage": "Fonte oficial sincronizada."
     },
@@ -37,7 +37,7 @@
       "feedUrl": "https://noticias.stf.jus.br/feed/",
       "available": false,
       "lastSuccessAt": "2026-12-06T19:09:10.940Z",
-      "lastAttemptAt": "2026-12-18T16:40:51.972Z",
+      "lastAttemptAt": "2026-12-19T00:14:49.368Z",
       "itemCount": 14,
       "etag": "\"3f48702473894e357bce2caa3417095d-gzip\"",
       "lastModified": "Sun, 06 Dec 2026 15:26:22 GMT",
@@ -45,6 +45,113 @@
     }
   },
   "items": [
+    {
+      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/18122026-Relator-mantem-prisao-preventiva-de-empresario-foragido-investigado-na-Operacao-Gutenberg.aspx",
+      "source": "STJ",
+      "title": "Relator mantém prisão preventiva de empresário foragido investigado na Operação Gutenberg",
+      "description": "Relator mantém prisão preventiva de empresário foragido investigado na Operação Gutenberg",
+      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/18122026-Relator-mantem-prisao-preventiva-de-empresario-foragido-investigado-na-Operacao-Gutenberg.aspx",
+      "publishedAt": "2026-12-18T21:57:00.000Z",
+      "category": "Outros assuntos",
+      "categories": [
+        "Outros assuntos"
+      ],
+      "tags": []
+    },
+    {
+      "id": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448608",
+      "source": "TRF3",
+      "title": "TRF3 autoriza Caixa a utilizar novo modelo de comprovante Pix para pagamento de custas judiciais",
+      "description": "Documento será aceito a partir de 1º de janeiro de 2027 O Tribunal Regional Federal da 3ª Região (TRF3) autorizou a Caixa Econômica Federal a utilizar um novo...",
+      "originalUrl": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448608",
+      "publishedAt": "2026-12-18T21:23:00.000Z",
+      "updatedAt": "2026-12-18T21:23:00.000Z",
+      "category": "Outros assuntos",
+      "categories": [
+        "Outros assuntos"
+      ],
+      "tags": []
+    },
+    {
+      "id": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448607",
+      "source": "TRF3",
+      "title": "Documentário do STJ explica mudanças trazidas pelo novo regime da relevância",
+      "description": "Presidente do TRF3, desembargador federal Luís Antonio Johonsom di Salvo, é um dos entrevistados Em vigor desde 3 de setembro, o novo sistema da relevância da...",
+      "originalUrl": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448607",
+      "publishedAt": "2026-12-18T20:52:00.000Z",
+      "updatedAt": "2026-12-18T20:52:00.000Z",
+      "category": "Outros assuntos",
+      "categories": [
+        "Outros assuntos"
+      ],
+      "tags": []
+    },
+    {
+      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/18122026-Estatisticas-dos-orgaos-de-direito-penal-registram-mais-de-219-mil-decisoes-em-2026.aspx",
+      "source": "STJ",
+      "title": "Estatísticas dos órgãos de direito penal registram mais de 219 mil decisões em 2026",
+      "description": "Estatísticas dos órgãos de direito penal registram mais de 219 mil decisões em 2026",
+      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/18122026-Estatisticas-dos-orgaos-de-direito-penal-registram-mais-de-219-mil-decisoes-em-2026.aspx",
+      "publishedAt": "2026-12-18T20:34:00.000Z",
+      "category": "Outros assuntos",
+      "categories": [
+        "Outros assuntos"
+      ],
+      "tags": []
+    },
+    {
+      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/18122026-Direito-privado-orgaos-julgadores-ultrapassam-213-mil-decisoes-e-reduzem-acervo-em-27-mil-processos.aspx",
+      "source": "STJ",
+      "title": "Direito privado: órgãos julgadores ultrapassam 213 mil decisões e reduzem acervo em 27 mil processos",
+      "description": "Direito privado: órgãos julgadores ultrapassam 213 mil decisões e reduzem acervo em 27 mil processos",
+      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/18122026-Direito-privado-orgaos-julgadores-ultrapassam-213-mil-decisoes-e-reduzem-acervo-em-27-mil-processos.aspx",
+      "publishedAt": "2026-12-18T20:26:00.000Z",
+      "category": "Outros assuntos",
+      "categories": [
+        "Outros assuntos"
+      ],
+      "tags": []
+    },
+    {
+      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/18122026-Colegiados-de-direito-publico-registram-mais-de-157-mil-decisoes-ao-longo-do-ano.aspx",
+      "source": "STJ",
+      "title": "Colegiados de direito público registram mais de 157 mil decisões ao longo do ano",
+      "description": "Colegiados de direito público registram mais de 157 mil decisões ao longo do ano",
+      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/18122026-Colegiados-de-direito-publico-registram-mais-de-157-mil-decisoes-ao-longo-do-ano.aspx",
+      "publishedAt": "2026-12-18T20:18:00.000Z",
+      "category": "Outros assuntos",
+      "categories": [
+        "Outros assuntos"
+      ],
+      "tags": []
+    },
+    {
+      "id": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448606",
+      "source": "TRF3",
+      "title": "Presidente do TRF3 participa da solenidade de diplomação dos candidatos eleitos no estado de São Paulo em 2026",
+      "description": "Ao todo, foram diplomados 94 deputados estaduais, 70 deputados federais, dois senadores e suplentes, além do governador e do vice-governador O presidente do Tribunal...",
+      "originalUrl": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448606",
+      "publishedAt": "2026-12-18T19:40:00.000Z",
+      "updatedAt": "2026-12-18T19:40:00.000Z",
+      "category": "Outros assuntos",
+      "categories": [
+        "Outros assuntos"
+      ],
+      "tags": []
+    },
+    {
+      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/18122026-STJ-registra-7-41-decisoes-por-minuto-em-2026-e-inicia-novo-ciclo-com-relevancia.aspx",
+      "source": "STJ",
+      "title": "STJ registra 7,41 decisões por minuto em 2026 e inicia novo ciclo com relevância",
+      "description": "Números foram anunciados na sessão da Corte Especial que encerrou ano forense, nesta sexta (18). Tribunal realizou quase 800 mil julgamentos no ano e finalizou a tramitação de mais de 500 mil processos.",
+      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/18122026-STJ-registra-7-41-decisoes-por-minuto-em-2026-e-inicia-novo-ciclo-com-relevancia.aspx",
+      "publishedAt": "2026-12-18T19:26:00.000Z",
+      "category": "Outros assuntos",
+      "categories": [
+        "Outros assuntos"
+      ],
+      "tags": []
+    },
     {
       "id": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448603",
       "source": "TRF3",
@@ -60,12 +167,12 @@
       "tags": []
     },
     {
-      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/18122026-STJ-vai-trabalhar-com-Ministerio-da-Fazenda-em-pautas-importantes-para-o-pais.aspx",
+      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/18122026--STJ-vai-trabalhar-com-Ministerio-da-Fazenda-em-pautas-importantes-para-o-pais.aspx",
       "source": "STJ",
       "title": "STJ vai trabalhar com Ministério da Fazenda em pautas importantes para o país",
       "description": "STJ vai trabalhar com Ministério da Fazenda em pautas importantes para o país",
-      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/18122026-STJ-vai-trabalhar-com-Ministerio-da-Fazenda-em-pautas-importantes-para-o-pais.aspx",
-      "publishedAt": "2026-12-18T12:40:00.000Z",
+      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/18122026--STJ-vai-trabalhar-com-Ministerio-da-Fazenda-em-pautas-importantes-para-o-pais.aspx",
+      "publishedAt": "2026-12-18T12:55:00.000Z",
       "category": "Outros assuntos",
       "categories": [
         "Outros assuntos"
@@ -246,19 +353,6 @@
       "tags": []
     },
     {
-      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/16122026-STJ-vai-colaborar-com-futuro-Ministerio-da-Seguranca-Publica-e-enviara-sugestoes.aspx",
-      "source": "STJ",
-      "title": "STJ vai colaborar com futuro Ministério da Segurança Pública e enviará sugestões",
-      "description": "STJ vai colaborar com futuro Ministério da Segurança Pública e enviará sugestões",
-      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/16122026-STJ-vai-colaborar-com-futuro-Ministerio-da-Seguranca-Publica-e-enviara-sugestoes.aspx",
-      "publishedAt": "2026-12-16T18:13:00.000Z",
-      "category": "Outros assuntos",
-      "categories": [
-        "Outros assuntos"
-      ],
-      "tags": []
-    },
-    {
       "id": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448556",
       "source": "TRF3",
       "title": "Incra deve concluir titulação de terras da comunidade quilombola Famílias Araújo e Ribeiro, em Nioaque/MS",
@@ -273,58 +367,6 @@
       "tags": []
     },
     {
-      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/16122026-Podcast-STJ-No-Seu-Dia-aborda-efeitos-de-aditamento-em-plano-de-recuperacao-judicial.aspx",
-      "source": "STJ",
-      "title": "Podcast STJ No Seu Dia aborda efeitos de aditamento em plano de recuperação judicial",
-      "description": "Podcast STJ No Seu Dia aborda efeitos de aditamento em plano de recuperação judicial",
-      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/16122026-Podcast-STJ-No-Seu-Dia-aborda-efeitos-de-aditamento-em-plano-de-recuperacao-judicial.aspx",
-      "publishedAt": "2026-12-16T10:50:00.000Z",
-      "category": "Outros assuntos",
-      "categories": [
-        "Outros assuntos"
-      ],
-      "tags": []
-    },
-    {
-      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/16122026-Primeira-Secao-vai-definir-se-medicos-federais-tem-direito-a-gratificacao-calculada-sobre-duas-jornadas-de-20.aspx",
-      "source": "STJ",
-      "title": "Primeira Seção vai definir se médicos federais têm direito a gratificação calculada sobre duas jornadas de 20 horas",
-      "description": "Primeira Seção vai definir se médicos federais têm direito a gratificação calculada sobre duas jornadas de 20 horas",
-      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/16122026-Primeira-Secao-vai-definir-se-medicos-federais-tem-direito-a-gratificacao-calculada-sobre-duas-jornadas-de-20.aspx",
-      "publishedAt": "2026-12-16T10:10:00.000Z",
-      "category": "Outros assuntos",
-      "categories": [
-        "Outros assuntos"
-      ],
-      "tags": []
-    },
-    {
-      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/16122026-Professores-do-magisterio-superior-podem-ser-removidos-entre-instituicoes-federais--confirma-Primeira-Secao.aspx",
-      "source": "STJ",
-      "title": "Professores do magistério superior podem ser removidos entre instituições federais, confirma Primeira Seção em repetitivo",
-      "description": "Colegiado considerou que, com a edição de legislação específica para as Instituições federais de Ensino Superior, os integrantes da carreira do magistério superior formam um quadro único em todo o país.",
-      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/16122026-Professores-do-magisterio-superior-podem-ser-removidos-entre-instituicoes-federais--confirma-Primeira-Secao.aspx",
-      "publishedAt": "2026-12-16T09:55:00.000Z",
-      "category": "Outros assuntos",
-      "categories": [
-        "Outros assuntos"
-      ],
-      "tags": []
-    },
-    {
-      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/15122026-Prisao-domiciliar-para-maes-e-medida-de-protecao-a-crianca--nao-beneficio-a-presa--afirma-Quinta-Turma.aspx",
-      "source": "STJ",
-      "title": "Prisão domiciliar para mães é medida de proteção à criança, não benefício à presa, afirma Quinta Turma",
-      "description": "Prisão domiciliar para mães é medida de proteção à criança, não benefício à presa, afirma Quinta Turma",
-      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/15122026-Prisao-domiciliar-para-maes-e-medida-de-protecao-a-crianca--nao-beneficio-a-presa--afirma-Quinta-Turma.aspx",
-      "publishedAt": "2026-12-15T23:12:00.000Z",
-      "category": "Outros assuntos",
-      "categories": [
-        "Outros assuntos"
-      ],
-      "tags": []
-    },
-    {
       "id": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448535",
       "source": "TRF3",
       "title": "TRF3 garante pensão por morte a filha de trabalhador que deixou de contribuir ao INSS por doença incapacitante",
@@ -335,48 +377,6 @@
       "category": "Direito Previdenciário",
       "categories": [
         "Direito Previdenciário"
-      ],
-      "tags": []
-    },
-    {
-      "id": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448536",
-      "source": "TRF3",
-      "title": "Presidente do TRF3 recebe Medalha Brigadeiro Tobias da PM paulista",
-      "description": "Desembargador federal Johonsom di Salvo foi agraciado com a condecoração destinada a personalidades que prestaram contribuições relevantes à...",
-      "originalUrl": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448536",
-      "publishedAt": "2026-12-15T17:27:00.000Z",
-      "updatedAt": "2026-12-15T17:27:00.000Z",
-      "category": "Outros assuntos",
-      "categories": [
-        "Outros assuntos"
-      ],
-      "tags": []
-    },
-    {
-      "id": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448511",
-      "source": "TRF3",
-      "title": "TRF3 confirma condenação de nove pessoas pelo envio de cocaína à Alemanha em bagagens com etiquetas trocadas",
-      "description": "Fraude na identificação das malas provocou a prisão injusta de duas brasileiras por 38 dias no país europeu A Décima Primeira Turma do Tribunal...",
-      "originalUrl": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448511",
-      "publishedAt": "2026-12-14T20:25:00.000Z",
-      "updatedAt": "2026-12-14T20:25:00.000Z",
-      "category": "Outros assuntos",
-      "categories": [
-        "Outros assuntos"
-      ],
-      "tags": []
-    },
-    {
-      "id": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448512",
-      "source": "TRF3",
-      "title": "Presidente do TRF3 prestigia posse dos novos dirigentes do TRT-15",
-      "description": "Desembargador Edmundo Fraga Lopes comandará o Tribunal no biênio 2027-2028 O presidente do Tribunal Regional Federal da 3ª Região (TRF3), desembargador federal...",
-      "originalUrl": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448512",
-      "publishedAt": "2026-12-14T18:00:00.000Z",
-      "updatedAt": "2026-12-14T18:00:00.000Z",
-      "category": "Outros assuntos",
-      "categories": [
-        "Outros assuntos"
       ],
       "tags": []
     },
