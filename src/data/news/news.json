@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "lastSyncAt": "2026-12-19T15:46:53.356Z",
-  "lastSuccessfulSyncAt": "2026-12-19T15:46:53.356Z",
-  "totalCount": 64,
+  "lastSyncAt": "2026-12-21T20:09:26.952Z",
+  "lastSuccessfulSyncAt": "2026-12-21T20:09:26.952Z",
+  "totalCount": 65,
   "sources": {
     "TRF3": {
       "source": "TRF3",
@@ -10,9 +10,9 @@
       "portalUrl": "https://web.trf3.jus.br/noticias/",
       "feedUrl": "https://web.trf3.jus.br/noticias/GerarRss/ExibirUltimasNoticias?tipo=Noticia",
       "available": true,
-      "lastSuccessAt": "2026-12-19T15:46:53.356Z",
-      "lastAttemptAt": "2026-12-19T15:46:53.356Z",
-      "itemCount": 30,
+      "lastSuccessAt": "2026-12-21T20:09:26.952Z",
+      "lastAttemptAt": "2026-12-21T20:09:26.952Z",
+      "itemCount": 31,
       "etag": null,
       "lastModified": null,
       "statusMessage": "Fonte oficial sincronizada."
@@ -23,10 +23,10 @@
       "portalUrl": "https://www.stj.jus.br/sites/portalp/Comunicacao/Noticias",
       "feedUrl": "https://res.stj.jus.br/hrestp-c-portalp/RSS.xml",
       "available": true,
-      "lastSuccessAt": "2026-12-19T15:46:53.356Z",
-      "lastAttemptAt": "2026-12-19T15:46:53.356Z",
+      "lastSuccessAt": "2026-12-21T20:09:26.952Z",
+      "lastAttemptAt": "2026-12-21T20:09:26.952Z",
       "itemCount": 20,
-      "etag": "1797694487895_856232",
+      "etag": "1797877409189_826219",
       "lastModified": null,
       "statusMessage": "Fonte oficial sincronizada."
     },
@@ -37,7 +37,7 @@
       "feedUrl": "https://noticias.stf.jus.br/feed/",
       "available": false,
       "lastSuccessAt": "2026-12-06T19:09:10.940Z",
-      "lastAttemptAt": "2026-12-19T15:46:53.356Z",
+      "lastAttemptAt": "2026-12-21T20:09:26.952Z",
       "itemCount": 14,
       "etag": "\"3f48702473894e357bce2caa3417095d-gzip\"",
       "lastModified": "Sun, 06 Dec 2026 15:26:22 GMT",
@@ -45,6 +45,60 @@
     }
   },
   "items": [
+    {
+      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/21122026-Portaria-define-feriados-e-pontos-facultativos-do-STJ-em-2027.aspx",
+      "source": "STJ",
+      "title": "Portaria define feriados e pontos facultativos do STJ em 2027",
+      "description": "Portaria define feriados e pontos facultativos do STJ em 2027",
+      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/21122026-Portaria-define-feriados-e-pontos-facultativos-do-STJ-em-2027.aspx",
+      "publishedAt": "2026-12-21T18:20:00.000Z",
+      "category": "Outros assuntos",
+      "categories": [
+        "Outros assuntos"
+      ],
+      "tags": []
+    },
+    {
+      "id": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448577",
+      "source": "TRF3",
+      "title": "Justiça Federal da 3ª Região funciona em regime de plantão durante o recesso judiciário 2026/2027",
+      "description": "Plantão em SP e MS começa à zero hora do dia 20 de dezembro e termina às 23h59 de 6 de janeiro; confira os canais de atendimento O Tribunal Regional...",
+      "originalUrl": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448577",
+      "publishedAt": "2026-12-21T14:12:00.000Z",
+      "updatedAt": "2026-12-21T14:12:00.000Z",
+      "category": "Outros assuntos",
+      "categories": [
+        "Outros assuntos"
+      ],
+      "tags": []
+    },
+    {
+      "id": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448639",
+      "source": "TRF3",
+      "title": "Direito à saúde é destaque na Justiça Federal da 3ª Região em 2026",
+      "description": "Ações administrativas e decisões judiciais para fornecimento de medicamentos de alto custo deram efetividade a esse direito fundamental A Justiça Federal da...",
+      "originalUrl": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448639",
+      "publishedAt": "2026-12-21T14:00:00.000Z",
+      "updatedAt": "2026-12-21T14:00:00.000Z",
+      "category": "Outros assuntos",
+      "categories": [
+        "Outros assuntos"
+      ],
+      "tags": []
+    },
+    {
+      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/21122026-Presidente-e-vice-presidente-do-STJ-vao-dividir-plantao-durante-recesso-e-ferias-forenses.aspx",
+      "source": "STJ",
+      "title": "Presidente e vice-presidente do STJ vão dividir plantão durante recesso e férias forenses",
+      "description": "Presidente e vice-presidente do STJ vão dividir plantão durante recesso e férias forenses",
+      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/21122026-Presidente-e-vice-presidente-do-STJ-vao-dividir-plantao-durante-recesso-e-ferias-forenses.aspx",
+      "publishedAt": "2026-12-21T09:50:00.000Z",
+      "category": "Outros assuntos",
+      "categories": [
+        "Outros assuntos"
+      ],
+      "tags": []
+    },
     {
       "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/18122026-Enfam-encerra-a-ultima-formacao.aspx",
       "source": "STJ",
@@ -259,20 +313,6 @@
       "tags": []
     },
     {
-      "id": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448577",
-      "source": "TRF3",
-      "title": "Justiça Federal da 3ª Região funciona em regime de plantão durante o recesso judiciário 2026/2027",
-      "description": "Plantão em SP e MS começa à zero hora do dia 20 de dezembro e termina às 23h59 de 6 de janeiro; confira os canais de atendimento O Tribunal Regional...",
-      "originalUrl": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448577",
-      "publishedAt": "2026-12-17T21:05:00.000Z",
-      "updatedAt": "2026-12-17T21:05:00.000Z",
-      "category": "Outros assuntos",
-      "categories": [
-        "Outros assuntos"
-      ],
-      "tags": []
-    },
-    {
       "id": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448578",
       "source": "TRF3",
       "title": "TRF3 restabelece pensão por morte de segurado falecido há 30 anos e reconhece direito de netos",
@@ -301,19 +341,6 @@
       "tags": []
     },
     {
-      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/Titulo-Materia.aspx",
-      "source": "STJ",
-      "title": "Titulo da máteria",
-      "description": "Titulo da máteria",
-      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/Titulo-Materia.aspx",
-      "publishedAt": "2026-12-17T13:59:00.000Z",
-      "category": "Outros assuntos",
-      "categories": [
-        "Outros assuntos"
-      ],
-      "tags": []
-    },
-    {
       "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/17122026-Radio-Decidendi-aborda-uso-da-“teimosinha”-em-bloqueios-de-valores-pelo-Sisbajud.aspx",
       "source": "STJ",
       "title": "Rádio Decidendi aborda uso da “teimosinha” em bloqueios de valores pelo Sisbajud",
@@ -333,19 +360,6 @@
       "description": "Documentário do STJ explica mudanças trazidas pelo novo regime da relevância",
       "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/17122026-Documentario-do-STJ-explica-mudancas-trazidas-pelo-novo-regime-da-relevancia.aspx",
       "publishedAt": "2026-12-17T10:35:00.000Z",
-      "category": "Outros assuntos",
-      "categories": [
-        "Outros assuntos"
-      ],
-      "tags": []
-    },
-    {
-      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/17122026-Relevancia-notificacao-eletronica-e-valida-para-comprovar-mora-de-devedor-fiduciante--fixa-Segunda-Secao.aspx",
-      "source": "STJ",
-      "title": "Relevância: notificação eletrônica é válida para comprovar mora de devedor fiduciante, fixa Segunda Seção",
-      "description": "Relevância: notificação eletrônica é válida para comprovar mora de devedor fiduciante, fixa Segunda Seção",
-      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/17122026-Relevancia-notificacao-eletronica-e-valida-para-comprovar-mora-de-devedor-fiduciante--fixa-Segunda-Secao.aspx",
-      "publishedAt": "2026-12-17T10:00:00.000Z",
       "category": "Outros assuntos",
       "categories": [
         "Outros assuntos"
