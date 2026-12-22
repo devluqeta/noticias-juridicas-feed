@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "lastSyncAt": "2026-12-21T20:09:26.952Z",
-  "lastSuccessfulSyncAt": "2026-12-21T20:09:26.952Z",
-  "totalCount": 65,
+  "lastSyncAt": "2026-12-22T17:55:21.706Z",
+  "lastSuccessfulSyncAt": "2026-12-22T17:55:21.706Z",
+  "totalCount": 50,
   "sources": {
     "TRF3": {
       "source": "TRF3",
@@ -10,8 +10,8 @@
       "portalUrl": "https://web.trf3.jus.br/noticias/",
       "feedUrl": "https://web.trf3.jus.br/noticias/GerarRss/ExibirUltimasNoticias?tipo=Noticia",
       "available": true,
-      "lastSuccessAt": "2026-12-21T20:09:26.952Z",
-      "lastAttemptAt": "2026-12-21T20:09:26.952Z",
+      "lastSuccessAt": "2026-12-22T17:55:21.706Z",
+      "lastAttemptAt": "2026-12-22T17:55:21.706Z",
       "itemCount": 31,
       "etag": null,
       "lastModified": null,
@@ -23,10 +23,10 @@
       "portalUrl": "https://www.stj.jus.br/sites/portalp/Comunicacao/Noticias",
       "feedUrl": "https://res.stj.jus.br/hrestp-c-portalp/RSS.xml",
       "available": true,
-      "lastSuccessAt": "2026-12-21T20:09:26.952Z",
-      "lastAttemptAt": "2026-12-21T20:09:26.952Z",
-      "itemCount": 20,
-      "etag": "1797877409189_826219",
+      "lastSuccessAt": "2026-12-22T17:55:21.706Z",
+      "lastAttemptAt": "2026-12-22T17:55:21.706Z",
+      "itemCount": 5,
+      "etag": "1797955148228_445",
       "lastModified": null,
       "statusMessage": "Fonte oficial sincronizada."
     },
@@ -37,7 +37,7 @@
       "feedUrl": "https://noticias.stf.jus.br/feed/",
       "available": false,
       "lastSuccessAt": "2026-12-06T19:09:10.940Z",
-      "lastAttemptAt": "2026-12-21T20:09:26.952Z",
+      "lastAttemptAt": "2026-12-22T17:55:21.706Z",
       "itemCount": 14,
       "etag": "\"3f48702473894e357bce2caa3417095d-gzip\"",
       "lastModified": "Sun, 06 Dec 2026 15:26:22 GMT",
@@ -45,19 +45,6 @@
     }
   },
   "items": [
-    {
-      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/21122026-Portaria-define-feriados-e-pontos-facultativos-do-STJ-em-2027.aspx",
-      "source": "STJ",
-      "title": "Portaria define feriados e pontos facultativos do STJ em 2027",
-      "description": "Portaria define feriados e pontos facultativos do STJ em 2027",
-      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/21122026-Portaria-define-feriados-e-pontos-facultativos-do-STJ-em-2027.aspx",
-      "publishedAt": "2026-12-21T18:20:00.000Z",
-      "category": "Outros assuntos",
-      "categories": [
-        "Outros assuntos"
-      ],
-      "tags": []
-    },
     {
       "id": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448577",
       "source": "TRF3",
@@ -80,45 +67,6 @@
       "originalUrl": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448639",
       "publishedAt": "2026-12-21T14:00:00.000Z",
       "updatedAt": "2026-12-21T14:00:00.000Z",
-      "category": "Outros assuntos",
-      "categories": [
-        "Outros assuntos"
-      ],
-      "tags": []
-    },
-    {
-      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/21122026-Presidente-e-vice-presidente-do-STJ-vao-dividir-plantao-durante-recesso-e-ferias-forenses.aspx",
-      "source": "STJ",
-      "title": "Presidente e vice-presidente do STJ vão dividir plantão durante recesso e férias forenses",
-      "description": "Presidente e vice-presidente do STJ vão dividir plantão durante recesso e férias forenses",
-      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/21122026-Presidente-e-vice-presidente-do-STJ-vao-dividir-plantao-durante-recesso-e-ferias-forenses.aspx",
-      "publishedAt": "2026-12-21T09:50:00.000Z",
-      "category": "Outros assuntos",
-      "categories": [
-        "Outros assuntos"
-      ],
-      "tags": []
-    },
-    {
-      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/18122026-Enfam-encerra-a-ultima-formacao.aspx",
-      "source": "STJ",
-      "title": "Enfam encerra a última formação inicial de 2026",
-      "description": "Enfam encerra a última formação inicial de 2026",
-      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/18122026-Enfam-encerra-a-ultima-formacao.aspx",
-      "publishedAt": "2026-12-19T01:23:00.000Z",
-      "category": "Outros assuntos",
-      "categories": [
-        "Outros assuntos"
-      ],
-      "tags": []
-    },
-    {
-      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/18122026-Relator-mantem-prisao-preventiva-de-empresario-foragido-investigado-na-Operacao-Gutenberg.aspx",
-      "source": "STJ",
-      "title": "Relator mantém prisão preventiva de empresário foragido investigado na Operação Gutenberg",
-      "description": "Relator mantém prisão preventiva de empresário foragido investigado na Operação Gutenberg",
-      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/18122026-Relator-mantem-prisao-preventiva-de-empresario-foragido-investigado-na-Operacao-Gutenberg.aspx",
-      "publishedAt": "2026-12-18T21:57:00.000Z",
       "category": "Outros assuntos",
       "categories": [
         "Outros assuntos"
@@ -154,45 +102,6 @@
       "tags": []
     },
     {
-      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/18122026-Estatisticas-dos-orgaos-de-direito-penal-registram-mais-de-219-mil-decisoes-em-2026.aspx",
-      "source": "STJ",
-      "title": "Estatísticas dos órgãos de direito penal registram mais de 219 mil decisões em 2026",
-      "description": "Estatísticas dos órgãos de direito penal registram mais de 219 mil decisões em 2026",
-      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/18122026-Estatisticas-dos-orgaos-de-direito-penal-registram-mais-de-219-mil-decisoes-em-2026.aspx",
-      "publishedAt": "2026-12-18T20:34:00.000Z",
-      "category": "Outros assuntos",
-      "categories": [
-        "Outros assuntos"
-      ],
-      "tags": []
-    },
-    {
-      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/18122026-Direito-privado-orgaos-julgadores-ultrapassam-213-mil-decisoes-e-reduzem-acervo-em-27-mil-processos.aspx",
-      "source": "STJ",
-      "title": "Direito privado: órgãos julgadores ultrapassam 213 mil decisões e reduzem acervo em 27 mil processos",
-      "description": "Direito privado: órgãos julgadores ultrapassam 213 mil decisões e reduzem acervo em 27 mil processos",
-      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/18122026-Direito-privado-orgaos-julgadores-ultrapassam-213-mil-decisoes-e-reduzem-acervo-em-27-mil-processos.aspx",
-      "publishedAt": "2026-12-18T20:26:00.000Z",
-      "category": "Outros assuntos",
-      "categories": [
-        "Outros assuntos"
-      ],
-      "tags": []
-    },
-    {
-      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/18122026-Colegiados-de-direito-publico-registram-mais-de-157-mil-decisoes-ao-longo-do-ano.aspx",
-      "source": "STJ",
-      "title": "Colegiados de direito público registram mais de 157 mil decisões ao longo do ano",
-      "description": "Colegiados de direito público registram mais de 157 mil decisões ao longo do ano",
-      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/18122026-Colegiados-de-direito-publico-registram-mais-de-157-mil-decisoes-ao-longo-do-ano.aspx",
-      "publishedAt": "2026-12-18T20:18:00.000Z",
-      "category": "Outros assuntos",
-      "categories": [
-        "Outros assuntos"
-      ],
-      "tags": []
-    },
-    {
       "id": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448606",
       "source": "TRF3",
       "title": "Presidente do TRF3 participa da solenidade de diplomação dos candidatos eleitos no estado de São Paulo em 2026",
@@ -207,19 +116,6 @@
       "tags": []
     },
     {
-      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/18122026-STJ-registra-7-41-decisoes-por-minuto-em-2026-e-inicia-novo-ciclo-com-relevancia.aspx",
-      "source": "STJ",
-      "title": "STJ registra 7,41 decisões por minuto em 2026 e inicia novo ciclo com relevância",
-      "description": "Números foram anunciados na sessão da Corte Especial que encerrou ano forense, nesta sexta (18). Tribunal realizou quase 800 mil julgamentos no ano e finalizou a tramitação de mais de 500 mil processos.",
-      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/18122026-STJ-registra-7-41-decisoes-por-minuto-em-2026-e-inicia-novo-ciclo-com-relevancia.aspx",
-      "publishedAt": "2026-12-18T19:26:00.000Z",
-      "category": "Outros assuntos",
-      "categories": [
-        "Outros assuntos"
-      ],
-      "tags": []
-    },
-    {
       "id": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448603",
       "source": "TRF3",
       "title": "TRF3 lança cartilha sobre julgamento com perspectiva de gênero e de raça no PJe",
@@ -227,71 +123,6 @@
       "originalUrl": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448603",
       "publishedAt": "2026-12-18T15:27:00.000Z",
       "updatedAt": "2026-12-18T15:27:00.000Z",
-      "category": "Outros assuntos",
-      "categories": [
-        "Outros assuntos"
-      ],
-      "tags": []
-    },
-    {
-      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/18122026--STJ-vai-trabalhar-com-Ministerio-da-Fazenda-em-pautas-importantes-para-o-pais.aspx",
-      "source": "STJ",
-      "title": "STJ vai trabalhar com Ministério da Fazenda em pautas importantes para o país",
-      "description": "STJ vai trabalhar com Ministério da Fazenda em pautas importantes para o país",
-      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/18122026--STJ-vai-trabalhar-com-Ministerio-da-Fazenda-em-pautas-importantes-para-o-pais.aspx",
-      "publishedAt": "2026-12-18T12:55:00.000Z",
-      "category": "Outros assuntos",
-      "categories": [
-        "Outros assuntos"
-      ],
-      "tags": []
-    },
-    {
-      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/18122026-Novo-sistema-de-custas-do-STJ-evita-distorcoes-e-estabelece-valores-mais-proporcionais.aspx",
-      "source": "STJ",
-      "title": "Novo sistema de custas do STJ evita distorções e estabelece valores mais proporcionais",
-      "description": "Novo sistema de custas do STJ evita distorções e estabelece valores mais proporcionais",
-      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/18122026-Novo-sistema-de-custas-do-STJ-evita-distorcoes-e-estabelece-valores-mais-proporcionais.aspx",
-      "publishedAt": "2026-12-18T10:05:00.000Z",
-      "category": "Outros assuntos",
-      "categories": [
-        "Outros assuntos"
-      ],
-      "tags": []
-    },
-    {
-      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/18122026-Credito-de-adiantamento-a-contrato-de-cambio-pode-ser-cobrado-em-execucao-contra-empresa-em-recuperacao-judicial.aspx",
-      "source": "STJ",
-      "title": "Crédito de adiantamento a contrato de câmbio pode ser cobrado em execução contra empresa em recuperação judicial",
-      "description": "Crédito de adiantamento a contrato de câmbio pode ser cobrado em execução contra empresa em recuperação judicial",
-      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/18122026-Credito-de-adiantamento-a-contrato-de-cambio-pode-ser-cobrado-em-execucao-contra-empresa-em-recuperacao-judicial.aspx",
-      "publishedAt": "2026-12-18T10:00:00.000Z",
-      "category": "Direito Civil",
-      "categories": [
-        "Direito Civil"
-      ],
-      "tags": []
-    },
-    {
-      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/18122026-Segunda-Turma-proibe-que-Buser-venda-passagens-individuais-para-transporte-por-fretamento.aspx",
-      "source": "STJ",
-      "title": "Segunda Turma proíbe que Buser venda passagens individuais para transporte por fretamento",
-      "description": "Ao reformar acórdão do TJSP que considerou regular a atividade da Buser, o relator, ministro Marco Aurélio Bellizze, entendeu que a atuação da empresa viola as regras do transporte em circuito aberto.",
-      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/18122026-Segunda-Turma-proibe-que-Buser-venda-passagens-individuais-para-transporte-por-fretamento.aspx",
-      "publishedAt": "2026-12-18T09:50:00.000Z",
-      "category": "Outros assuntos",
-      "categories": [
-        "Outros assuntos"
-      ],
-      "tags": []
-    },
-    {
-      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/17122026-Biblioteca-STJ-Enfam-recebe-comitiva-de-magistrados-e-apresenta-avancos--colecoes-especiais-e-servicos-de-info.aspx",
-      "source": "STJ",
-      "title": "Biblioteca STJ-Enfam recebe comitiva de magistrados e apresenta avanços, coleções especiais e serviços de informação jurídica",
-      "description": "Biblioteca STJ-Enfam recebe comitiva de magistrados e apresenta avanços, coleções especiais e serviços de informação jurídica",
-      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/17122026-Biblioteca-STJ-Enfam-recebe-comitiva-de-magistrados-e-apresenta-avancos--colecoes-especiais-e-servicos-de-info.aspx",
-      "publishedAt": "2026-12-17T23:21:00.000Z",
       "category": "Outros assuntos",
       "categories": [
         "Outros assuntos"
@@ -334,32 +165,6 @@
       "originalUrl": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448574",
       "publishedAt": "2026-12-17T16:11:00.000Z",
       "updatedAt": "2026-12-17T16:11:00.000Z",
-      "category": "Outros assuntos",
-      "categories": [
-        "Outros assuntos"
-      ],
-      "tags": []
-    },
-    {
-      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/17122026-Radio-Decidendi-aborda-uso-da-“teimosinha”-em-bloqueios-de-valores-pelo-Sisbajud.aspx",
-      "source": "STJ",
-      "title": "Rádio Decidendi aborda uso da “teimosinha” em bloqueios de valores pelo Sisbajud",
-      "description": "Rádio Decidendi aborda uso da “teimosinha” em bloqueios de valores pelo Sisbajud",
-      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/17122026-Radio-Decidendi-aborda-uso-da-%E2%80%9Cteimosinha%E2%80%9D-em-bloqueios-de-valores-pelo-Sisbajud.aspx",
-      "publishedAt": "2026-12-17T11:10:00.000Z",
-      "category": "Outros assuntos",
-      "categories": [
-        "Outros assuntos"
-      ],
-      "tags": []
-    },
-    {
-      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/17122026-Documentario-do-STJ-explica-mudancas-trazidas-pelo-novo-regime-da-relevancia.aspx",
-      "source": "STJ",
-      "title": "Documentário do STJ explica mudanças trazidas pelo novo regime da relevância",
-      "description": "Documentário do STJ explica mudanças trazidas pelo novo regime da relevância",
-      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/17122026-Documentario-do-STJ-explica-mudancas-trazidas-pelo-novo-regime-da-relevancia.aspx",
-      "publishedAt": "2026-12-17T10:35:00.000Z",
       "category": "Outros assuntos",
       "categories": [
         "Outros assuntos"
