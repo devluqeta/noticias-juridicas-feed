@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "lastSyncAt": "2026-12-23T01:12:23.378Z",
-  "lastSuccessfulSyncAt": "2026-12-23T01:12:23.378Z",
+  "lastSyncAt": "2026-12-23T17:48:54.508Z",
+  "lastSuccessfulSyncAt": "2026-12-23T17:48:54.508Z",
   "totalCount": 65,
   "sources": {
     "TRF3": {
@@ -10,8 +10,8 @@
       "portalUrl": "https://web.trf3.jus.br/noticias/",
       "feedUrl": "https://web.trf3.jus.br/noticias/GerarRss/ExibirUltimasNoticias?tipo=Noticia",
       "available": true,
-      "lastSuccessAt": "2026-12-23T01:12:23.378Z",
-      "lastAttemptAt": "2026-12-23T01:12:23.378Z",
+      "lastSuccessAt": "2026-12-23T17:48:54.508Z",
+      "lastAttemptAt": "2026-12-23T17:48:54.508Z",
       "itemCount": 31,
       "etag": null,
       "lastModified": null,
@@ -23,10 +23,10 @@
       "portalUrl": "https://www.stj.jus.br/sites/portalp/Comunicacao/Noticias",
       "feedUrl": "https://res.stj.jus.br/hrestp-c-portalp/RSS.xml",
       "available": true,
-      "lastSuccessAt": "2026-12-23T01:12:23.378Z",
-      "lastAttemptAt": "2026-12-23T01:12:23.378Z",
+      "lastSuccessAt": "2026-12-23T17:48:54.508Z",
+      "lastAttemptAt": "2026-12-23T17:48:54.508Z",
       "itemCount": 20,
-      "etag": "1797962463886_805169",
+      "etag": "1798045738457_818221",
       "lastModified": null,
       "statusMessage": "Fonte oficial sincronizada."
     },
@@ -37,7 +37,7 @@
       "feedUrl": "https://noticias.stf.jus.br/feed/",
       "available": false,
       "lastSuccessAt": "2026-12-06T19:09:10.940Z",
-      "lastAttemptAt": "2026-12-23T01:12:23.378Z",
+      "lastAttemptAt": "2026-12-23T17:48:54.508Z",
       "itemCount": 14,
       "etag": "\"3f48702473894e357bce2caa3417095d-gzip\"",
       "lastModified": "Sun, 06 Dec 2026 15:26:22 GMT",
@@ -45,6 +45,58 @@
     }
   },
   "items": [
+    {
+      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/23122026-Presidente-do-STJ-esclarece-alcance-de-decisao-que-visa-assegurar-a-continuidade-da-iluminacao-publica-de-SP.aspx",
+      "source": "STJ",
+      "title": "Presidente do STJ esclarece alcance de decisão que visa assegurar a continuidade da iluminação pública de SP",
+      "description": "Presidente do STJ esclarece alcance de decisão que visa assegurar a continuidade da iluminação pública de SP",
+      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/23122026-Presidente-do-STJ-esclarece-alcance-de-decisao-que-visa-assegurar-a-continuidade-da-iluminacao-publica-de-SP.aspx",
+      "publishedAt": "2026-12-23T14:40:00.000Z",
+      "category": "Outros assuntos",
+      "categories": [
+        "Outros assuntos"
+      ],
+      "tags": []
+    },
+    {
+      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/23122026-STJ-alerta-para-o-golpe-do-falso-atendimento-judicial.aspx",
+      "source": "STJ",
+      "title": "STJ alerta para o golpe do falso atendimento judicial",
+      "description": "Tribunal não contata partes sem solicitação prévia",
+      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/23122026-STJ-alerta-para-o-golpe-do-falso-atendimento-judicial.aspx",
+      "publishedAt": "2026-12-23T13:11:00.000Z",
+      "category": "Outros assuntos",
+      "categories": [
+        "Outros assuntos"
+      ],
+      "tags": []
+    },
+    {
+      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/23122026-Mantida-prisao-de-acusada-de-esquema-para-levar-quase-20-kg-de-drogas-e-130-celulares-a-presidio-do-Rio.aspx",
+      "source": "STJ",
+      "title": "Mantida prisão de acusada de esquema para levar quase 20 kg de drogas e 130 celulares a presídio do Rio",
+      "description": "Mantida prisão de acusada de esquema para levar quase 20 kg de drogas e 130 celulares a presídio do Rio",
+      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/23122026-Mantida-prisao-de-acusada-de-esquema-para-levar-quase-20-kg-de-drogas-e-130-celulares-a-presidio-do-Rio.aspx",
+      "publishedAt": "2026-12-23T10:00:00.000Z",
+      "category": "Outros assuntos",
+      "categories": [
+        "Outros assuntos"
+      ],
+      "tags": []
+    },
+    {
+      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/23122026-Primeira-sessao-virtual-para-analise-de-agravos-contra-decisoes-da-Presidencia-tem-218-casos-julgados-e-baixa.aspx",
+      "source": "STJ",
+      "title": "Primeira sessão virtual para análise de agravos contra decisões da Presidência tem 218 casos julgados e baixa distribuição",
+      "description": "Do total de agravos analisados, apenas em 6,44% houve solicitação de distribuição para outro relator. Processos foram julgados no âmbito da Segunda Seção, especializada em direito privado.",
+      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/23122026-Primeira-sessao-virtual-para-analise-de-agravos-contra-decisoes-da-Presidencia-tem-218-casos-julgados-e-baixa.aspx",
+      "publishedAt": "2026-12-23T09:50:00.000Z",
+      "category": "Outros assuntos",
+      "categories": [
+        "Outros assuntos"
+      ],
+      "tags": []
+    },
     {
       "id": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448665",
       "source": "TRF3",
@@ -294,58 +346,6 @@
       "description": "STJ vai trabalhar com Ministério da Fazenda em pautas importantes para o país",
       "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/18122026--STJ-vai-trabalhar-com-Ministerio-da-Fazenda-em-pautas-importantes-para-o-pais.aspx",
       "publishedAt": "2026-12-18T12:55:00.000Z",
-      "category": "Outros assuntos",
-      "categories": [
-        "Outros assuntos"
-      ],
-      "tags": []
-    },
-    {
-      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/18122026-Novo-sistema-de-custas-do-STJ-evita-distorcoes-e-estabelece-valores-mais-proporcionais.aspx",
-      "source": "STJ",
-      "title": "Novo sistema de custas do STJ evita distorções e estabelece valores mais proporcionais",
-      "description": "Novo sistema de custas do STJ evita distorções e estabelece valores mais proporcionais",
-      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/18122026-Novo-sistema-de-custas-do-STJ-evita-distorcoes-e-estabelece-valores-mais-proporcionais.aspx",
-      "publishedAt": "2026-12-18T10:05:00.000Z",
-      "category": "Outros assuntos",
-      "categories": [
-        "Outros assuntos"
-      ],
-      "tags": []
-    },
-    {
-      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/18122026-Credito-de-adiantamento-a-contrato-de-cambio-pode-ser-cobrado-em-execucao-contra-empresa-em-recuperacao-judicial.aspx",
-      "source": "STJ",
-      "title": "Crédito de adiantamento a contrato de câmbio pode ser cobrado em execução contra empresa em recuperação judicial",
-      "description": "Crédito de adiantamento a contrato de câmbio pode ser cobrado em execução contra empresa em recuperação judicial",
-      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/18122026-Credito-de-adiantamento-a-contrato-de-cambio-pode-ser-cobrado-em-execucao-contra-empresa-em-recuperacao-judicial.aspx",
-      "publishedAt": "2026-12-18T10:00:00.000Z",
-      "category": "Direito Civil",
-      "categories": [
-        "Direito Civil"
-      ],
-      "tags": []
-    },
-    {
-      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/18122026-Segunda-Turma-proibe-que-Buser-venda-passagens-individuais-para-transporte-por-fretamento.aspx",
-      "source": "STJ",
-      "title": "Segunda Turma proíbe que Buser venda passagens individuais para transporte por fretamento",
-      "description": "Ao reformar acórdão do TJSP que considerou regular a atividade da Buser, o relator, ministro Marco Aurélio Bellizze, entendeu que a atuação da empresa viola as regras do transporte em circuito aberto.",
-      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/18122026-Segunda-Turma-proibe-que-Buser-venda-passagens-individuais-para-transporte-por-fretamento.aspx",
-      "publishedAt": "2026-12-18T09:50:00.000Z",
-      "category": "Outros assuntos",
-      "categories": [
-        "Outros assuntos"
-      ],
-      "tags": []
-    },
-    {
-      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/17122026-Biblioteca-STJ-Enfam-recebe-comitiva-de-magistrados-e-apresenta-avancos--colecoes-especiais-e-servicos-de-info.aspx",
-      "source": "STJ",
-      "title": "Biblioteca STJ-Enfam recebe comitiva de magistrados e apresenta avanços, coleções especiais e serviços de informação jurídica",
-      "description": "Biblioteca STJ-Enfam recebe comitiva de magistrados e apresenta avanços, coleções especiais e serviços de informação jurídica",
-      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/17122026-Biblioteca-STJ-Enfam-recebe-comitiva-de-magistrados-e-apresenta-avancos--colecoes-especiais-e-servicos-de-info.aspx",
-      "publishedAt": "2026-12-17T23:21:00.000Z",
       "category": "Outros assuntos",
       "categories": [
         "Outros assuntos"
