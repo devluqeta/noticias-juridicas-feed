@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "lastSyncAt": "2026-12-23T17:48:54.508Z",
-  "lastSuccessfulSyncAt": "2026-12-23T17:48:54.508Z",
+  "lastSyncAt": "2026-12-24T17:37:26.595Z",
+  "lastSuccessfulSyncAt": "2026-12-24T17:37:26.595Z",
   "totalCount": 65,
   "sources": {
     "TRF3": {
@@ -10,8 +10,8 @@
       "portalUrl": "https://web.trf3.jus.br/noticias/",
       "feedUrl": "https://web.trf3.jus.br/noticias/GerarRss/ExibirUltimasNoticias?tipo=Noticia",
       "available": true,
-      "lastSuccessAt": "2026-12-23T17:48:54.508Z",
-      "lastAttemptAt": "2026-12-23T17:48:54.508Z",
+      "lastSuccessAt": "2026-12-24T17:37:26.595Z",
+      "lastAttemptAt": "2026-12-24T17:37:26.595Z",
       "itemCount": 31,
       "etag": null,
       "lastModified": null,
@@ -23,10 +23,10 @@
       "portalUrl": "https://www.stj.jus.br/sites/portalp/Comunicacao/Noticias",
       "feedUrl": "https://res.stj.jus.br/hrestp-c-portalp/RSS.xml",
       "available": true,
-      "lastSuccessAt": "2026-12-23T17:48:54.508Z",
-      "lastAttemptAt": "2026-12-23T17:48:54.508Z",
+      "lastSuccessAt": "2026-12-24T17:37:26.595Z",
+      "lastAttemptAt": "2026-12-24T17:37:26.595Z",
       "itemCount": 20,
-      "etag": "1798045738457_818221",
+      "etag": "1798133899669_773464",
       "lastModified": null,
       "statusMessage": "Fonte oficial sincronizada."
     },
@@ -37,7 +37,7 @@
       "feedUrl": "https://noticias.stf.jus.br/feed/",
       "available": false,
       "lastSuccessAt": "2026-12-06T19:09:10.940Z",
-      "lastAttemptAt": "2026-12-23T17:48:54.508Z",
+      "lastAttemptAt": "2026-12-24T17:37:26.595Z",
       "itemCount": 14,
       "etag": "\"3f48702473894e357bce2caa3417095d-gzip\"",
       "lastModified": "Sun, 06 Dec 2026 15:26:22 GMT",
@@ -45,6 +45,32 @@
     }
   },
   "items": [
+    {
+      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/24122026-Busca-e-apreensao-em-empresa-exige-demonstracao-de-elementos-de-prova-do-crime-investigado-no-local.aspx",
+      "source": "STJ",
+      "title": "Busca e apreensão em empresa exige demonstração de elementos de prova do crime investigado no local",
+      "description": "Busca e apreensão em empresa exige demonstração de elementos de prova do crime investigado no local",
+      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/24122026-Busca-e-apreensao-em-empresa-exige-demonstracao-de-elementos-de-prova-do-crime-investigado-no-local.aspx",
+      "publishedAt": "2026-12-24T09:55:00.000Z",
+      "category": "Outros assuntos",
+      "categories": [
+        "Outros assuntos"
+      ],
+      "tags": []
+    },
+    {
+      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/24122026-Divulgacao-nao-autorizada-de-imagem-intima-e-crime-mesmo-sem-nudez-total--decide-Quinta-Turma-.aspx",
+      "source": "STJ",
+      "title": "Divulgação não autorizada de imagem íntima é crime mesmo sem nudez total, decide Quinta Turma",
+      "description": "Para o colegiado, o conceito de nudez previsto pelo artigo 218-C permite diferentes graus e abrange a divulgação parcial do corpo sem o consentimento da vítima, ainda que não haja a exposição de órgãos genitais.",
+      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/24122026-Divulgacao-nao-autorizada-de-imagem-intima-e-crime-mesmo-sem-nudez-total--decide-Quinta-Turma-.aspx",
+      "publishedAt": "2026-12-24T09:50:00.000Z",
+      "category": "Outros assuntos",
+      "categories": [
+        "Outros assuntos"
+      ],
+      "tags": []
+    },
     {
       "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/23122026-Presidente-do-STJ-esclarece-alcance-de-decisao-que-visa-assegurar-a-continuidade-da-iluminacao-publica-de-SP.aspx",
       "source": "STJ",
@@ -313,19 +339,6 @@
       "tags": []
     },
     {
-      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/18122026-STJ-registra-7-41-decisoes-por-minuto-em-2026-e-inicia-novo-ciclo-com-relevancia.aspx",
-      "source": "STJ",
-      "title": "STJ registra 7,41 decisões por minuto em 2026 e inicia novo ciclo com relevância",
-      "description": "Números foram anunciados na sessão da Corte Especial que encerrou ano forense, nesta sexta (18). Tribunal realizou quase 800 mil julgamentos no ano e finalizou a tramitação de mais de 500 mil processos.",
-      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/18122026-STJ-registra-7-41-decisoes-por-minuto-em-2026-e-inicia-novo-ciclo-com-relevancia.aspx",
-      "publishedAt": "2026-12-18T19:26:00.000Z",
-      "category": "Outros assuntos",
-      "categories": [
-        "Outros assuntos"
-      ],
-      "tags": []
-    },
-    {
       "id": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448603",
       "source": "TRF3",
       "title": "TRF3 lança cartilha sobre julgamento com perspectiva de gênero e de raça no PJe",
@@ -333,19 +346,6 @@
       "originalUrl": "https://web.trf3.jus.br/noticias/Noticiar/Exibir/448603",
       "publishedAt": "2026-12-18T15:27:00.000Z",
       "updatedAt": "2026-12-18T15:27:00.000Z",
-      "category": "Outros assuntos",
-      "categories": [
-        "Outros assuntos"
-      ],
-      "tags": []
-    },
-    {
-      "id": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/18122026--STJ-vai-trabalhar-com-Ministerio-da-Fazenda-em-pautas-importantes-para-o-pais.aspx",
-      "source": "STJ",
-      "title": "STJ vai trabalhar com Ministério da Fazenda em pautas importantes para o país",
-      "description": "STJ vai trabalhar com Ministério da Fazenda em pautas importantes para o país",
-      "originalUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/18122026--STJ-vai-trabalhar-com-Ministerio-da-Fazenda-em-pautas-importantes-para-o-pais.aspx",
-      "publishedAt": "2026-12-18T12:55:00.000Z",
       "category": "Outros assuntos",
       "categories": [
         "Outros assuntos"
